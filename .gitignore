@@ -2,3 +2,5 @@ node_modules/
 build/
 out/
 *.tmp.mp4
+public/*.mp3
+node_modules

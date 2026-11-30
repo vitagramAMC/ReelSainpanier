@@ -22,15 +22,16 @@ export const DUR_YT = 77.1;
 const DEFAULT_STARTS = [0, 5.45, 11.3, 20.85, 30.35, 40.5, 44.1, 49.55, 54.9, 65.65, 69.85];
 
 const C = {
-  bg: "#0d1320",
-  green: "#76C713",
+  bg: "#76C713",
+  green: "#101828", // accent (navy SainPanier) on the green background
   greenDark: "#3f6e1c",
-  yellow: "#FFD60A",
+  yellow: "#ffffff", // highlight
   red: "#E63946",
   white: "#ffffff",
-  grey: "#9aa39f",
+  grey: "rgba(16,24,40,.78)",
+  ink: "#101828",
   choco: "#5a3524",
-  chocoLight: "#8a5a3c",
+  chocoLight: "#5a3524",
 };
 const TITLE = "Anton, 'Archivo Black', sans-serif";
 const BOLD = "'Archivo Black', Anton, sans-serif";
@@ -87,7 +88,7 @@ const Cart: React.FC<{ size: number; color?: string }> = ({ size, color = C.whit
 
 const Wordmark: React.FC<{ scale?: number }> = ({ scale = 1 }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 16 * scale }}>
-    <div style={{ width: 70 * scale, height: 70 * scale, borderRadius: "50%", overflow: "hidden", flexShrink: 0 }}>
+    <div style={{ width: 70 * scale, height: 70 * scale, borderRadius: "50%", overflow: "hidden", flexShrink: 0, boxShadow: "0 0 0 4px #ffffff" }}>
       <Img src={staticFile("logo.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover", transform: "scale(1.04)" }} />
     </div>
     <Img src={staticFile("wordmark.png")} style={{ height: 34 * scale, filter: "brightness(0) invert(1)" }} />
@@ -158,7 +159,7 @@ const S2: React.FC<P> = ({ lf, dur }) => {
   const back = useSp(lf, Math.round(dur * 0.8), 300, 10);
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
-      <div style={{ position: "absolute", top: 300, opacity: a }}><Pill bg={C.green} size={56}>INGRÉDIENT N°1</Pill></div>
+      <div style={{ position: "absolute", top: 300, opacity: a }}><Pill bg={C.green} color={C.white} size={56}>INGRÉDIENT N°1</Pill></div>
       <div style={{ position: "absolute", top: 420, fontFamily: TITLE, fontSize: 260, color: C.yellow, transform: `scale(${interpolate(big, [0, 1], [0.3, 1]) * (1 + 0.1 * back)})`, textShadow: "0 10px 40px rgba(255,214,10,.35)" }}>SUCRE</div>
       <div style={{ position: "absolute", top: 780, display: "flex", flexDirection: "column", gap: 10, alignItems: "center" }}>
         <Strike text="FARINE" lf={lf} at={Math.round(dur * 0.47)} />
@@ -177,7 +178,7 @@ const Bar: React.FC<{ label: string; pct: number; lf: number; at: number; color:
         <span>{label}</span>
         <span style={{ color }}>{(pct * p).toFixed(1).replace(".", ",")} %</span>
       </div>
-      <div style={{ height: 46, background: "#2a302d", borderRadius: 23, overflow: "hidden", marginTop: 10 }}>
+      <div style={{ height: 46, background: "rgba(16,24,40,.22)", borderRadius: 23, overflow: "hidden", marginTop: 10 }}>
         <div style={{ height: "100%", width: `${Math.max(pct * p, 0.6)}%`, background: color, borderRadius: 23 }} />
       </div>
     </div>
@@ -196,7 +197,7 @@ const S3: React.FC<P> = ({ lf, dur }) => {
         <Pill bg={C.white} size={40}>+ PRÉSENT</Pill>
         <div style={{ width: 260 * arrow, height: 12, background: C.green, borderRadius: 6 }} />
         <div style={{ width: 0, height: 0, borderTop: "22px solid transparent", borderBottom: "22px solid transparent", borderLeft: `34px solid ${C.green}` }} />
-        <Pill bg="#2a302d" color={C.white} size={40}>– PRÉSENT</Pill>
+        <Pill bg="rgba(16,24,40,.35)" color={C.white} size={40}>– PRÉSENT</Pill>
       </div>
       <div style={{ position: "absolute", top: 680, display: "flex", flexDirection: "column", gap: 70 }}>
         <Bar label="FARINE" pct={6.5} lf={lf} at={Math.round(dur * 0.5)} color={C.yellow} />
@@ -210,7 +211,7 @@ const Rank: React.FC<{ n: number; title: string; sub?: string; lf: number; at: n
   const s = useSp(lf, at);
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 28, width: 880, opacity: s, transform: `translateX(${interpolate(s, [0, 1], [120, 0])}px)` }}>
-      <div style={{ width: 120, height: 120, borderRadius: 24, background: hot ? C.yellow : C.green, color: "#111", fontFamily: TITLE, fontSize: 80, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{n}</div>
+      <div style={{ width: 120, height: 120, borderRadius: 24, background: hot ? C.yellow : C.green, color: hot ? C.ink : C.white, fontFamily: TITLE, fontSize: 80, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>{n}</div>
       <div>
         <div style={{ fontFamily: TITLE, fontSize: 64, color: C.white, lineHeight: 1.02 }}>{title}</div>
         {sub && <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 40, color: C.grey, marginTop: 4 }}>{sub}</div>}
@@ -230,7 +231,7 @@ const S4: React.FC<P> = ({ lf, dur }) => {
         <Rank n={3} title="SIROP DE GLUCOSE-FRUCTOSE" lf={lf} at={Math.round(dur * 0.46)} />
       </div>
       <div style={{ position: "absolute", top: 930, opacity: st, transform: `rotate(-7deg) scale(${interpolate(st, [0, 1], [2.2, 1])})` }}>
-        <div style={{ border: `10px solid ${C.red}`, color: C.red, fontFamily: TITLE, fontSize: 92, padding: "6px 34px", borderRadius: 18, background: "rgba(13,19,32,.85)" }}>= ENCORE DU SUCRE</div>
+        <div style={{ border: `10px solid ${C.red}`, color: C.red, fontFamily: TITLE, fontSize: 92, padding: "6px 34px", borderRadius: 18, background: "rgba(255,255,255,.92)" }}>= ENCORE DU SUCRE</div>
       </div>
     </AbsoluteFill>
   );
@@ -284,7 +285,7 @@ const S6: React.FC<P> = ({ lf }) => {
       <div style={{ position: "absolute", top: 290, fontFamily: TITLE, fontSize: 110, color: C.white, opacity: a }}>ET LE CACAO ?</div>
       <div style={{ position: "absolute", top: 450, transform: `scale(${interpolate(a, [0, 1], [0.8, 1])})` }}>
         <svg width={560} height={560} viewBox="0 0 560 560">
-          <circle cx={280} cy={280} r={R} fill="none" stroke="#2a302d" strokeWidth={70} />
+          <circle cx={280} cy={280} r={R} fill="none" stroke="rgba(16,24,40,.22)" strokeWidth={70} />
           <circle cx={280} cy={280} r={R} fill="none" stroke={C.chocoLight} strokeWidth={70} strokeDasharray={`${(p / 100) * circ} ${circ}`} transform="rotate(-90 280 280)" strokeLinecap="butt" />
         </svg>
         <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", flexDirection: "column" }}>
@@ -329,8 +330,8 @@ const AddChip: React.FC<{ code: string; name: string; lf: number; at: number; ho
   const dim = hot ? 1 : interpolate(focus, [0, 1], [1, 0.35]);
   const sc = hot ? 1 + 0.08 * focus : 1;
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 26, width: 840, padding: "16px 26px", borderRadius: 20, background: hot && focus > 0 ? "#2f2a10" : "#1d2220", border: `4px solid ${hot && focus > 0 ? C.yellow : "#2c3330"}`, opacity: s * dim, transform: `translateX(${interpolate(s, [0, 1], [-140, 0])}px) scale(${sc})` }}>
-      <div style={{ fontFamily: TITLE, fontSize: 70, color: hot ? C.yellow : C.green, width: 200 }}>{code}</div>
+    <div style={{ display: "flex", alignItems: "center", gap: 26, width: 840, padding: "16px 26px", borderRadius: 20, background: hot && focus > 0 ? C.ink : "rgba(16,24,40,.82)", border: `4px solid ${hot && focus > 0 ? C.yellow : "rgba(255,255,255,.12)"}`, opacity: s * dim, transform: `translateX(${interpolate(s, [0, 1], [-140, 0])}px) scale(${sc})` }}>
+      <div style={{ fontFamily: TITLE, fontSize: 70, color: hot ? C.yellow : "#9fe05a", width: 200 }}>{code}</div>
       <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 46, color: C.white }}>{name}</div>
     </div>
   );
@@ -371,7 +372,7 @@ const S8: React.FC<P> = ({ lf, dur }) => {
 const Check: React.FC<{ ok: boolean }> = ({ ok }) => (
   <div style={{ width: 90, height: 90, borderRadius: "50%", background: ok ? C.green : C.yellow, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
     <svg width={52} height={52} viewBox="0 0 24 24">
-      {ok ? <path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#111" strokeWidth={3.4} strokeLinecap="round" strokeLinejoin="round" /> : <path d="M12 5v14M5 12h14" stroke="#111" strokeWidth={3.4} strokeLinecap="round" />}
+      {ok ? <path d="M4 12.5l5 5L20 6.5" fill="none" stroke="#ffffff" strokeWidth={3.4} strokeLinecap="round" strokeLinejoin="round" /> : <path d="M12 5v14M5 12h14" stroke="#111" strokeWidth={3.4} strokeLinecap="round" />}
     </svg>
   </div>
 );
@@ -394,7 +395,7 @@ const S9: React.FC<P> = ({ lf, dur }) => {
         </div>
         <div style={{ display: "flex", alignItems: "center", gap: 28, opacity: l2, transform: `translateX(${interpolate(l2, [0, 1], [100, 0])}px)` }}>
           <Check ok={false} />
-          <div style={{ fontFamily: TITLE, fontSize: 62, color: C.white, lineHeight: 1.05 }}>AU QUOTIDIEN :<br /><span style={{ color: C.yellow }}>GÂTEAU AU YAOURT MAISON, MOINS SUCRÉ</span></div>
+          <div style={{ fontFamily: TITLE, fontSize: 62, color: C.white, lineHeight: 1.05 }}>AU QUOTIDIEN :<br /><span style={{ color: C.ink }}>GÂTEAU AU YAOURT MAISON, MOINS SUCRÉ</span></div>
         </div>
       </div>
     </AbsoluteFill>
@@ -434,7 +435,7 @@ const S11: React.FC<P> = ({ lf, yt }) => {
             <path d="M30 4 L56 34 H40 V72 H20 V34 H4 Z" fill={C.green} />
           </svg>
         )}
-        <div style={{ marginTop: 20, background: C.green, color: "#111", fontFamily: TITLE, fontSize: yt ? 76 : 92, padding: yt ? "18px 44px" : "18px 60px", borderRadius: 60, transform: `scale(${1 + 0.04 * Math.sin(lf / 4)})` }}>
+        <div style={{ marginTop: 20, background: C.green, color: C.white, fontFamily: TITLE, fontSize: yt ? 76 : 92, padding: yt ? "18px 44px" : "18px 60px", borderRadius: 60, transform: `scale(${1 + 0.04 * Math.sin(lf / 4)})` }}>
           {yt ? "LIEN EN COMMENTAIRE" : "LIEN EN BIO"}
         </div>
         {yt && <div style={{ marginTop: 18, fontFamily: TITLE, fontSize: 56, color: C.white }}>ÉPINGLÉ ↓</div>}
@@ -457,7 +458,7 @@ const Caption: React.FC<{ yt: boolean }> = ({ yt }) => {
   const pop = spring({ frame: frame - start, fps, config: { stiffness: 320, damping: 16 } });
   return (
     <div style={{ position: "absolute", left: 90, right: 130, top: 1290, height: 250, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: BOLD, fontSize: txt.length > 70 ? 44 : 52, lineHeight: 1.18, color: C.white, textAlign: "center", background: "rgba(0,0,0,.55)", padding: "14px 24px", borderRadius: 18, transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})` }}>
+      <div style={{ fontFamily: BOLD, fontSize: txt.length > 70 ? 44 : 52, lineHeight: 1.18, color: C.white, textAlign: "center", background: "rgba(16,24,40,.88)", padding: "14px 24px", borderRadius: 18, transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})` }}>
         {txt}
       </div>
     </div>
@@ -482,7 +483,7 @@ export const Short: React.FC<{ starts: number[]; showSafe: boolean; yt: boolean 
 
   return (
     <AbsoluteFill style={{ background: C.bg }}>
-      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(118,199,19,.20), rgba(13,19,32,0) 60%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%)` }} />
       <AbsoluteFill style={{ transform: `scale(${scale})` }}>
         <Scene lf={lf} dur={dur} yt={yt} />
       </AbsoluteFill>
