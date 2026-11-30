@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SainPanier – Le guide gratuit pour décrypter les étiquettes</title>
+<meta name="description" content="Apprends à décrypter n'importe quelle étiquette en 5 minutes. Guide gratuit SainPanier.">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --green:#76C713; --ink:#101828; --pale:#F2F9E8; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Fira Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--green); }
+.wrap { max-width: 520px; margin: 0 auto; padding: 28px 18px 40px; }
+.brand { display:flex; align-items:center; gap: 12px; margin-bottom: 26px; }
+.brand .logo { width: 52px; height: 52px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px #fff; flex-shrink: 0; }
+.brand .logo img { width:100%; height:100%; object-fit: cover; transform: scale(1.04); }
+.brand img.wm { height: 24px; filter: brightness(0) invert(1); }
+h1 { font-family: Anton, Impact, "Arial Narrow", sans-serif; font-weight: 400; color:#fff; font-size: clamp(38px, 10vw, 52px); line-height: 1.06; text-transform: uppercase; margin: 0 0 14px; letter-spacing: .3px; }
+.sub { font-size: 18px; font-weight: 600; line-height: 1.35; margin: 0 0 22px; }
+.card { background:#fff; border-radius: 18px; padding: 22px 18px; box-shadow: 0 10px 30px rgba(16,24,40,.18); }
+.card h2 { margin: 0 0 4px; font-size: 19px; }
+.card p.hint { margin: 0 0 16px; color:#5b6472; font-size: 14px; }
+label { display:block; font-weight: 700; font-size: 14px; margin: 12px 0 6px; }
+input[type=text], input[type=email] { width:100%; font: inherit; font-size: 16px; padding: 13px 14px; border: 2px solid #d9e2cf; border-radius: 12px; outline: none; }
+input[type=text]:focus, input[type=email]:focus { border-color: var(--green); }
+.check { display:flex; gap: 10px; align-items: flex-start; margin: 16px 0 4px; font-size: 13.5px; line-height: 1.4; font-weight: 400; }
+.check input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--green); flex-shrink: 0; }
+button { width:100%; margin-top: 18px; font: inherit; font-weight: 800; font-size: 17px; text-transform: uppercase; letter-spacing: .3px; background: var(--ink); color:#fff; border: 0; border-radius: 999px; padding: 16px; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+.err { color: #b3261e; font-size: 14px; margin-top: 10px; min-height: 1em; }
+.legal { font-size: 12px; color:#5b6472; margin-top: 14px; line-height: 1.4; }
+.legal a { color: inherit; }
+ul.points { list-style: none; padding: 0; margin: 0 0 24px; }
+ul.points li { background: rgba(255,255,255,.92); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; font-weight: 600; font-size: 15px; display:flex; gap: 10px; align-items: center; }
+ul.points li span { background: var(--ink); color:#fff; border-radius: 8px; min-width: 26px; height: 26px; display:inline-flex; align-items:center; justify-content:center; font-weight: 800; font-size: 13px; }
+.hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+footer { text-align:center; font-size: 12px; margin-top: 26px; }
+footer a { color: var(--ink); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <div class="logo"><img src="logo.jpg" alt="SainPanier"></div>
+    <img class="wm" src="wordmark.png" alt="SainPanier">
+  </div>
+
+  <h1>Décrypte n'importe quelle étiquette en 5 minutes</h1>
+  <p class="sub">Le guide gratuit SainPanier : la méthode en 7 étapes pour ne plus te faire avoir au supermarché.</p>
+
+  <ul class="points">
+    <li><span>1</span>Lire les ingrédients dans le bon sens</li>
+    <li><span>2</span>Démasquer les sucres cachés</li>
+    <li><span>3</span>Repérer l'ultra-transformé en 5 secondes</li>
+    <li><span>4</span>Déjouer les pièges du marketing</li>
+  </ul>
+
+  <form class="card" id="f" novalidate>
+    <h2>Reçois ton guide gratuit</h2>
+    <p class="hint">Il s'ouvre juste après, tu pourras l'imprimer ou l'enregistrer.</p>
+    <label for="prenom">Ton prénom</label>
+    <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="60" required>
+    <label for="email">Ton e-mail</label>
+    <input type="email" id="email" name="email" autocomplete="email" maxlength="120" required>
+    <div class="hp" aria-hidden="true"><label for="site">Ne pas remplir</label><input type="text" id="site" name="site" tabindex="-1" autocomplete="off"></div>
+    <label class="check"><input type="checkbox" id="newsletter" name="newsletter" value="oui"> <span>Oui, je veux aussi recevoir les décryptages et conseils SainPanier par e-mail (désinscription en un clic, à tout moment).</span></label>
+    <button type="submit" id="go">Je veux mon guide</button>
+    <div class="err" id="err" role="alert"></div>
+    <p class="legal">Tes données (prénom, e-mail) sont utilisées par SainPanier (Marketing Solution Agency) pour t'envoyer le guide et, si tu l'as coché, ses e-mails. Elles ne sont jamais revendues. <a href="confidentialite.html">Politique de confidentialité et mentions légales</a>.</p>
+  </form>
+
+  <footer>© SainPanier · <a href="confidentialite.html">Confidentialité</a></footer>
+</main>
+<script>
+// Adresse de l'enregistrement Google Sheet (Apps Script). À remplir une fois le script déployé.
+const SHEET_URL = "";
+
+const f = document.getElementById("f");
+const err = document.getElementById("err");
+const btn = document.getElementById("go");
+const src = new URLSearchParams(location.search).get("src") || "direct";
+
+f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  err.textContent = "";
+  const prenom = f.prenom.value.trim();
+  const email = f.email.value.trim();
+  if (f.site.value) return; // robot
+  if (!prenom) { err.textContent = "Indique ton prénom."; return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = "Vérifie ton adresse e-mail."; return; }
+  btn.disabled = true; btn.textContent = "Un instant…";
+  const body = new URLSearchParams({ prenom, email, newsletter: f.newsletter.checked ? "oui" : "non", source: src, page: location.href });
+  try {
+    if (SHEET_URL) {
+      await Promise.race([
+        fetch(SHEET_URL, { method: "POST", mode: "no-cors", body }),
+        new Promise((r) => setTimeout(r, 4000))
+      ]);
+    }
+  } catch (_) { /* on ouvre le guide quoi qu'il arrive */ }
+  try { sessionStorage.setItem("sp_prenom", prenom); } catch (_) {}
+  location.href = "guide.html";
+});
+</script>
+</body>
+</html>
