@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Décrypte n'importe quelle étiquette – Le guide SainPanier</title>
+<style>
+@page { size: 148mm 210mm; margin: 0; }
+:root { --green:#76C713; --ink:#101828; --red:#E63946; --pale:#F2F9E8; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; }
+body { font-family: "Fira Sans", sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.45; }
+.page { width:148mm; height:210mm; padding: 14mm 13mm 12mm; position: relative; page-break-after: always; overflow: hidden; background:#fff; }
+.page:last-child { page-break-after: auto; }
+h1,h2,.big { font-family: Anton, "Archivo Black", sans-serif; font-weight: 400; letter-spacing: .3px; }
+h2 { font-size: 22pt; line-height: 1.05; margin: 0 0 5mm; text-transform: uppercase; }
+h2 .n { display:inline-block; background: var(--green); color:#fff; border-radius: 3mm; padding: 0 3mm; margin-right: 2.5mm; }
+p { margin: 0 0 3mm; }
+.lead { font-size: 12pt; font-weight: 600; }
+.box { background: var(--pale); border-left: 2mm solid var(--green); border-radius: 2mm; padding: 3.5mm 4mm; margin: 4mm 0; }
+.alert { background: #FDECEE; border-left-color: var(--red); }
+.box b.t { display:block; font-family: "Archivo Black", sans-serif; font-size: 9.5pt; text-transform: uppercase; margin-bottom: 1.5mm; }
+ul { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.3mm; }
+.foot { position:absolute; left:13mm; right:13mm; bottom:7mm; display:flex; justify-content: space-between; align-items:center; font-size: 7.5pt; color: #5b6472; }
+.foot img { height: 4mm; }
+.cover { background: var(--green); color:#fff; display:flex; flex-direction: column; justify-content: center; padding: 16mm 14mm; }
+.cover .logo { width: 26mm; height: 26mm; border-radius: 50%; overflow:hidden; box-shadow: 0 0 0 1.5mm #fff; margin-bottom: 9mm; }
+.cover .logo img { width:100%; height:100%; object-fit: cover; transform: scale(1.04); }
+.cover h1 { font-size: 40pt; line-height: .98; margin: 0 0 6mm; text-transform: uppercase; }
+.cover .sub { font-size: 14pt; font-weight: 600; margin-bottom: 10mm; color: var(--ink); }
+.cover .tag { display:inline-block; background: var(--ink); color:#fff; font-family: "Archivo Black", sans-serif; font-size: 10pt; padding: 2.5mm 4mm; border-radius: 2mm; }
+.cover .wm { position:absolute; bottom: 12mm; left: 14mm; height: 7mm; filter: brightness(0) invert(1); }
+.label { border: .5mm solid var(--ink); border-radius: 2mm; padding: 3mm 3.5mm; font-size: 9pt; margin: 3mm 0 4mm; background: #fff; }
+.label .hl { background: #FFE27A; padding: 0 .7mm; border-radius: .7mm; font-weight: 700; }
+.chips { display:flex; flex-wrap: wrap; gap: 1.8mm; margin: 2mm 0 4mm; }
+.chip { background: var(--ink); color:#fff; font-size: 8.5pt; padding: 1.2mm 2.4mm; border-radius: 5mm; }
+table { width:100%; border-collapse: collapse; font-size: 9pt; margin: 2mm 0 4mm; }
+td, th { padding: 2mm 2.5mm; border-bottom: .3mm solid #dfe5d6; text-align:left; vertical-align: top; }
+th { background: var(--ink); color:#fff; font-weight: 600; }
+.ns { display:flex; gap: 1.5mm; margin: 3mm 0 4mm; }
+.ns div { width: 15mm; height: 15mm; border-radius: 2mm; color:#fff; font-family: Anton, sans-serif; font-size: 20pt; display:flex; align-items:center; justify-content:center; }
+.check li { list-style: none; position: relative; padding-left: 7mm; margin-bottom: 2.6mm; }
+.check li::before { content: ""; position:absolute; left:0; top:.6mm; width: 4.5mm; height: 4.5mm; border-radius: 1mm; border: .6mm solid var(--green); }
+.check { padding-left: 0; }
+.end { background: var(--ink); color:#fff; display:flex; flex-direction:column; justify-content:center; }
+.end h2 { color: var(--green); font-size: 26pt; }
+.end .handle { font-family: "Archivo Black", sans-serif; font-size: 13pt; color: #fff; margin: 1.5mm 0; }
+.small { font-size: 8pt; color:#5b6472; }
+.end .small { color: #b8c0cc; }
+.src li { font-size: 8pt; margin-bottom: 1.6mm; }
+</style>
+</head>
+<body>
+
+<!-- 1. Couverture -->
+<section class="page cover">
+  <div class="logo"><img src="logo.jpg" alt=""></div>
+  <h1>Décrypte n'importe quelle étiquette en 5 minutes</h1>
+  <div class="sub">La méthode SainPanier en 7 étapes, pour ne plus te faire avoir au supermarché.</div>
+  <div><span class="tag">GUIDE GRATUIT</span></div>
+  <img class="wm" src="wordmark.png" alt="SainPanier">
+</section>
+
+<!-- 2. Intro -->
+<section class="page">
+  <h2>Pourquoi ce guide&nbsp;?</h2>
+  <p class="lead">Le devant d'un paquet, c'est de la pub. Le dos, c'est la loi.</p>
+  <p>Sur la face avant, la marque choisit ce qu'elle te montre : une photo de fruits, « riche en céréales », « source de fibres »… Sur la face arrière, en revanche, certaines informations sont <b>obligatoires</b> et encadrées par la réglementation européenne : la liste des ingrédients, les allergènes et le tableau nutritionnel.</p>
+  <p>C'est là que tout se joue. Ce guide t'apprend à lire ces informations en quelques secondes, pour comparer deux produits et choisir le meilleur, sans avoir besoin d'être nutritionniste.</p>
+  <div class="box"><b class="t">Ce que tu vas apprendre</b>
+    <ul>
+      <li>Lire la liste des ingrédients dans le bon sens</li>
+      <li>Repérer le sucre, même quand il change de nom</li>
+      <li>Comparer deux produits avec le tableau nutritionnel</li>
+      <li>Comprendre le Nutri-Score… et ses limites</li>
+      <li>Reconnaître un produit ultra-transformé</li>
+      <li>Ne plus te faire piéger par le marketing</li>
+    </ul>
+  </div>
+  <p class="small">Ce guide donne des repères généraux pour mieux lire les étiquettes. Il ne remplace pas l'avis d'un médecin ou d'un diététicien, notamment en cas de maladie, d'allergie ou de régime particulier.</p>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>2</span></div>
+</section>
+
+<!-- 3. Étape 1 -->
+<section class="page">
+  <h2><span class="n">1</span>Lis les 3 premiers ingrédients</h2>
+  <p class="lead">Les ingrédients sont classés du plus présent au moins présent.</p>
+  <p>C'est une obligation européenne (règlement UE n° 1169/2011) : la liste suit l'<b>ordre décroissant de poids</b>. Le premier ingrédient est donc celui qu'il y a le plus dans le produit.</p>
+  <div class="label"><b>Ingrédients :</b> <span class="hl">sucre</span>, graisses végétales (palme), <span class="hl">sirop de glucose-fructose</span>, farine de <b>blé</b> 6,5 %, <b>lait</b> écrémé en poudre, <b>œufs</b> 2,5 %, cacao maigre en poudre 3 %…</div>
+  <p>Dans cet exemple, le sucre arrive avant la farine et les œufs. Ce goûter est donc d'abord… du sucre.</p>
+  <div class="box"><b class="t">Le réflexe</b>
+    Si le <b>sucre</b>, un <b>sirop</b> ou une <b>graisse</b> apparaît dans les 3 premiers ingrédients d'un produit qui n'est ni une confiserie ni une huile, repose-le et compare avec un autre.</div>
+  <div class="box"><b class="t">Bonus : les pourcentages</b>
+    Quand un ingrédient est mis en avant (sur la photo ou dans le nom, comme « aux fraises »), sa quantité doit être indiquée en %. Va la chercher : « yaourt aux fraises » ne veut pas dire « beaucoup de fraises ».</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>3</span></div>
+</section>
+
+<!-- 4. Étape 2 -->
+<section class="page">
+  <h2><span class="n">2</span>Démasque les sucres cachés</h2>
+  <p class="lead">Le sucre a plein de noms. Les industriels peuvent en utiliser plusieurs dans un même produit.</p>
+  <p>Résultat : chaque sucre pris séparément descend dans la liste, alors qu'additionnés, ils peuvent représenter l'ingrédient principal. Voici les noms à repérer :</p>
+  <div class="chips">
+    <span class="chip">Sirop de glucose</span><span class="chip">Sirop de glucose-fructose</span><span class="chip">Dextrose</span><span class="chip">Fructose</span><span class="chip">Maltodextrine</span><span class="chip">Sucre inverti</span><span class="chip">Sirop de maïs</span><span class="chip">Sirop d'agave</span><span class="chip">Miel</span><span class="chip">Mélasse</span><span class="chip">Jus de fruits concentré</span><span class="chip">Sucre de canne</span>
+  </div>
+  <div class="box"><b class="t">Le repère de l'OMS</b>
+    L'Organisation mondiale de la santé recommande de garder les sucres ajoutés (dits « sucres libres ») sous 10 % de l'énergie de la journée, et idéalement sous 5 %, soit environ <b>25 g par jour</b> pour un adulte.</div>
+  <div class="box"><b class="t">Le calcul qui parle</b>
+    Un morceau de sucre pèse environ 5 g. Une barre qui contient 16 g de sucres, c'est donc à peu près <b>3 morceaux</b>.</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>4</span></div>
+</section>
+
+<!-- 5. Étape 3 -->
+<section class="page">
+  <h2><span class="n">3</span>Compare toujours « pour 100 g »</h2>
+  <p class="lead">Les portions sont choisies par la marque. Les valeurs pour 100 g, elles, permettent de comparer.</p>
+  <p>Le tableau nutritionnel donne toujours les valeurs pour 100 g (ou 100 ml). C'est la seule colonne qui permet de comparer deux produits honnêtement, car les « portions » indiquées varient d'une marque à l'autre et sont souvent plus petites que ce qu'on mange vraiment.</p>
+  <table>
+    <tr><th>Regarde en priorité</th><th>Plutôt…</th></tr>
+    <tr><td><b>Sucres</b></td><td>le moins possible</td></tr>
+    <tr><td><b>Acides gras saturés</b></td><td>le moins possible</td></tr>
+    <tr><td><b>Sel</b></td><td>le moins possible</td></tr>
+    <tr><td><b>Fibres</b></td><td>le plus possible</td></tr>
+    <tr><td><b>Protéines</b></td><td>le plus possible</td></tr>
+  </table>
+  <div class="box"><b class="t">La méthode</b>
+    Prends deux produits du même rayon, regarde la colonne « pour 100 g », et garde celui qui a le moins de sucres, de gras saturés et de sel, et le plus de fibres.</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>5</span></div>
+</section>
+
+<!-- 6. Étape 4 -->
+<section class="page">
+  <h2><span class="n">4</span>Utilise le Nutri-Score (bien)</h2>
+  <p class="lead">Une note de A à E, calculée pour 100 g, pour comparer en un coup d'œil.</p>
+  <div class="ns"><div style="background:#038141">A</div><div style="background:#85BB2F">B</div><div style="background:#FECB02">C</div><div style="background:#EE8100">D</div><div style="background:#E63E11">E</div></div>
+  <p>Créé par Santé publique France, le Nutri-Score note les produits de A (vert foncé, le plus favorable) à E (orange foncé, le moins favorable). Il tient compte, pour 100 g, des éléments à limiter (énergie, sucres, gras saturés, sel) et de ceux à favoriser (fibres, protéines, fruits et légumes, légumineuses).</p>
+  <div class="box"><b class="t">Son vrai usage</b>
+    Comparer des produits <b>d'un même rayon</b> : deux céréales, deux biscuits, deux pizzas. Pas une pizza avec un yaourt.</div>
+  <div class="box alert"><b class="t">Ses limites</b>
+    <ul>
+      <li>Il est facultatif : les marques choisissent de l'afficher ou non.</li>
+      <li>Il ne dit rien du degré de transformation ni du nombre d'additifs. Un produit peut avoir une bonne note et être ultra-transformé (étape 5).</li>
+    </ul></div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>6</span></div>
+</section>
+
+<!-- 7. Étape 5 -->
+<section class="page">
+  <h2><span class="n">5</span>Repère l'ultra-transformé</h2>
+  <p class="lead">Si la liste contient des ingrédients que tu n'as pas dans ta cuisine, méfiance.</p>
+  <p>La classification NOVA range les aliments en 4 groupes selon leur degré de transformation. Le groupe 4, celui des <b>produits ultra-transformés</b>, rassemble les produits fabriqués avec des ingrédients et des procédés industriels qu'on n'utilise pas à la maison.</p>
+  <div class="box"><b class="t">Les signes qui ne trompent pas</b>
+    <ul>
+      <li>Une longue liste d'ingrédients</li>
+      <li>Des arômes, des émulsifiants, des épaississants, des édulcorants</li>
+      <li>Des noms de cuisine industrielle : sirop de glucose-fructose, amidon modifié, maltodextrine, protéines hydrolysées, huile hydrogénée…</li>
+    </ul></div>
+  <div class="box"><b class="t">Le test des 5 secondes</b>
+    Pourrais-tu refaire ce produit chez toi avec les ingrédients de la liste ? Si la réponse est non, il est sans doute ultra-transformé.</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>7</span></div>
+</section>
+
+<!-- 8. Étape 6 -->
+<section class="page">
+  <h2><span class="n">6</span>Comprends les codes « E »</h2>
+  <p class="lead">Un code E, c'est un additif autorisé dans l'Union européenne.</p>
+  <p>Les additifs sont désignés par leur nom ou par un code E suivi d'un numéro. Leur premier chiffre donne souvent une idée de leur rôle :</p>
+  <table>
+    <tr><th>Code</th><th>Rôle le plus courant</th></tr>
+    <tr><td><b>E100 à E199</b></td><td>Colorants</td></tr>
+    <tr><td><b>E200 à E299</b></td><td>Conservateurs</td></tr>
+    <tr><td><b>E300 à E399</b></td><td>Antioxydants, correcteurs d'acidité</td></tr>
+    <tr><td><b>E400 à E499</b></td><td>Épaississants, gélifiants, émulsifiants</td></tr>
+    <tr><td><b>E900 et plus</b></td><td>Édulcorants, agents d'enrobage…</td></tr>
+  </table>
+  <div class="box"><b class="t">Le bon réflexe</b>
+    Autorisé ne veut pas dire indispensable. À produit équivalent, choisis celui qui en a le moins. Et si un produit simple (un jambon, un yaourt nature, un pain) en contient beaucoup, c'est qu'il a été très transformé.</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>8</span></div>
+</section>
+
+<!-- 9. Étape 7 -->
+<section class="page">
+  <h2><span class="n">7</span>Déjoue les pièges du marketing</h2>
+  <table>
+    <tr><th>L'emballage dit…</th><th>Ce qu'il faut vérifier</th></tr>
+    <tr><td>« Sans sucres ajoutés »</td><td>Le produit peut contenir des sucres naturellement présents (jus de fruits, lait) ou des édulcorants. Regarde la ligne « dont sucres ».</td></tr>
+    <tr><td>« Riche en céréales », « au blé complet »</td><td>Regarde la place des céréales complètes dans la liste et leur %.</td></tr>
+    <tr><td>« Aux fruits », photo de fruits</td><td>Cherche le % de fruits dans la liste : il est souvent faible.</td></tr>
+    <tr><td>« Light », « allégé »</td><td>Allégé en quoi ? Parfois moins de gras… mais plus de sucre ou d'additifs.</td></tr>
+    <tr><td>« Bio », « naturel »</td><td>Bio ne veut pas dire peu sucré ni peu transformé : un biscuit bio reste un biscuit.</td></tr>
+    <tr><td>« Recette traditionnelle »</td><td>Compare la liste avec une vraie recette maison.</td></tr>
+  </table>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>9</span></div>
+</section>
+
+<!-- 10. Checklist -->
+<section class="page">
+  <h2>La méthode en 30 secondes</h2>
+  <p class="lead">À faire en rayon, paquet en main :</p>
+  <ul class="check">
+    <li><b>Retourne le paquet.</b> Ignore la face avant.</li>
+    <li><b>Lis les 3 premiers ingrédients.</b> Du sucre, un sirop ou une graisse en tête ? Alerte.</li>
+    <li><b>Compte les sucres cachés</b> : sirops, dextrose, maltodextrine…</li>
+    <li><b>Compare « pour 100 g »</b> avec un produit voisin : sucres, gras saturés, sel, fibres.</li>
+    <li><b>Regarde le Nutri-Score</b> pour départager deux produits du même rayon.</li>
+    <li><b>Fais le test de la cuisine</b> : pourrais-tu le refaire chez toi ?</li>
+    <li><b>Moins de codes E</b>, à produit équivalent.</li>
+  </ul>
+  <div class="box"><b class="t">Et surtout</b>
+    Pas besoin d'être parfait. Il ne s'agit pas d'interdire, mais de choisir en connaissance de cause. Un goûter plaisir de temps en temps, ce n'est pas un drame ; au quotidien, chaque bon choix compte.</div>
+  <div class="foot"><span>SainPanier · Le guide des étiquettes</span><span>10</span></div>
+</section>
+
+<!-- 11. Fin + sources -->
+<section class="page end">
+  <h2>On décrypte ton caddie, chaque semaine</h2>
+  <p>Chaque semaine, SainPanier passe au crible les produits stars du supermarché, avec les vraies données des étiquettes. Suis-nous pour ne rien rater :</p>
+  <div class="handle">Instagram · @sainpanier</div>
+  <div class="handle">TikTok · @sainpanier</div>
+  <div class="handle">YouTube · Media SainPanier</div>
+  <p style="margin-top:7mm" class="small"><b>Sources</b></p>
+  <ul class="src small">
+    <li>Règlement (UE) n° 1169/2011 concernant l'information des consommateurs sur les denrées alimentaires (règlement « INCO »).</li>
+    <li>Organisation mondiale de la santé, directive sur l'apport en sucres chez l'adulte et l'enfant (2015).</li>
+    <li>Santé publique France, le Nutri-Score (santepubliquefrance.fr).</li>
+    <li>Classification NOVA des aliments selon leur degré de transformation.</li>
+    <li>Données produits : Open Food Facts (licence ODbL).</li>
+  </ul>
+  <p class="small">Guide d'information générale. Il ne remplace pas un avis médical ou diététique personnalisé.</p>
+</section>
+
+</body>
+</html>
