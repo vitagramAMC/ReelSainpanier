@@ -31,8 +31,9 @@ export const reelDuration = (p: ReelProps) => p.voiceDur + p.gap + p.ctaFiles[p.
 
 // ---------- style ----------
 const C = { bg: "#76C713", ink: "#101828", white: "#ffffff", red: "#E63946", grey: "rgba(16,24,40,.78)", soft: "rgba(16,24,40,.82)", lime: "#9fe05a" };
-const TITLE = "Anton, 'Archivo Black', sans-serif";
-const BOLD = "'Archivo Black', Anton, sans-serif";
+const TITLE = "SymFix, Anton, 'Archivo Black', sans-serif";
+const BOLD = "SymFix, 'Archivo Black', Anton, sans-serif";
+const SYM_CSS = "@font-face{font-family:SymFix;src:local('DejaVu Sans Bold'),local('DejaVuSans-Bold'),local('DejaVu Sans');unicode-range:U+2248,U+2260,U+00D7,U+2192,U+2264,U+2265;}";
 const BODY = "'Fira Sans', 'DejaVu Sans', sans-serif";
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 type L = { lf: number; dur: number; fps: number; platform: Platform };
@@ -428,6 +429,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
   }
   return (
     <AbsoluteFill style={{ background: C.bg }}>
+      <style>{SYM_CSS}</style>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%)` }} />
       <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}</AbsoluteFill>
       <div style={{ position: "absolute", top: 150, left: 90 }}><Wordmark scale={0.9} /></div>
