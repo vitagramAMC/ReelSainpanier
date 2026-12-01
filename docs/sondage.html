@@ -47,12 +47,12 @@ button:disabled { opacity: .6; }
 
   <form class="card" id="f" novalidate>
     <fieldset>
-      <legend>1. Qu'est-ce qui t'aiderait le plus en ce moment ?</legend>
-      <label class="opt"><input type="radio" name="besoin" value="Savoir quoi acheter à la place des produits pièges">Savoir quoi acheter à la place des produits pièges</label>
-      <label class="opt"><input type="radio" name="besoin" value="Manger sain sans exploser mon budget">Manger sain sans exploser mon budget</label>
-      <label class="opt"><input type="radio" name="besoin" value="Des menus et listes de courses prêts chaque semaine">Avoir des menus et des listes de courses prêts chaque semaine</label>
-      <label class="opt"><input type="radio" name="besoin" value="Une appli de confiance pour scanner mes produits">Une appli de confiance pour scanner mes produits</label>
-      <label class="opt"><input type="radio" name="besoin" value="Perdre du poids sans régime">Perdre du poids sans régime</label>
+      <legend>1. Qu'est-ce qui t'aiderait le plus en ce moment ?<small>Plusieurs réponses possibles</small></legend>
+      <label class="opt"><input type="checkbox" name="besoin" value="Savoir quoi acheter à la place des produits pièges">Savoir quoi acheter à la place des produits pièges</label>
+      <label class="opt"><input type="checkbox" name="besoin" value="Manger sain sans exploser mon budget">Manger sain sans exploser mon budget</label>
+      <label class="opt"><input type="checkbox" name="besoin" value="Des menus et listes de courses prêts chaque semaine">Avoir des menus et des listes de courses prêts chaque semaine</label>
+      <label class="opt"><input type="checkbox" name="besoin" value="Une appli de confiance pour scanner mes produits">Une appli de confiance pour scanner mes produits</label>
+      <label class="opt"><input type="checkbox" name="besoin" value="Perdre du poids sans régime">Perdre du poids sans régime</label>
     </fieldset>
 
     <fieldset>
@@ -64,12 +64,11 @@ button:disabled { opacity: .6; }
     </fieldset>
 
     <fieldset>
-      <legend>3. Tu aimerais pouvoir acheter directement chez SainPanier des produits sains (alimentaires, cosmétiques, ménagers), sélectionnés ou créés par SainPanier ?</legend>
-      <label class="opt"><input type="radio" name="boutique" value="Oui, alimentaires">Oui, des produits alimentaires</label>
-      <label class="opt"><input type="radio" name="boutique" value="Oui, cosmétiques">Oui, des cosmétiques</label>
-      <label class="opt"><input type="radio" name="boutique" value="Oui, ménagers">Oui, des produits ménagers</label>
-      <label class="opt"><input type="radio" name="boutique" value="Oui, tout ça">Oui, tout ça</label>
-      <label class="opt"><input type="radio" name="boutique" value="Non">Non, pas intéressé(e)</label>
+      <legend>3. Tu aimerais pouvoir acheter directement chez SainPanier des produits sains (alimentaires, cosmétiques, ménagers), sélectionnés ou créés par SainPanier ?<small>Plusieurs réponses possibles</small></legend>
+      <label class="opt"><input type="checkbox" name="boutique" value="Oui, alimentaires">Oui, des produits alimentaires</label>
+      <label class="opt"><input type="checkbox" name="boutique" value="Oui, cosmétiques">Oui, des cosmétiques</label>
+      <label class="opt"><input type="checkbox" name="boutique" value="Oui, ménagers">Oui, des produits ménagers</label>
+      <label class="opt"><input type="checkbox" name="boutique" value="Non">Non, pas intéressé(e)</label>
     </fieldset>
 
     <fieldset>
@@ -99,13 +98,22 @@ const progress = () => {
     + (f.produit.value.trim() ? 1 : 0);
   bar.style.width = (n / 4 * 100) + "%";
 };
-f.addEventListener("change", progress);
+f.addEventListener("change", (e) => {
+  // « Non, pas intéressé(e) » exclut les autres choix de la question 3, et inversement
+  const t = e.target;
+  if (t.name === "boutique" && t.checked) {
+    f.querySelectorAll('input[name="boutique"]').forEach((i) => {
+      if (i !== t && (t.value === "Non" || i.value === "Non")) i.checked = false;
+    });
+  }
+  progress();
+});
 f.addEventListener("input", progress);
 
 f.addEventListener("submit", async (e) => {
   e.preventDefault();
   err.textContent = "";
-  const val = (k) => (f.querySelector(`input[name="${k}"]:checked`) || {}).value || "";
+  const val = (k) => [...f.querySelectorAll(`input[name="${k}"]:checked`)].map((i) => i.value).join(" | ");
   const besoin = val("besoin"), budget = val("budget"), boutique = val("boutique");
   if (!besoin || !budget || !boutique) { err.textContent = "Réponds aux 3 premières questions (la 4e est facultative)."; return; }
   btn.disabled = true; btn.textContent = "Un instant…";
