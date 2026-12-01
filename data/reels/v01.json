@@ -1,0 +1,31 @@
+{
+  "voice": "audio/v01.mp3", "voiceDur": 52.11, "gap": 0.4, "platform": "instagram",
+  "ctaFiles": {
+    "instagram": {"file": "audio/cta_instagram.mp3", "dur": 7.39, "caps": [[0, "Toutes ces astuces sont dans mon guide gratuit"], [2.2, "pour décrypter n'importe quelle étiquette."], [4.6, "Écris-moi un commentaire,"], [5.7, "je te l'envoie en message privé."]]},
+    "tiktok": {"file": "audio/cta_tiktok.mp3", "dur": 5.72, "caps": [[0, "Toutes ces astuces sont dans mon guide gratuit"], [2.2, "pour décrypter n'importe quelle étiquette."], [4.28, "Le lien est dans ma bio."]]},
+    "youtube": {"file": "audio/cta_youtube.mp3", "dur": 5.96, "caps": [[0, "Toutes ces astuces sont dans mon guide gratuit"], [2.18, "pour décrypter n'importe quelle étiquette."], [4.34, "Le lien est sur ma chaîne."]]}
+  },
+  "source": "Source : Open Food Facts · Kinder Délice (8000500411537)",
+  "segs": [
+    {"type": "hook", "t": 0, "title": "GOÛTER… OU BONBON ?", "pill": "KINDER DÉLICE", "art": "cake"},
+    {"type": "ing1", "t": 1.98, "word": "SUCRE", "wordAt": 4.06, "strikes": [{"text": "FARINE", "at": 5.34}, {"text": "ŒUFS", "at": 6.48}]},
+    {"type": "bignum", "t": 7.28, "value": 41, "unit": "g", "sub": "DE SUCRE POUR 100 g"},
+    {"type": "quiz", "t": 9.54, "question": "COMBIEN DE MORCEAUX DE SUCRE DANS UN SEUL GÂTEAU ?", "options": [{"text": "1", "at": 13.2}, {"text": "2", "at": 13.58}, {"text": "3", "at": 14.24}], "ctaAt": 14.92},
+    {"type": "cubes", "t": 16.3, "title": "PLUS DE 3 MORCEAUX", "count": 3, "at": 17.3, "note": "1 GÂTEAU (39 g) = 16 g DE SUCRE"},
+    {"type": "chips", "t": 18.94, "count": 5, "label": "ADDITIFS", "items": [{"code": "E322", "name": "Lécithines"}, {"code": "E422", "name": "Glycérol"}, {"code": "E471", "name": "Mono- et diglycérides"}, {"code": "E500", "name": "Carbonates de sodium"}, {"code": "E503", "name": "Carbonates d'ammonium"}], "extra": {"text": "+ HUILE DE PALME", "at": 20.72}},
+    {"type": "scores", "t": 22.04, "ns": "E", "nova": 4, "novaAt": 23.56},
+    {"type": "nuance", "t": 25.7, "ok": "PAS INTERDIT", "warn": "SACHE CE QUE TU DONNES", "okAt": 25.9, "warnAt": 28.18},
+    {"type": "alt", "t": 30.28, "title": "POUR LE GOÛTER", "lines": ["1 tranche de pain complet", "+ 2 carrés de chocolat noir 70 %"], "stats": [{"text": "≈ 4× MOINS DE SUCRE", "at": 35.18}, {"text": "0 ADDITIF", "at": 37.34}]},
+    {"type": "tip", "t": 38.84, "title": "LES SUCRES CACHÉS", "items": [{"text": "SIROP DE GLUCOSE", "at": 42.32}, {"text": "DEXTROSE", "at": 43.64}, {"text": "FRUCTOSE", "at": 44.46}, {"text": "MALTODEXTRINE", "at": 45.28}], "stamp": {"text": "= DU SUCRE", "at": 46.52}}
+  ],
+  "caps": [
+    [0, "Tu donnes des Kinder Délice au goûter ?"], [1.98, "Regarde bien le premier ingrédient."], [4.06, "C'est le sucre."],
+    [5.08, "Avant la farine, avant les œufs."], [7.28, "41 g pour 100 g."], [9.54, "À ton avis, combien de morceaux de sucre"],
+    [11.78, "dans un seul gâteau ?"], [13.2, "1, 2 ou 3 ?"], [14.92, "Réponds en commentaire."], [16.3, "La réponse : plus de 3 morceaux."],
+    [18.94, "Ensuite, 5 additifs,"], [20.72, "de l'huile de palme,"], [22.04, "un Nutri-Score E,"], [23.02, "et c'est classé ultra-transformé."],
+    [25.7, "On ne dit pas de ne plus jamais en manger."], [27.6, "On dit : sache ce que tu donnes."], [30.28, "Pour le goûter, une tranche de pain complet"],
+    [32.28, "et 2 carrés de chocolat noir à 70 %."], [35.18, "Environ 4 fois moins de sucre,"], [37.34, "et zéro additif."], [38.84, "Et retiens cette astuce :"],
+    [40.42, "méfie-toi des sucres cachés."], [42.32, "Sirop de glucose, dextrose,"], [44.46, "fructose, maltodextrine…"], [46.52, "ce sont tous des sucres, sous un autre nom."],
+    [49.24, "Plus il y en a dans la liste,"], [50.76, "plus le produit est sucré."]
+  ]
+}
