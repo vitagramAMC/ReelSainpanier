@@ -58,7 +58,7 @@ footer a { color: var(--ink); }
 
   <form class="card" id="f" novalidate>
     <h2>Reçois ton guide gratuit</h2>
-    <p class="hint">Il s'ouvre juste après, tu pourras l'imprimer ou l'enregistrer.</p>
+    <p class="hint">Il s'ouvre juste après 4 petites questions, tu pourras l'imprimer ou l'enregistrer.</p>
     <label for="prenom">Ton prénom</label>
     <input type="text" id="prenom" name="prenom" autocomplete="given-name" maxlength="60" required>
     <label for="email">Ton e-mail</label>
@@ -99,8 +99,8 @@ f.addEventListener("submit", async (e) => {
       ]);
     }
   } catch (_) { /* on ouvre le guide quoi qu'il arrive */ }
-  try { sessionStorage.setItem("sp_prenom", prenom); } catch (_) {}
-  location.href = "guide.html";
+  try { sessionStorage.setItem("sp_prenom", prenom); sessionStorage.setItem("sp_email", email); } catch (_) {}
+  location.href = "sondage.html";
 });
 </script>
 </body>

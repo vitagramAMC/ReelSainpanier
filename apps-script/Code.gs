@@ -12,7 +12,8 @@
  */
 
 const SHEET_NAME = "Inscrits";
-const HEADERS = ["Date", "Prénom", "E-mail", "Accepte les e-mails", "Source", "Page"];
+const HEADERS = ["Date", "Prénom", "E-mail", "Accepte les e-mails", "Source", "Page",
+  "Besoin principal", "Budget / mois", "Boutique SainPanier", "Produit à décrypter"];
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
@@ -20,6 +21,7 @@ function doPost(e) {
   try {
     const p = (e && e.parameter) || {};
     const email = clean_(p.email, 120).toLowerCase();
+    if (p.action === "sondage") return saveSurvey_(p, email);
     const prenom = clean_(p.prenom, 60);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || !prenom) {
       return json_({ ok: false, error: "invalid" });
@@ -49,6 +51,20 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
+}
+
+// Réponses au sondage : complète la ligne de l'inscrit (retrouvée par son e-mail).
+function saveSurvey_(p, email) {
+  const sheet = sheet_();
+  const last = sheet.getLastRow();
+  if (!email || last < 2) return json_({ ok: false, error: "unknown" });
+  const emails = sheet.getRange(2, 3, last - 1, 1).getValues().map(function (r) { return String(r[0]).toLowerCase(); });
+  const i = emails.lastIndexOf(email);
+  if (i === -1) return json_({ ok: false, error: "unknown" });
+  sheet.getRange(i + 2, 7, 1, 4).setValues([[
+    clean_(p.besoin, 80), clean_(p.budget, 30), clean_(p.boutique, 30), clean_(p.produit, 200)
+  ]]);
+  return json_({ ok: true });
 }
 
 function doGet() {

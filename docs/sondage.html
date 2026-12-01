@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SainPanier – 4 petites questions avant ton guide</title>
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root { --green:#76C713; --ink:#101828; --pale:#F2F9E8; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: "Fira Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--green); }
+.wrap { max-width: 520px; margin: 0 auto; padding: 24px 18px 40px; }
+.brand { display:flex; align-items:center; gap: 12px; margin-bottom: 18px; }
+.brand .logo { width: 44px; height: 44px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 3px #fff; flex-shrink: 0; }
+.brand .logo img { width:100%; height:100%; object-fit: cover; transform: scale(1.04); }
+.brand img.wm { height: 20px; filter: brightness(0) invert(1); }
+h1 { font-family: Anton, Impact, sans-serif; font-weight: 400; color:#fff; font-size: clamp(30px, 8vw, 40px); line-height: 1.06; text-transform: uppercase; margin: 0 0 8px; }
+.sub { font-size: 16px; font-weight: 600; margin: 0 0 18px; }
+.card { background:#fff; border-radius: 18px; padding: 20px 18px; box-shadow: 0 10px 30px rgba(16,24,40,.18); }
+fieldset { border: 0; padding: 0; margin: 0 0 22px; }
+legend { font-weight: 800; font-size: 17px; margin-bottom: 10px; padding: 0; }
+legend small { display:block; font-weight: 400; font-size: 13px; color:#5b6472; margin-top: 2px; }
+.opt { display:flex; gap: 10px; align-items:center; border: 2px solid #e2e8d9; border-radius: 12px; padding: 11px 12px; margin-bottom: 8px; font-size: 15px; cursor: pointer; }
+.opt input { width: 20px; height: 20px; accent-color: var(--green); flex-shrink: 0; margin: 0; }
+.opt:has(input:checked) { border-color: var(--green); background: var(--pale); }
+textarea { width:100%; font: inherit; font-size: 16px; padding: 12px 14px; border: 2px solid #e2e8d9; border-radius: 12px; min-height: 70px; resize: vertical; outline: none; }
+textarea:focus { border-color: var(--green); }
+button { width:100%; font: inherit; font-weight: 800; font-size: 17px; text-transform: uppercase; background: var(--ink); color:#fff; border: 0; border-radius: 999px; padding: 16px; cursor: pointer; }
+button:disabled { opacity: .6; }
+.err { color: #b3261e; font-size: 14px; margin-top: 10px; min-height: 1em; }
+.skip { display:block; text-align:center; margin-top: 14px; font-size: 14px; color: #5b6472; }
+.prog { height: 6px; background: rgba(255,255,255,.45); border-radius: 99px; margin-bottom: 18px; overflow: hidden; }
+.prog i { display:block; height: 100%; width: 0; background: var(--ink); transition: width .25s; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand">
+    <div class="logo"><img src="logo.jpg" alt="SainPanier"></div>
+    <img class="wm" src="wordmark.png" alt="SainPanier">
+  </div>
+  <h1 id="hello">Merci ! Ton guide arrive</h1>
+  <p class="sub">Avant, 4 petites questions (20 secondes) pour qu'on crée ce qui t'aide vraiment.</p>
+  <div class="prog"><i id="bar"></i></div>
+
+  <form class="card" id="f" novalidate>
+    <fieldset>
+      <legend>1. Qu'est-ce qui t'aiderait le plus en ce moment ?</legend>
+      <label class="opt"><input type="radio" name="besoin" value="Savoir quoi acheter à la place des produits pièges">Savoir quoi acheter à la place des produits pièges</label>
+      <label class="opt"><input type="radio" name="besoin" value="Manger sain sans exploser mon budget">Manger sain sans exploser mon budget</label>
+      <label class="opt"><input type="radio" name="besoin" value="Des menus et listes de courses prêts chaque semaine">Avoir des menus et des listes de courses prêts chaque semaine</label>
+      <label class="opt"><input type="radio" name="besoin" value="Être accompagné par une diététicienne">Être accompagné(e) par une diététicienne</label>
+      <label class="opt"><input type="radio" name="besoin" value="Perdre du poids sans régime">Perdre du poids sans régime</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. Combien serais-tu prêt(e) à mettre par mois pour ça ?</legend>
+      <label class="opt"><input type="radio" name="budget" value="Rien">Rien</label>
+      <label class="opt"><input type="radio" name="budget" value="Moins de 10 €">Moins de 10 €</label>
+      <label class="opt"><input type="radio" name="budget" value="10 à 30 €">10 à 30 €</label>
+      <label class="opt"><input type="radio" name="budget" value="Plus de 30 €">Plus de 30 €</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. Tu aimerais pouvoir acheter directement chez SainPanier des produits sains, sélectionnés ou créés par SainPanier ?</legend>
+      <label class="opt"><input type="radio" name="boutique" value="Oui, alimentaires">Oui, des produits alimentaires</label>
+      <label class="opt"><input type="radio" name="boutique" value="Oui, cosmétiques">Oui, des cosmétiques</label>
+      <label class="opt"><input type="radio" name="boutique" value="Oui, les deux">Oui, les deux</label>
+      <label class="opt"><input type="radio" name="boutique" value="Non">Non, pas intéressé(e)</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. Quel produit veux-tu qu'on décrypte dans une prochaine vidéo ?<small>Facultatif</small></legend>
+      <textarea name="produit" maxlength="200" placeholder="Ex. : les céréales de mes enfants, ma pâte à tartiner…"></textarea>
+    </fieldset>
+
+    <button type="submit" id="go">Voir mon guide</button>
+    <div class="err" id="err" role="alert"></div>
+    <a class="skip" href="guide.html">Passer les questions</a>
+  </form>
+</main>
+<script>
+// Même adresse que sur la page d'accueil (Apps Script). À remplir une fois le script déployé.
+const SHEET_URL = "";
+
+let email = "", prenom = "";
+try { email = sessionStorage.getItem("sp_email") || ""; prenom = sessionStorage.getItem("sp_prenom") || ""; } catch (_) {}
+if (prenom) document.getElementById("hello").textContent = "Merci " + prenom + " ! Ton guide arrive";
+
+const f = document.getElementById("f");
+const bar = document.getElementById("bar");
+const err = document.getElementById("err");
+const btn = document.getElementById("go");
+const progress = () => {
+  const n = ["besoin", "budget", "boutique"].filter((k) => f.querySelector(`input[name="${k}"]:checked`)).length
+    + (f.produit.value.trim() ? 1 : 0);
+  bar.style.width = (n / 4 * 100) + "%";
+};
+f.addEventListener("change", progress);
+f.addEventListener("input", progress);
+
+f.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  err.textContent = "";
+  const val = (k) => (f.querySelector(`input[name="${k}"]:checked`) || {}).value || "";
+  const besoin = val("besoin"), budget = val("budget"), boutique = val("boutique");
+  if (!besoin || !budget || !boutique) { err.textContent = "Réponds aux 3 premières questions (la 4e est facultative)."; return; }
+  btn.disabled = true; btn.textContent = "Un instant…";
+  const body = new URLSearchParams({ action: "sondage", email, besoin, budget, boutique, produit: f.produit.value.trim() });
+  try {
+    if (SHEET_URL && email) {
+      await Promise.race([
+        fetch(SHEET_URL, { method: "POST", mode: "no-cors", body }),
+        new Promise((r) => setTimeout(r, 4000))
+      ]);
+    }
+  } catch (_) {}
+  location.href = "guide.html";
+});
+</script>
+</body>
+</html>
