@@ -1,0 +1,249 @@
+{
+ "voice": "audio/v18.mp3",
+ "voiceDur": 51.33,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Cacahuètes grillées salées Bénénuts (3168930007340)",
+ "segs": [
+  {
+   "type": "bignum",
+   "value": 54,
+   "unit": "g",
+   "sub": "DE GRAS POUR 100 g",
+   "decimals": 0,
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "PAS FORCÉMENT UNE MAUVAISE NOUVELLE",
+   "pill": "MAIS ATTENTION",
+   "t": 4.56
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "BONNES GRAISSES, LISTE COURTE",
+   "items": [
+    {
+     "text": "CACAHUÈTES",
+     "at": 11.78
+    },
+    {
+     "text": "HUILE DE TOURNESOL",
+     "at": 12.5
+    },
+    {
+     "text": "SEL",
+     "at": 13.74
+    }
+   ],
+   "t": 7.56
+  },
+  {
+   "type": "quiz",
+   "question": "LE VRAI PROBLÈME ?",
+   "options": [
+    {
+     "text": "LE GRAS",
+     "at": 16.56
+    },
+    {
+     "text": "LE SEL",
+     "at": 17.28
+    },
+    {
+     "text": "LA QUANTITÉ",
+     "at": 17.7
+    }
+   ],
+   "ctaAt": 19.16,
+   "t": 14.5
+  },
+  {
+   "type": "statement",
+   "title": "LA QUANTITÉ… ET LE SEL",
+   "pill": "LA RÉPONSE",
+   "sub": "1 g DE SEL POUR 100 g",
+   "subAt": 22.98,
+   "t": 20.72
+  },
+  {
+   "type": "scores",
+   "ns": "C",
+   "t": 27.57
+  },
+  {
+   "type": "alt",
+   "title": "BÉNÉNUTS NON SALÉES",
+   "lines": [
+    "Mêmes cacahuètes, zéro sel ajouté"
+   ],
+   "stats": [
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 37.36
+    },
+    {
+     "text": "UNE PETITE POIGNÉE",
+     "at": 39.4
+    }
+   ],
+   "t": 28.86
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "COMPARE POUR 100 g",
+   "items": [
+    {
+     "text": "POUR 100 g : OUI",
+     "at": 44.06
+    },
+    {
+     "text": "PAR PORTION : NON",
+     "at": 45.12
+    },
+    {
+     "text": "LA PORTION = CHOIX DE LA MARQUE",
+     "at": 47.5
+    }
+   ],
+   "stamp": {
+    "text": "SOUVENT TROP PETITE",
+    "at": 49.26
+   },
+   "t": 41.18
+  }
+ ],
+ "caps": [
+  [
+   0.34,
+   "54 g de gras pour 100 g."
+  ],
+  [
+   2.6,
+   "Plus de la moitié du paquet."
+  ],
+  [
+   4.56,
+   "Mais attention,"
+  ],
+  [
+   5.44,
+   "ce n'est pas forcément une mauvaise nouvelle."
+  ],
+  [
+   7.56,
+   "Les cacahuètes sont naturellement riches en bonnes graisses,"
+  ],
+  [
+   10.08,
+   "et la liste est courte :"
+  ],
+  [
+   11.78,
+   "cacahuètes, huile de tournesol, sel."
+  ],
+  [
+   14.5,
+   "Le vrai problème, à ton avis :"
+  ],
+  [
+   16.56,
+   "le gras, le sel,"
+  ],
+  [
+   17.7,
+   "ou la quantité ?"
+  ],
+  [
+   19.16,
+   "Réponds en commentaire."
+  ],
+  [
+   20.72,
+   "C'est surtout la quantité, et le sel."
+  ],
+  [
+   22.98,
+   "Un gramme de sel pour 100 g,"
+  ],
+  [
+   25.12,
+   "et un paquet ouvert à l'apéro,"
+  ],
+  [
+   26.82,
+   "ça part vite."
+  ],
+  [
+   27.57,
+   "Nutri-Score C."
+  ],
+  [
+   28.86,
+   "Le bon réflexe ?"
+  ],
+  [
+   30.22,
+   "Garde les cacahuètes, mais enlève le sel."
+  ],
+  [
+   33.2,
+   "Les Bénénuts grillées non salées :"
+  ],
+  [
+   35.08,
+   "mêmes cacahuètes, zéro sel ajouté, Nutri-Score A."
+  ],
+  [
+   39.06,
+   "Et sers-toi une petite poignée dans un bol."
+  ],
+  [
+   41.18,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.42,
+   "compare toujours les valeurs pour 100 g,"
+  ],
+  [
+   45.12,
+   "jamais pour une portion."
+  ],
+  [
+   46.72,
+   "La portion,"
+  ],
+  [
+   47.5,
+   "c'est la marque qui la choisit,"
+  ],
+  [
+   48.98,
+   "et elle est souvent plus petite"
+  ],
+  [
+   50.14,
+   "que ce qu'on mange vraiment."
+  ]
+ ]
+}

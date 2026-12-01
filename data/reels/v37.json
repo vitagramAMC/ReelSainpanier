@@ -1,0 +1,263 @@
+{
+ "voice": "audio/v37.mp3",
+ "voiceDur": 55.8,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Pasta Box fusilli bolognaise Sodebo (3242272252054)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "NUTRI-SCORE B… ET ?",
+   "pill": "PASTA BOX SODEBO",
+   "t": 0
+  },
+  {
+   "type": "scores",
+   "ns": "B",
+   "t": 2.56
+  },
+  {
+   "type": "quiz",
+   "question": "POURQUOI EST-ELLE ULTRA-TRANSFORMÉE ?",
+   "options": [],
+   "ctaAt": 8.68,
+   "t": 5.18
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "CONSERVATEURS",
+   "items": [
+    {
+     "name": "Sorbate de potassium",
+     "at": 12.2,
+     "code": "E202"
+    },
+    {
+     "name": "Acétates",
+     "at": 13.74
+    }
+   ],
+   "extra": {
+    "text": "DES SEMAINES AU FRAIS",
+    "at": 14.8
+   },
+   "t": 10.3
+  },
+  {
+   "type": "tip",
+   "label": "LE NUTRI-SCORE",
+   "title": "IL REGARDE…",
+   "items": [
+    {
+     "text": "SUCRE, SEL, GRAS, FIBRES",
+     "at": 19.24
+    },
+    {
+     "text": "PAS LES ADDITIFS",
+     "at": 22.2
+    }
+   ],
+   "stamp": {
+    "text": "REGARDE LES DEUX",
+    "at": 24.5
+   },
+   "t": 18.24
+  },
+  {
+   "type": "statement",
+   "title": "1,8 g DE SEL",
+   "pill": "1 BOX",
+   "t": 26.64
+  },
+  {
+   "type": "alt",
+   "title": "CÉRÉAL BIO FAÇON CHILI",
+   "lines": [
+    "Haricots rouges, soja, tomate"
+   ],
+   "stats": [
+    {
+     "text": "0 ADDITIF",
+     "at": 32.84
+    },
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 38.65
+    },
+    {
+     "text": "OU TES PÂTES DE LA VEILLE",
+     "at": 40.26
+    }
+   ],
+   "t": 30.44
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 45.22
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 49.12
+    },
+    {
+     "text": "ARÔMES",
+     "at": 52.1
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 52.7
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 53.0
+    }
+   ],
+   "t": 42.84
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "La Pasta Box affiche un Nutri-Score B."
+  ],
+  [
+   2.56,
+   "Alors, c'est sain ?"
+  ],
+  [
+   4.04,
+   "Pas si simple."
+  ],
+  [
+   5.18,
+   "À ton avis,"
+  ],
+  [
+   6.0,
+   "pourquoi est-elle quand même classée ultra-transformée ?"
+  ],
+  [
+   8.68,
+   "Réponds en commentaire."
+  ],
+  [
+   10.3,
+   "À cause de ses conservateurs :"
+  ],
+  [
+   12.06,
+   "du sorbate de potassium et des acétates."
+  ],
+  [
+   14.8,
+   "Ils permettent de garder des pâtes"
+  ],
+  [
+   16.02,
+   "déjà cuites plusieurs semaines au frais."
+  ],
+  [
+   18.24,
+   "Le Nutri-Score regarde le sucre, le sel,"
+  ],
+  [
+   20.94,
+   "le gras, les fibres."
+  ],
+  [
+   22.2,
+   "Il ne regarde pas les additifs."
+  ],
+  [
+   24.5,
+   "C'est pour ça qu'il faut toujours"
+  ],
+  [
+   25.86,
+   "regarder les deux."
+  ],
+  [
+   26.64,
+   "Une box,"
+  ],
+  [
+   27.86,
+   "c'est aussi 1,8 g de sel."
+  ],
+  [
+   30.44,
+   "Pour un repas rapide au bureau,"
+  ],
+  [
+   32.0,
+   "il existe des plats sans additif."
+  ],
+  [
+   34.16,
+   "Le Façon Chili de Céréal Bio,"
+  ],
+  [
+   35.86,
+   "par exemple :"
+  ],
+  [
+   36.64,
+   "haricots rouges, soja, tomate, Nutri-Score A."
+  ],
+  [
+   40.26,
+   "Ou tes propres pâtes de la veille,"
+  ],
+  [
+   41.76,
+   "dans une boîte."
+  ],
+  [
+   42.84,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.42,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   46.98,
+   "il regarde la transformation."
+  ],
+  [
+   49.12,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   50.82,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   52.4,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ]
+}

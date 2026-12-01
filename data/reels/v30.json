@@ -1,0 +1,283 @@
+{
+ "voice": "audio/v30.mp3",
+ "voiceDur": 55.56,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Pains au chocolat Pasquier (3256540001008)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "4 ADDITIFS",
+   "pill": "PAINS AU CHOCOLAT PASQUIER",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "UN VRAI PAIN AU CHOCOLAT",
+   "title": "LA RECETTE DE BASE",
+   "items": [
+    {
+     "text": "FARINE",
+     "at": 3.92
+    },
+    {
+     "text": "BEURRE",
+     "at": 4.82
+    },
+    {
+     "text": "CHOCOLAT",
+     "at": 5.54
+    },
+    {
+     "text": "LEVURE",
+     "at": 6.34
+    }
+   ],
+   "t": 1.94
+  },
+  {
+   "type": "chips",
+   "count": 4,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Émulsifiants",
+     "at": 12.91,
+     "code": "E471"
+    },
+    {
+     "name": "Gomme de guar",
+     "at": 14.12,
+     "code": "E412"
+    },
+    {
+     "name": "Acide ascorbique",
+     "at": 15.3,
+     "code": "E300"
+    }
+   ],
+   "extra": {
+    "text": "+ HUILE DE COLZA",
+    "at": 9.8
+   },
+   "t": 7.12
+  },
+  {
+   "type": "quiz",
+   "question": "GRAISSES SATURÉES DANS 1 PAIN AU CHOCOLAT ?",
+   "options": [
+    {
+     "text": "2 g",
+     "at": 20.31
+    },
+    {
+     "text": "4 g",
+     "at": 20.87
+    },
+    {
+     "text": "8 g",
+     "at": 21.88
+    }
+   ],
+   "ctaAt": 22.76,
+   "t": 16.14
+  },
+  {
+   "type": "statement",
+   "title": "≈ 4,5 g",
+   "pill": "LA RÉPONSE",
+   "sub": "+ DE 6 g DE SUCRE",
+   "subAt": 25.94,
+   "t": 23.8
+  },
+  {
+   "type": "statement",
+   "title": "ASSOCIÉ À UN RISQUE CARDIOVASCULAIRE",
+   "pill": "E471",
+   "sub": "ÉTUDE FRANÇAISE, 2023",
+   "subAt": 35.52,
+   "t": 28.22
+  },
+  {
+   "type": "alt",
+   "title": "BOULANGERIE ARTISANALE",
+   "lines": [
+    "Recette souvent plus courte"
+   ],
+   "stats": [
+    {
+     "text": "DEMANDE COMMENT ILS LES FONT",
+     "at": 42.3
+    }
+   ],
+   "t": 37.46
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 48.42
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 50.28
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 52.84
+   },
+   "t": 44.28
+  }
+ ],
+ "caps": [
+  [
+   0.2,
+   "4 additifs dans un pain au chocolat."
+  ],
+  [
+   1.94,
+   "Un vrai pain au chocolat,"
+  ],
+  [
+   3.68,
+   "c'est de la farine, du beurre,"
+  ],
+  [
+   5.54,
+   "du chocolat, de la levure."
+  ],
+  [
+   7.12,
+   "Dans celui de Pasquier,"
+  ],
+  [
+   8.84,
+   "on trouve en plus de l'huile de colza,"
+  ],
+  [
+   10.78,
+   "des émulsifiants, dont le E471,"
+  ],
+  [
+   13.84,
+   "de la gomme de guar et"
+  ],
+  [
+   14.32,
+   "de l'acide ascorbique."
+  ],
+  [
+   16.14,
+   "À ton avis,"
+  ],
+  [
+   17.48,
+   "combien de graisses saturées dans un"
+  ],
+  [
+   19.14,
+   "seul pain au chocolat ?"
+  ],
+  [
+   20.31,
+   "2, 4 ou 8 g ?"
+  ],
+  [
+   22.76,
+   "Réponds en commentaire."
+  ],
+  [
+   23.8,
+   "Environ 4,5 g."
+  ],
+  [
+   25.94,
+   "Et plus de 6 g de sucre."
+  ],
+  [
+   28.22,
+   "Les mono- et diglycérides d'acides gras,"
+  ],
+  [
+   30.82,
+   "le E471,"
+  ],
+  [
+   32.64,
+   "ont été associés à un risque"
+  ],
+  [
+   33.94,
+   "cardiovasculaire plus élevé dans une étude"
+  ],
+  [
+   36.2,
+   "française de 2023."
+  ],
+  [
+   37.46,
+   "Pour le week-end,"
+  ],
+  [
+   38.98,
+   "préfère une boulangerie artisanale :"
+  ],
+  [
+   40.56,
+   "la recette est souvent plus courte."
+  ],
+  [
+   42.3,
+   "Et demande-leur comment ils les font."
+  ],
+  [
+   44.28,
+   "Et retiens cette astuce :"
+  ],
+  [
+   45.84,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   48.42,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   50.06,
+   "mais plus la liste est longue,"
+  ],
+  [
+   51.54,
+   "plus le produit est transformé."
+  ],
+  [
+   52.84,
+   "Moins de codes E,"
+  ],
+  [
+   54.34,
+   "c'est souvent bon signe."
+  ]
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "voice": "audio/v25.mp3",
+ "voiceDur": 55.33,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Jambon supérieur Fleury Michon (3095759526014)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "NITRITE OU PAS ?",
+   "pill": "JAMBON SUPÉRIEUR FLEURY MICHON",
+   "t": 0
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "EN FIN DE LISTE",
+   "items": [
+    {
+     "name": "Ascorbate de sodium",
+     "at": 4.81,
+     "code": "E301"
+    },
+    {
+     "name": "Nitrite de sodium",
+     "at": 7.82,
+     "code": "E250"
+    }
+   ],
+   "t": 2.38
+  },
+  {
+   "type": "quiz",
+   "question": "À QUOI SERT LE NITRITE ?",
+   "options": [
+    {
+     "text": "LA CONSERVATION",
+     "at": 13.98
+    },
+    {
+     "text": "LA COULEUR ROSE",
+     "at": 15.3
+    },
+    {
+     "text": "LES DEUX",
+     "at": 16.0
+    }
+   ],
+   "ctaAt": 17.0,
+   "t": 10.98
+  },
+  {
+   "type": "statement",
+   "title": "LES DEUX",
+   "pill": "LA RÉPONSE",
+   "sub": "SANS NITRITE, LE JAMBON SERAIT GRIS",
+   "subAt": 19.5,
+   "t": 18.58
+  },
+  {
+   "type": "statement",
+   "title": "NITRITES : LIEN AVEC LE CANCER COLORECTAL CONFIRMÉ",
+   "pill": "ANSES, 2022",
+   "sub": "RÉDUIRE L'EXPOSITION",
+   "subAt": 29.42,
+   "t": 22.74
+  },
+  {
+   "type": "alt",
+   "title": "LE SUPÉRIEUR SANS NITRITE",
+   "lines": [
+    "Fleury Michon",
+    "Vinaigre et bouillons de légumes"
+   ],
+   "stats": [
+    {
+     "text": "MÊME RAYON, MÊME MARQUE",
+     "at": 41.12
+    }
+   ],
+   "t": 31.6
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 48.68
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 50.12
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 53.1
+   },
+   "t": 44.7
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Tu achètes ce jambon supérieur Fleury Michon ?"
+  ],
+  [
+   2.38,
+   "Regarde la fin de la liste."
+  ],
+  [
+   4.08,
+   "Antioxydant :"
+  ],
+  [
+   4.81,
+   "ascorbate de sodium."
+  ],
+  [
+   6.62,
+   "Conservateur :"
+  ],
+  [
+   7.82,
+   "nitrite de sodium, le E250."
+  ],
+  [
+   10.98,
+   "À ton avis,"
+  ],
+  [
+   11.82,
+   "à quoi sert le nitrite dans"
+  ],
+  [
+   12.32,
+   "le jambon ?"
+  ],
+  [
+   13.98,
+   "À la conservation, à la couleur rose,"
+  ],
+  [
+   16.0,
+   "ou les deux ?"
+  ],
+  [
+   17.0,
+   "Réponds en commentaire."
+  ],
+  [
+   18.58,
+   "Les deux."
+  ],
+  [
+   19.5,
+   "Sans nitrite,"
+  ],
+  [
+   20.46,
+   "le jambon cuit serait plutôt gris."
+  ],
+  [
+   22.74,
+   "Le problème :"
+  ],
+  [
+   23.76,
+   "en 2022,"
+  ],
+  [
+   24.96,
+   "l'Anses a confirmé le lien entre"
+  ],
+  [
+   26.65,
+   "nitrites et risque de cancer colorectal,"
+  ],
+  [
+   28.9,
+   "et recommande d'en réduire l'exposition."
+  ],
+  [
+   31.6,
+   "La bonne nouvelle ?"
+  ],
+  [
+   32.72,
+   "La même marque fait mieux."
+  ],
+  [
+   34.26,
+   "Le jambon Le Supérieur sans nitrite"
+  ],
+  [
+   36.1,
+   "de Fleury Michon :"
+  ],
+  [
+   37.44,
+   "conservé avec du vinaigre et des"
+  ],
+  [
+   39.08,
+   "bouillons de légumes, sans nitrite."
+  ],
+  [
+   41.12,
+   "Même rayon, même marque,"
+  ],
+  [
+   42.84,
+   "il suffit de regarder l'étiquette."
+  ],
+  [
+   44.7,
+   "Et retiens cette astuce :"
+  ],
+  [
+   46.28,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   48.68,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   50.02,
+   "mais plus la liste est longue,"
+  ],
+  [
+   51.46,
+   "plus le produit est transformé."
+  ],
+  [
+   53.1,
+   "Moins de codes E,"
+  ],
+  [
+   54.16,
+   "c'est souvent bon signe."
+  ]
+ ]
+}

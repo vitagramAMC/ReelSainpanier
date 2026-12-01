@@ -1,0 +1,276 @@
+{
+ "voice": "audio/v16.mp3",
+ "voiceDur": 53.71,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Special K nature Kellogg's (5050083739811)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "15 % DE SUCRE",
+   "pill": "SPECIAL K NATURE",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "LE SUCRE EN 3e",
+   "items": [
+    {
+     "text": "3e : SUCRE",
+     "at": 6.24
+    },
+    {
+     "text": "APRÈS LE RIZ",
+     "at": 8.52
+    },
+    {
+     "text": "ET LE BLÉ COMPLET",
+     "at": 9.6
+    }
+   ],
+   "t": 4.68
+  },
+  {
+   "type": "statement",
+   "title": "AUCUN ADDITIF",
+   "pill": "BONNE NOUVELLE",
+   "t": 10.62
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE SEL POUR 100 g ?",
+   "options": [
+    {
+     "text": "0,1 g",
+     "at": 16.11
+    },
+    {
+     "text": "0,5 g",
+     "at": 17.19
+    },
+    {
+     "text": "1 g",
+     "at": 18.28
+    }
+   ],
+   "ctaAt": 19.92,
+   "t": 13.02
+  },
+  {
+   "type": "statement",
+   "title": "1 g DE SEL",
+   "pill": "LA RÉPONSE",
+   "sub": "AUTANT QUE CERTAINES CHIPS",
+   "subAt": 22.62,
+   "t": 21.52
+  },
+  {
+   "type": "scores",
+   "ns": "C",
+   "t": 24.13
+  },
+  {
+   "type": "statement",
+   "title": "PAS L'ALIMENT MINCEUR QU'ON IMAGINE",
+   "t": 25.58
+  },
+  {
+   "type": "alt",
+   "title": "WEETABIX",
+   "lines": [
+    "+ fruits rouges"
+   ],
+   "stats": [
+    {
+     "text": "4,2 g DE SUCRE",
+     "at": 32.12
+    },
+    {
+     "text": "95 % BLÉ COMPLET",
+     "at": 34.0
+    },
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 36.13
+    }
+   ],
+   "t": 30.22
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "RETOURNE LE PAQUET",
+   "items": [
+    {
+     "text": "DEVANT : LA PUB",
+     "at": 43.38
+    },
+    {
+     "text": "DOS : LES INGRÉDIENTS",
+     "at": 46.04
+    },
+    {
+     "text": "+ LE TABLEAU NUTRITIONNEL",
+     "at": 48.8
+    }
+   ],
+   "stamp": {
+    "text": "ÇA, C'EST LA LOI",
+    "at": 50.26
+   },
+   "t": 41.84
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Les céréales qu'on associe à la ligne…"
+  ],
+  [
+   1.82,
+   "contiennent 15 % de sucre."
+  ],
+  [
+   4.68,
+   "Dans Special K nature,"
+  ],
+  [
+   6.24,
+   "le sucre arrive en 3ème ingrédient,"
+  ],
+  [
+   8.24,
+   "juste après le riz et le blé complet."
+  ],
+  [
+   10.62,
+   "Bonne nouvelle :"
+  ],
+  [
+   11.62,
+   "aucun additif."
+  ],
+  [
+   13.02,
+   "Mais à ton avis,"
+  ],
+  [
+   14.32,
+   "combien de sel pour 100 g ?"
+  ],
+  [
+   16.11,
+   "0,1, 0,5,"
+  ],
+  [
+   18.28,
+   "ou un gramme ?"
+  ],
+  [
+   19.92,
+   "Réponds en commentaire."
+  ],
+  [
+   21.52,
+   "C'est un gramme."
+  ],
+  [
+   22.62,
+   "Autant que dans certaines chips."
+  ],
+  [
+   24.13,
+   "Nutri-Score C."
+  ],
+  [
+   25.58,
+   "Ce n'est pas un mauvais produit,"
+  ],
+  [
+   27.58,
+   "mais ce n'est pas l'aliment minceur qu'on imagine."
+  ],
+  [
+   30.22,
+   "L'alternative :"
+  ],
+  [
+   31.42,
+   "les Weetabix."
+  ],
+  [
+   32.12,
+   "4,2 g de sucre,"
+  ],
+  [
+   34.0,
+   "95 % de blé complet,"
+  ],
+  [
+   36.13,
+   "Nutri-Score A."
+  ],
+  [
+   37.64,
+   "Ajoute des fruits rouges pour le goût,"
+  ],
+  [
+   39.12,
+   "et tu as un vrai petit-déjeuner"
+  ],
+  [
+   40.64,
+   "qui tient au corps."
+  ],
+  [
+   41.84,
+   "Et retiens cette astuce :"
+  ],
+  [
+   43.38,
+   "le devant du paquet,"
+  ],
+  [
+   44.48,
+   "c'est de la publicité."
+  ],
+  [
+   46.04,
+   "Le dos du paquet,"
+  ],
+  [
+   47.08,
+   "avec la liste des ingrédients et"
+  ],
+  [
+   48.66,
+   "le tableau nutritionnel,"
+  ],
+  [
+   49.84,
+   "c'est ce que la loi oblige à écrire."
+  ],
+  [
+   52.14,
+   "C'est là qu'il faut regarder."
+  ]
+ ]
+}

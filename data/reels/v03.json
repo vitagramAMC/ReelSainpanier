@@ -1,0 +1,282 @@
+{
+ "voice": "audio/v03.mp3",
+ "voiceDur": 59.64,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Coca-Cola sans sucres (5449000214799)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "ZÉRO SUCRE ≠ ZÉRO SOUCI",
+   "pill": "COCA-COLA SANS SUCRES",
+   "t": 0
+  },
+  {
+   "type": "chips",
+   "count": 6,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Colorant caramel",
+     "at": 6.96
+    },
+    {
+     "name": "Acide phosphorique",
+     "at": 8.48
+    },
+    {
+     "name": "Correcteur d'acidité",
+     "at": 9.76
+    },
+    {
+     "name": "Aspartame",
+     "at": 13.15
+    },
+    {
+     "name": "Acésulfame K",
+     "at": 13.76
+    },
+    {
+     "name": "Stévia",
+     "at": 15.46
+    }
+   ],
+   "t": 3.5
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN D'ÉDULCORANTS DANS UNE CANETTE ?",
+   "options": [
+    {
+     "text": "1",
+     "at": 19.03
+    },
+    {
+     "text": "2",
+     "at": 19.55
+    },
+    {
+     "text": "3",
+     "at": 20.06
+    }
+   ],
+   "ctaAt": 21.12,
+   "t": 16.0
+  },
+  {
+   "type": "statement",
+   "title": "3 ÉDULCORANTS",
+   "pill": "LA RÉPONSE",
+   "sub": "ASPARTAME · ACÉSULFAME K · STÉVIA",
+   "t": 22.68
+  },
+  {
+   "type": "statement",
+   "title": "CANCÉROGÈNE POSSIBLE (CIRC, 2023)",
+   "pill": "ASPARTAME",
+   "sub": "DOSE JOURNALIÈRE ADMISSIBLE MAINTENUE",
+   "subAt": 31.16,
+   "t": 23.78
+  },
+  {
+   "type": "statement",
+   "title": "ATTAQUE L'ÉMAIL DES DENTS",
+   "pill": "ACIDE PHOSPHORIQUE",
+   "t": 36.26
+  },
+  {
+   "type": "nuance",
+   "ok": "DE TEMPS EN TEMPS : PAS UN DRAME",
+   "okAt": 38.9,
+   "warn": "TOUS LES JOURS : CHANGE",
+   "warnAt": 41.46,
+   "title": "ON ARRÊTE TOUT ?",
+   "t": 38.9
+  },
+  {
+   "type": "alt",
+   "title": "EAU PÉTILLANTE",
+   "lines": [
+    "+ un trait de citron pressé"
+   ],
+   "stats": [
+    {
+     "text": "LES BULLES",
+     "at": 46.12
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 46.82
+    }
+   ],
+   "t": 43.1
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 52.74
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 54.32
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 56.86
+   },
+   "t": 48.7
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non,"
+  ],
+  [
+   0.76,
+   "zéro sucre ne veut pas dire zéro souci."
+  ],
+  [
+   3.5,
+   "Dans un Coca-Cola sans sucres,"
+  ],
+  [
+   5.18,
+   "il y a 6 additifs."
+  ],
+  [
+   6.88,
+   "Un colorant caramel, de l'acide phosphorique,"
+  ],
+  [
+   9.64,
+   "un correcteur d'acidité, et 3 édulcorants :"
+  ],
+  [
+   13.15,
+   "aspartame, acésulfame K et stévia."
+  ],
+  [
+   16.0,
+   "À ton avis,"
+  ],
+  [
+   16.88,
+   "combien d'édulcorants différents dans une canette ?"
+  ],
+  [
+   19.03,
+   "1, 2 ou 3 ?"
+  ],
+  [
+   21.12,
+   "Réponds en commentaire."
+  ],
+  [
+   22.68,
+   "C'est 3."
+  ],
+  [
+   23.78,
+   "Pour l'aspartame,"
+  ],
+  [
+   24.88,
+   "le Centre international de recherche sur"
+  ],
+  [
+   26.72,
+   "le cancer l'a classé en 2023"
+  ],
+  [
+   29.02,
+   "comme cancérogène possible,"
+  ],
+  [
+   31.16,
+   "tout en gardant la dose journalière admissible,"
+  ],
+  [
+   33.62,
+   "très au-dessus d'une consommation normale."
+  ],
+  [
+   36.26,
+   "Et l'acide phosphorique attaque l'émail des dents."
+  ],
+  [
+   38.9,
+   "Une canette de temps en temps,"
+  ],
+  [
+   40.24,
+   "ce n'est pas un drame."
+  ],
+  [
+   41.46,
+   "Mais si tu en bois tous les jours,"
+  ],
+  [
+   43.1,
+   "essaie une eau pétillante avec un"
+  ],
+  [
+   44.68,
+   "trait de citron pressé :"
+  ],
+  [
+   46.12,
+   "les bulles, sans aucun additif."
+  ],
+  [
+   48.7,
+   "Et retiens cette astuce :"
+  ],
+  [
+   50.3,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   52.74,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   54.14,
+   "mais plus la liste est longue,"
+  ],
+  [
+   55.58,
+   "plus le produit est transformé."
+  ],
+  [
+   56.86,
+   "Moins de codes E,"
+  ],
+  [
+   58.36,
+   "c'est souvent bon signe."
+  ]
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "voice": "audio/v29.mp3",
+ "voiceDur": 51.96,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Kiri crème (3073781131888)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "32 % DE CRÈME",
+   "pill": "KIRI CRÈME",
+   "t": 0
+  },
+  {
+   "type": "bars",
+   "title": "LA LISTE",
+   "unit": "%",
+   "rows": [
+    {
+     "label": "LAIT",
+     "value": 53,
+     "at": 4.07
+    },
+    {
+     "label": "CRÈME",
+     "value": 32,
+     "at": 6.18,
+     "hot": true
+    }
+   ],
+   "t": 2.36
+  },
+  {
+   "type": "quiz",
+   "question": "GRAISSES SATURÉES POUR 100 g ?",
+   "options": [
+    {
+     "text": "5 g",
+     "at": 11.48
+    },
+    {
+     "text": "10 g",
+     "at": 11.89
+    },
+    {
+     "text": "≈ 20 g",
+     "at": 12.72
+    }
+   ],
+   "ctaAt": 14.1,
+   "t": 8.1
+  },
+  {
+   "type": "bignum",
+   "value": 19.5,
+   "unit": "g",
+   "sub": "DE GRAISSES SATURÉES / 100 g",
+   "decimals": 1,
+   "t": 15.09
+  },
+  {
+   "type": "statement",
+   "title": "AUCUN ADDITIF",
+   "pill": "BONNE NOUVELLE",
+   "t": 19.78
+  },
+  {
+   "type": "scores",
+   "ns": "D",
+   "nova": 4,
+   "novaAt": 23.88,
+   "t": 21.98
+  },
+  {
+   "type": "nuance",
+   "ok": "DE TEMPS EN TEMPS : PAS GRAVE",
+   "okAt": 28.12,
+   "warn": "TOUS LES JOURS : PLUS LÉGER",
+   "warnAt": 31.74,
+   "title": "ALORS ?",
+   "t": 28.12
+  },
+  {
+   "type": "alt",
+   "title": "FROMAGE BLANC NATURE",
+   "lines": [
+    "Il se tartine aussi"
+   ],
+   "stats": [
+    {
+     "text": "BEAUCOUP MOINS GRAS",
+     "at": 35.68
+    },
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 36.67
+    }
+   ],
+   "t": 34.04
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 41.9
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 45.5
+    },
+    {
+     "text": "ARÔMES",
+     "at": 48.46
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 49.06
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 49.36
+    }
+   ],
+   "t": 39.54
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Kiri,"
+  ],
+  [
+   0.6,
+   "c'est du fromage ou de la crème ?"
+  ],
+  [
+   2.36,
+   "Regarde la liste."
+  ],
+  [
+   3.25,
+   "Lait pasteurisé :"
+  ],
+  [
+   4.07,
+   "53 %."
+  ],
+  [
+   5.7,
+   "Crème :"
+  ],
+  [
+   6.18,
+   "32 %."
+  ],
+  [
+   8.1,
+   "À ton avis,"
+  ],
+  [
+   9.06,
+   "combien de graisses saturées pour 100 g ?"
+  ],
+  [
+   11.48,
+   "5, 10 ou presque 20 g ?"
+  ],
+  [
+   14.1,
+   "Réponds en commentaire."
+  ],
+  [
+   15.09,
+   "19,5 g."
+  ],
+  [
+   17.54,
+   "Plus 1,3 g de sel."
+  ],
+  [
+   19.78,
+   "Bonne nouvelle :"
+  ],
+  [
+   20.76,
+   "aucun additif."
+  ],
+  [
+   21.98,
+   "Mais Nutri-Score D,"
+  ],
+  [
+   23.6,
+   "et classé ultra-transformé à cause des"
+  ],
+  [
+   25.86,
+   "concentrés de protéines et de minéraux du lait."
+  ],
+  [
+   28.12,
+   "Un Kiri dans la boîte à"
+  ],
+  [
+   29.56,
+   "goûter de temps en temps,"
+  ],
+  [
+   30.66,
+   "ce n'est pas grave."
+  ],
+  [
+   31.74,
+   "Pour tous les jours,"
+  ],
+  [
+   32.7,
+   "un fromage frais plus léger,"
+  ],
+  [
+   34.04,
+   "comme un fromage blanc nature :"
+  ],
+  [
+   35.68,
+   "beaucoup moins gras, Nutri-Score A,"
+  ],
+  [
+   38.08,
+   "et il se tartine aussi."
+  ],
+  [
+   39.54,
+   "Et retiens cette astuce :"
+  ],
+  [
+   41.06,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   43.66,
+   "il regarde la transformation."
+  ],
+  [
+   45.5,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   47.2,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   48.76,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ]
+}

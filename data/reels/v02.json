@@ -1,0 +1,262 @@
+{
+ "voice": "audio/v02.mp3",
+ "voiceDur": 60.11,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Cristaline",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "UNE MARQUE, PLUSIEURS EAUX",
+   "pill": "CRISTALINE",
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "+ DE 20 SOURCES",
+   "pill": "1 MARQUE",
+   "sub": "LA COMPOSITION CHANGE",
+   "subAt": 10.3,
+   "t": 3.57
+  },
+  {
+   "type": "bars",
+   "title": "SUR CETTE FICHE (PAR LITRE)",
+   "unit": "mg",
+   "rows": [
+    {
+     "label": "CALCIUM",
+     "value": 39,
+     "at": 13.27
+    },
+    {
+     "label": "MAGNÉSIUM",
+     "value": 25,
+     "at": 15.48
+    },
+    {
+     "label": "SODIUM",
+     "value": 19,
+     "at": 16.97
+    },
+    {
+     "label": "NITRATES",
+     "value": 1,
+     "at": 19.45
+    }
+   ],
+   "t": 11.94
+  },
+  {
+   "type": "quiz",
+   "question": "COMMENT SAVOIR DE QUELLE SOURCE VIENT TA BOUTEILLE ?",
+   "options": [],
+   "ctaAt": 25.0,
+   "t": 21.42
+  },
+  {
+   "type": "statement",
+   "title": "C'EST ÉCRIT SUR L'ÉTIQUETTE",
+   "pill": "LA RÉPONSE",
+   "sub": "À CÔTÉ DU TABLEAU DES MINÉRAUX",
+   "subAt": 28.96,
+   "t": 25.98
+  },
+  {
+   "type": "nuance",
+   "ok": "PAS UNE MAUVAISE EAU",
+   "okAt": 31.18,
+   "warn": "RÉGIME SANS SEL, BIBERONS : LIS LA SOURCE",
+   "warnAt": 33.52,
+   "title": "ALORS ?",
+   "t": 31.18
+  },
+  {
+   "type": "statement",
+   "title": "TOUJOURS LA MÊME SOURCE",
+   "pill": "LE BON RÉFLEXE",
+   "sub": "VÉRIFIE SES CHIFFRES UNE FOIS",
+   "subAt": 42.0,
+   "t": 39.06
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LIS LES MINÉRAUX (mg/L)",
+   "items": [
+    {
+     "text": "CALCIUM · MAGNÉSIUM",
+     "at": 47.28
+    },
+    {
+     "text": "SODIUM · NITRATES",
+     "at": 49.74
+    },
+    {
+     "text": "SODIUM < 20 : PAUVRE EN SEL",
+     "at": 52.72
+    },
+    {
+     "text": "CALCIUM > 150 : CALCIQUE",
+     "at": 57.02
+    }
+   ],
+   "t": 44.42
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Une seule marque…"
+  ],
+  [
+   1.08,
+   "mais plus de 20 sources différentes."
+  ],
+  [
+   3.57,
+   "Cristaline, c'est une eau de source,"
+  ],
+  [
+   5.74,
+   "mise en bouteille dans plusieurs régions de France."
+  ],
+  [
+   8.34,
+   "Résultat :"
+  ],
+  [
+   9.26,
+   "selon la bouteille, la composition change."
+  ],
+  [
+   11.94,
+   "Sur cette fiche,"
+  ],
+  [
+   12.84,
+   "on lit 39 mg de calcium par litre,"
+  ],
+  [
+   15.48,
+   "25 de magnésium, 19 de sodium,"
+  ],
+  [
+   18.4,
+   "et environ un milligramme de nitrates."
+  ],
+  [
+   21.42,
+   "À ton avis,"
+  ],
+  [
+   22.42,
+   "comment savoir de quelle source vient"
+  ],
+  [
+   24.06,
+   "ta bouteille ?"
+  ],
+  [
+   25.0,
+   "Réponds en commentaire."
+  ],
+  [
+   25.98,
+   "La réponse :"
+  ],
+  [
+   27.38,
+   "c'est écrit sur l'étiquette,"
+  ],
+  [
+   28.96,
+   "juste à côté du tableau des minéraux."
+  ],
+  [
+   31.18,
+   "Ce n'est pas une mauvaise eau,"
+  ],
+  [
+   32.4,
+   "loin de là."
+  ],
+  [
+   33.42,
+   "Mais si tu suis un régime"
+  ],
+  [
+   34.46,
+   "pauvre en sel,"
+  ],
+  [
+   35.26,
+   "ou si tu prépares des biberons,"
+  ],
+  [
+   37.06,
+   "lis la source à chaque achat."
+  ],
+  [
+   39.06,
+   "L'astuce :"
+  ],
+  [
+   40.1,
+   "choisis toujours la même source,"
+  ],
+  [
+   41.68,
+   "et vérifie ses chiffres une fois pour toutes."
+  ],
+  [
+   44.42,
+   "Et retiens cette astuce :"
+  ],
+  [
+   46.02,
+   "sur une bouteille d'eau, regarde le calcium,"
+  ],
+  [
+   48.76,
+   "le magnésium, le sodium et les nitrates,"
+  ],
+  [
+   51.36,
+   "en milligrammes par litre."
+  ],
+  [
+   52.72,
+   "Moins de 20 de sodium :"
+  ],
+  [
+   54.55,
+   "adaptée à un régime pauvre en sel."
+  ],
+  [
+   57.02,
+   "Plus de 150 de calcium :"
+  ],
+  [
+   58.48,
+   "eau calcique."
+  ]
+ ]
+}

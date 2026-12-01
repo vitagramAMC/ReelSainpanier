@@ -1,0 +1,279 @@
+{
+ "voice": "audio/v20.mp3",
+ "voiceDur": 52.43,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Frosties, Miel Pops, Weetabix, flocons d'avoine Quaker",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "LE PIRE VS LE MEILLEUR",
+   "pill": "CÉRÉALES DU PETIT-DÉJ",
+   "t": 0
+  },
+  {
+   "type": "bars",
+   "title": "SUCRE POUR 100 g",
+   "unit": "g",
+   "rows": [
+    {
+     "label": "FROSTIES",
+     "value": 37,
+     "at": 7.86,
+     "hot": true
+    },
+    {
+     "label": "MIEL POPS",
+     "value": 22,
+     "at": 10.62
+    }
+   ],
+   "t": 3.98
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE SUCRE DANS LES WEETABIX ?",
+   "options": [
+    {
+     "text": "4 g",
+     "at": 17.12
+    },
+    {
+     "text": "12 g",
+     "at": 17.61
+    },
+    {
+     "text": "20 g",
+     "at": 18.58
+    }
+   ],
+   "ctaAt": 19.54,
+   "t": 14.48
+  },
+  {
+   "type": "statement",
+   "title": "4,2 g",
+   "pill": "LA RÉPONSE",
+   "sub": "95 % BLÉ COMPLET · NUTRI-SCORE A",
+   "subAt": 22.53,
+   "t": 21.02
+  },
+  {
+   "type": "statement",
+   "title": "FLOCONS D'AVOINE",
+   "pill": "N°1 DU CLASSEMENT",
+   "sub": "1 INGRÉDIENT · 1 g DE SUCRE · NON TRANSFORMÉS",
+   "subAt": 28.5,
+   "t": 26.18
+  },
+  {
+   "type": "bars",
+   "title": "+ DE 30× PLUS DE SUCRE",
+   "unit": "g",
+   "rows": [
+    {
+     "label": "FROSTIES",
+     "value": 37,
+     "hot": true,
+     "at": 33.34
+    },
+    {
+     "label": "MIEL POPS",
+     "value": 22,
+     "at": 33.84
+    },
+    {
+     "label": "WEETABIX",
+     "value": 4.2,
+     "at": 34.34
+    },
+    {
+     "label": "FLOCONS D'AVOINE",
+     "value": 1.1,
+     "at": 34.84
+    }
+   ],
+   "t": 32.84
+  },
+  {
+   "type": "alt",
+   "title": "LE MEILLEUR BOL",
+   "lines": [
+    "Flocons d'avoine + lait + fruits"
+   ],
+   "stats": [],
+   "t": 37.3
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "L'ORDRE DES INGRÉDIENTS",
+   "items": [
+    {
+     "text": "1er = LE PLUS PRÉSENT",
+     "at": 45.6
+    },
+    {
+     "text": "DERNIER = LE MOINS PRÉSENT",
+     "at": 46.42
+    },
+    {
+     "text": "SUCRE DANS LE TOP 3 ?",
+     "at": 47.74
+    }
+   ],
+   "stamp": {
+    "text": "= PRODUIT SUCRÉ",
+    "at": 49.78
+   },
+   "t": 41.46
+  }
+ ],
+ "caps": [
+  [
+   0.48,
+   "Céréales du petit-déjeuner :"
+  ],
+  [
+   1.76,
+   "le pire et le meilleur du rayon."
+  ],
+  [
+   3.98,
+   "En bas du classement :"
+  ],
+  [
+   5.2,
+   "les Frosties."
+  ],
+  [
+   6.28,
+   "Le sucre est le deuxième ingrédient :"
+  ],
+  [
+   7.86,
+   "37 g pour 100 g."
+  ],
+  [
+   10.22,
+   "Ensuite, Miel Pops :"
+  ],
+  [
+   11.41,
+   "22 g, et ultra-transformé."
+  ],
+  [
+   14.48,
+   "À ton avis,"
+  ],
+  [
+   15.32,
+   "combien de sucre dans les Weetabix ?"
+  ],
+  [
+   17.12,
+   "4, 12 ou 20 g ?"
+  ],
+  [
+   19.54,
+   "Réponds en commentaire."
+  ],
+  [
+   21.02,
+   "C'est 4,2 g."
+  ],
+  [
+   22.53,
+   "95 % de blé complet,"
+  ],
+  [
+   24.65,
+   "Nutri-Score A."
+  ],
+  [
+   26.18,
+   "Et en tête du classement :"
+  ],
+  [
+   27.56,
+   "les flocons d'avoine."
+  ],
+  [
+   28.5,
+   "Un seul ingrédient, un gramme de sucre,"
+  ],
+  [
+   30.94,
+   "et classés non transformés."
+  ],
+  [
+   32.84,
+   "Entre les Frosties et les flocons d'avoine,"
+  ],
+  [
+   34.9,
+   "il y a plus de 30"
+  ],
+  [
+   35.9,
+   "fois plus de sucre."
+  ],
+  [
+   37.3,
+   "Le meilleur bol du matin :"
+  ],
+  [
+   38.82,
+   "des flocons d'avoine,"
+  ],
+  [
+   40.08,
+   "du lait et des fruits."
+  ],
+  [
+   41.46,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.94,
+   "sur une étiquette,"
+  ],
+  [
+   44.0,
+   "les ingrédients sont toujours classés du"
+  ],
+  [
+   45.76,
+   "plus présent au moins présent."
+  ],
+  [
+   47.74,
+   "Si le sucre arrive dans les 3 premiers,"
+  ],
+  [
+   49.78,
+   "c'est un produit sucré,"
+  ],
+  [
+   50.62,
+   "quoi que dise l'emballage."
+  ]
+ ]
+}

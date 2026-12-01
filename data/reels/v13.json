@@ -1,0 +1,253 @@
+{
+ "voice": "audio/v13.mp3",
+ "voiceDur": 54.28,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Pizza Four à Pierre bolognaise Buitoni (7613039967904)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "SEL : PRESQUE TA JOURNÉE",
+   "pill": "PIZZA BUITONI BOLOGNAISE",
+   "t": 0
+  },
+  {
+   "type": "bars",
+   "title": "DANS LA PIZZA",
+   "unit": "%",
+   "rows": [
+    {
+     "label": "FARINE",
+     "value": 31,
+     "at": 5.09
+    },
+    {
+     "label": "BŒUF",
+     "value": 8.6,
+     "at": 7.2
+    },
+    {
+     "label": "MOZZARELLA",
+     "value": 2.7,
+     "at": 9.59
+    }
+   ],
+   "t": 2.76
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE SEL DANS LA PIZZA ENTIÈRE ?",
+   "options": [
+    {
+     "text": "1 g",
+     "at": 16.81
+    },
+    {
+     "text": "2 g",
+     "at": 17.41
+    },
+    {
+     "text": "≈ 4 g",
+     "at": 18.44
+    }
+   ],
+   "ctaAt": 19.96,
+   "t": 14.18
+  },
+  {
+   "type": "statement",
+   "title": "≈ 4 g DE SEL",
+   "pill": "LA RÉPONSE",
+   "sub": "L'OMS CONSEILLE MOINS DE 5 g PAR JOUR",
+   "subAt": 23.26,
+   "t": 21.42
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "+ AMIDON MODIFIÉ",
+   "t": 29.34
+  },
+  {
+   "type": "alt",
+   "title": "PIZZA MAISON EN 10 MIN",
+   "lines": [
+    "Pâte + sauce tomate + mozzarella"
+   ],
+   "stats": [
+    {
+     "text": "TU CHOISIS LE SEL",
+     "at": 40.12
+    }
+   ],
+   "t": 35.74
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "RETOURNE LE PAQUET",
+   "items": [
+    {
+     "text": "DEVANT : LA PUB",
+     "at": 44.02
+    },
+    {
+     "text": "DOS : LES INGRÉDIENTS",
+     "at": 46.58
+    },
+    {
+     "text": "+ LE TABLEAU NUTRITIONNEL",
+     "at": 49.42
+    }
+   ],
+   "stamp": {
+    "text": "ÇA, C'EST LA LOI",
+    "at": 50.88
+   },
+   "t": 42.46
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Tu sais ce qu'il y a"
+  ],
+  [
+   0.74,
+   "vraiment dans ta pizza surgelée ?"
+  ],
+  [
+   2.76,
+   "Dans cette Buitoni bolognaise,"
+  ],
+  [
+   4.38,
+   "la farine représente 31 %,"
+  ],
+  [
+   6.44,
+   "le bœuf 8,6 %,"
+  ],
+  [
+   8.6,
+   "et la mozzarella 2,7 %."
+  ],
+  [
+   11.52,
+   "Mais le chiffre qui compte,"
+  ],
+  [
+   12.9,
+   "c'est le sel."
+  ],
+  [
+   14.18,
+   "À ton avis,"
+  ],
+  [
+   15.0,
+   "combien de sel dans la pizza entière ?"
+  ],
+  [
+   16.81,
+   "1, 2 ou presque 4 g ?"
+  ],
+  [
+   19.96,
+   "Réponds en commentaire."
+  ],
+  [
+   21.42,
+   "Presque 4 g."
+  ],
+  [
+   23.26,
+   "L'Organisation mondiale de la santé conseille"
+  ],
+  [
+   25.32,
+   "moins de 5 g par jour."
+  ],
+  [
+   27.14,
+   "Une pizza,"
+  ],
+  [
+   27.61,
+   "et ta journée est presque pleine."
+  ],
+  [
+   29.34,
+   "Ajoute un amidon modifié :"
+  ],
+  [
+   31.3,
+   "produit ultra-transformé."
+  ],
+  [
+   33.28,
+   "Une pizza le vendredi soir, pourquoi pas."
+  ],
+  [
+   35.74,
+   "Mais fais-la toi-même en 10 minutes :"
+  ],
+  [
+   37.46,
+   "une pâte, une sauce tomate, une mozzarella."
+  ],
+  [
+   40.12,
+   "Tu choisis le sel, et la garniture."
+  ],
+  [
+   42.46,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.02,
+   "le devant du paquet,"
+  ],
+  [
+   45.16,
+   "c'est de la publicité."
+  ],
+  [
+   46.58,
+   "Le dos du paquet,"
+  ],
+  [
+   47.64,
+   "avec la liste des ingrédients et"
+  ],
+  [
+   49.26,
+   "le tableau nutritionnel,"
+  ],
+  [
+   50.52,
+   "c'est ce que la loi oblige à écrire."
+  ],
+  [
+   52.78,
+   "C'est là qu'il faut regarder."
+  ]
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "voice": "audio/v22.mp3",
+ "voiceDur": 54.99,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Eau Évian (3068320080000)",
+ "segs": [
+  {
+   "type": "bignum",
+   "value": 80,
+   "unit": "mg",
+   "sub": "DE CALCIUM PAR LITRE",
+   "decimals": 0,
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "FAIBLEMENT MINÉRALISÉE",
+   "pill": "ÉVIAN",
+   "sub": "SELON LA RÉGLEMENTATION",
+   "subAt": 5.16,
+   "t": 2.64
+  },
+  {
+   "type": "bars",
+   "title": "PAR LITRE",
+   "unit": "mg",
+   "rows": [
+    {
+     "label": "CALCIUM",
+     "value": 80,
+     "at": 9.32
+    },
+    {
+     "label": "MAGNÉSIUM",
+     "value": 26,
+     "at": 10.22
+    },
+    {
+     "label": "SODIUM",
+     "value": 6.5,
+     "at": 11.78
+    },
+    {
+     "label": "NITRATES",
+     "value": 3.8,
+     "at": 13.86
+    }
+   ],
+   "t": 8.82
+  },
+  {
+   "type": "quiz",
+   "question": "CALCIUM MIN. POUR UNE EAU « CALCIQUE » ?",
+   "options": [
+    {
+     "text": "50 mg/L",
+     "at": 20.43
+    },
+    {
+     "text": "150 mg/L",
+     "at": 21.01
+    },
+    {
+     "text": "500 mg/L",
+     "at": 22.54
+    }
+   ],
+   "ctaAt": 24.7,
+   "t": 16.12
+  },
+  {
+   "type": "statement",
+   "title": "150 mg/L",
+   "pill": "LA RÉPONSE",
+   "sub": "ÉVIAN N'EST PAS CALCIQUE",
+   "subAt": 27.6,
+   "t": 26.18
+  },
+  {
+   "type": "statement",
+   "title": "ÉQUILIBRÉE POUR TOUS LES JOURS",
+   "pill": "PEU DE SODIUM, PEU DE NITRATES",
+   "t": 31.22
+  },
+  {
+   "type": "statement",
+   "title": "VÉRIFIE LA MENTION",
+   "pill": "BIBERONS",
+   "sub": "« CONVIENT À LA PRÉPARATION DES ALIMENTS DES NOURRISSONS »",
+   "subAt": 37.92,
+   "t": 35.58
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "RETOURNE LE PAQUET",
+   "items": [
+    {
+     "text": "DEVANT : LA PUB",
+     "at": 44.6
+    },
+    {
+     "text": "DOS : LES INGRÉDIENTS",
+     "at": 47.28
+    },
+    {
+     "text": "+ LE TABLEAU NUTRITIONNEL",
+     "at": 50.02
+    }
+   ],
+   "stamp": {
+    "text": "ÇA, C'EST LA LOI",
+    "at": 51.48
+   },
+   "t": 43.1
+  }
+ ],
+ "caps": [
+  [
+   0.74,
+   "80 mg de calcium par litre."
+  ],
+  [
+   2.64,
+   "Évian est l'une des eaux plates"
+  ],
+  [
+   4.06,
+   "les plus connues."
+  ],
+  [
+   5.16,
+   "Selon la réglementation,"
+  ],
+  [
+   6.44,
+   "c'est une eau faiblement minéralisée."
+  ],
+  [
+   8.82,
+   "Par litre,"
+  ],
+  [
+   9.64,
+   "on trouve aussi 26 mg de magnésium,"
+  ],
+  [
+   11.78,
+   "6,5 de sodium et"
+  ],
+  [
+   13.86,
+   "3,8 de nitrates."
+  ],
+  [
+   16.12,
+   "À ton avis,"
+  ],
+  [
+   17.06,
+   "à partir de combien de calcium"
+  ],
+  [
+   18.58,
+   "une eau peut-elle s'appeler calcique ?"
+  ],
+  [
+   20.43,
+   "50,"
+  ],
+  [
+   21.01,
+   "150 ou 500 mg"
+  ],
+  [
+   23.68,
+   "par litre ?"
+  ],
+  [
+   24.7,
+   "Réponds en commentaire."
+  ],
+  [
+   26.18,
+   "C'est 150."
+  ],
+  [
+   27.6,
+   "Évian n'est donc pas une eau calcique,"
+  ],
+  [
+   29.56,
+   "mais elle en apporte un peu."
+  ],
+  [
+   31.22,
+   "Peu de sodium, peu de nitrates :"
+  ],
+  [
+   33.28,
+   "c'est une eau équilibrée pour tous les jours."
+  ],
+  [
+   35.58,
+   "Pour les biberons,"
+  ],
+  [
+   36.5,
+   "vérifie toujours la mention « convient"
+  ],
+  [
+   38.44,
+   "à la préparation des aliments des"
+  ],
+  [
+   39.96,
+   "nourrissons » sur la bouteille,"
+  ],
+  [
+   41.52,
+   "quelle que soit la marque."
+  ],
+  [
+   43.1,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.6,
+   "le devant du paquet,"
+  ],
+  [
+   45.7,
+   "c'est de la publicité."
+  ],
+  [
+   47.28,
+   "Le dos du paquet,"
+  ],
+  [
+   48.34,
+   "avec la liste des ingrédients et"
+  ],
+  [
+   49.88,
+   "le tableau nutritionnel,"
+  ],
+  [
+   51.1,
+   "c'est ce que la loi oblige à écrire."
+  ],
+  [
+   53.4,
+   "C'est là qu'il faut regarder."
+  ]
+ ]
+}

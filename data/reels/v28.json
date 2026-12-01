@@ -1,0 +1,263 @@
+{
+ "voice": "audio/v28.mp3",
+ "voiceDur": 53.16,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Thé Detox Kusmi Tea (3585803000442)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "« DETOX » ?",
+   "pill": "KUSMI TEA DETOX",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "DANS LA BOÎTE",
+   "title": "UNE INFUSION AGRÉABLE",
+   "items": [
+    {
+     "text": "MATÉ",
+     "at": 5.5
+    },
+    {
+     "text": "THÉ VERT CITRON",
+     "at": 6.38
+    },
+    {
+     "text": "CITRONNELLE",
+     "at": 8.4
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 10.84
+    }
+   ],
+   "t": 4.36
+  },
+  {
+   "type": "quiz",
+   "question": "QUELS ORGANES DÉTOXIFIENT TON CORPS ?",
+   "options": [],
+   "ctaAt": 16.0,
+   "t": 12.16
+  },
+  {
+   "type": "statement",
+   "title": "LE FOIE ET LES REINS",
+   "pill": "LA RÉPONSE",
+   "t": 17.4
+  },
+  {
+   "type": "statement",
+   "title": "AUCUNE ALLÉGATION « DÉTOX » VALIDÉE",
+   "pill": "UNION EUROPÉENNE",
+   "sub": "« DETOX » = UN NOM, PAS UNE PROMESSE",
+   "subAt": 24.1,
+   "t": 18.96
+  },
+  {
+   "type": "statement",
+   "title": "À ÉVITER LE SOIR",
+   "pill": "CAFÉINE",
+   "t": 27.72
+  },
+  {
+   "type": "alt",
+   "title": "GARDE LE THÉ POUR LE GOÛT",
+   "lines": [
+    "Pour ton corps : eau, légumes, sommeil"
+   ],
+   "stats": [
+    {
+     "text": "C'EST CE QUI MARCHE",
+     "at": 40.52
+    }
+   ],
+   "t": 32.38
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "RETOURNE LE PAQUET",
+   "items": [
+    {
+     "text": "DEVANT : LA PUB",
+     "at": 43.06
+    },
+    {
+     "text": "DOS : LES INGRÉDIENTS",
+     "at": 45.68
+    },
+    {
+     "text": "+ LE TABLEAU NUTRITIONNEL",
+     "at": 48.32
+    }
+   ],
+   "stamp": {
+    "text": "ÇA, C'EST LA LOI",
+    "at": 49.78
+   },
+   "t": 41.6
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Ce thé s'appelle Detox."
+  ],
+  [
+   2.14,
+   "Mais qu'est-ce qu'il détoxifie vraiment ?"
+  ],
+  [
+   4.36,
+   "Dans la boîte :"
+  ],
+  [
+   5.5,
+   "du maté,"
+  ],
+  [
+   6.22,
+   "du thé vert aromatisé citron et"
+  ],
+  [
+   8.16,
+   "de la citronnelle."
+  ],
+  [
+   9.38,
+   "Une infusion agréable, et pas d'additif."
+  ],
+  [
+   12.16,
+   "À ton avis,"
+  ],
+  [
+   12.94,
+   "quels organes s'occupent vraiment de détoxifier"
+  ],
+  [
+   15.14,
+   "ton corps ?"
+  ],
+  [
+   16.0,
+   "Réponds en commentaire."
+  ],
+  [
+   17.4,
+   "Le foie et les reins."
+  ],
+  [
+   18.96,
+   "Aucune allégation « détox » n'est"
+  ],
+  [
+   20.76,
+   "validée par l'Union européenne pour un"
+  ],
+  [
+   22.58,
+   "aliment ou une boisson."
+  ],
+  [
+   24.1,
+   "« Detox », ici,"
+  ],
+  [
+   25.5,
+   "c'est le nom du produit,"
+  ],
+  [
+   26.72,
+   "pas une promesse de santé."
+  ],
+  [
+   27.72,
+   "Et le maté comme le thé"
+  ],
+  [
+   29.26,
+   "vert contiennent de la caféine :"
+  ],
+  [
+   30.94,
+   "à éviter le soir."
+  ],
+  [
+   32.38,
+   "Si tu aimes ce goût, garde-le,"
+  ],
+  [
+   34.04,
+   "c'est un bon thé."
+  ],
+  [
+   35.12,
+   "Mais pour vraiment aider ton corps :"
+  ],
+  [
+   36.94,
+   "de l'eau, des légumes, du sommeil."
+  ],
+  [
+   39.42,
+   "C'est moins vendeur,"
+  ],
+  [
+   40.42,
+   "mais c'est ce qui marche."
+  ],
+  [
+   41.6,
+   "Et retiens cette astuce :"
+  ],
+  [
+   43.06,
+   "le devant du paquet,"
+  ],
+  [
+   44.18,
+   "c'est de la publicité."
+  ],
+  [
+   45.68,
+   "Le dos du paquet,"
+  ],
+  [
+   46.64,
+   "avec la liste des ingrédients et"
+  ],
+  [
+   48.2,
+   "le tableau nutritionnel,"
+  ],
+  [
+   49.42,
+   "c'est ce que la loi oblige à écrire."
+  ],
+  [
+   51.68,
+   "C'est là qu'il faut regarder."
+  ]
+ ]
+}

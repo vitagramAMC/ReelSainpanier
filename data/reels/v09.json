@@ -1,0 +1,277 @@
+{
+ "voice": "audio/v09.mp3",
+ "voiceDur": 54.83,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Eau Volvic (3057640257773)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "VOLVIC : TRÈS PEU MINÉRALISÉE ?",
+   "pill": "EAU VOLVIC",
+   "t": 0
+  },
+  {
+   "type": "bars",
+   "title": "PAR LITRE",
+   "unit": "mg",
+   "rows": [
+    {
+     "label": "CALCIUM",
+     "value": 12,
+     "at": 3.36
+    },
+    {
+     "label": "MAGNÉSIUM",
+     "value": 8,
+     "at": 5.08
+    },
+    {
+     "label": "SODIUM",
+     "value": 12,
+     "at": 6.51
+    },
+    {
+     "label": "NITRATES",
+     "value": 7,
+     "at": 8.61
+    }
+   ],
+   "t": 2.74
+  },
+  {
+   "type": "statement",
+   "title": "EAU PEU MINÉRALISÉE",
+   "pill": "VOLCANS D'AUVERGNE",
+   "t": 10.46
+  },
+  {
+   "type": "quiz",
+   "question": "SODIUM MAX. POUR « PAUVRE EN SEL » ?",
+   "options": [
+    {
+     "text": "20 mg/L",
+     "at": 20.34
+    },
+    {
+     "text": "50 mg/L",
+     "at": 20.81
+    },
+    {
+     "text": "100 mg/L",
+     "at": 21.64
+    }
+   ],
+   "ctaAt": 23.36,
+   "t": 13.9
+  },
+  {
+   "type": "statement",
+   "title": "20 mg/L",
+   "pill": "LA RÉPONSE",
+   "sub": "VOLVIC (12) EST EN DESSOUS",
+   "subAt": 25.96,
+   "t": 24.96
+  },
+  {
+   "type": "nuance",
+   "ok": "POINT FORT : LA SILICE",
+   "okAt": 27.32,
+   "warn": "POINT FAIBLE : PEU DE CALCIUM",
+   "warnAt": 32.0,
+   "title": "VOLVIC",
+   "t": 27.32
+  },
+  {
+   "type": "statement",
+   "title": "CHANGE D'EAU DE TEMPS EN TEMPS",
+   "pill": "LE BON RÉFLEXE",
+   "sub": "ALTERNE AVEC UNE EAU PLUS RICHE",
+   "subAt": 36.74,
+   "t": 35.34
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "RETOURNE LE PAQUET",
+   "items": [
+    {
+     "text": "DEVANT : LA PUB",
+     "at": 44.6
+    },
+    {
+     "text": "DOS : LES INGRÉDIENTS",
+     "at": 47.26
+    },
+    {
+     "text": "+ LE TABLEAU NUTRITIONNEL",
+     "at": 50.0
+    }
+   ],
+   "stamp": {
+    "text": "ÇA, C'EST LA LOI",
+    "at": 51.44
+   },
+   "t": 42.94
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Tu bois de la Volvic ?"
+  ],
+  [
+   1.17,
+   "Sais-tu ce qu'il y a dedans ?"
+  ],
+  [
+   2.74,
+   "Par litre :"
+  ],
+  [
+   3.36,
+   "12 mg de calcium, 8 de magnésium,"
+  ],
+  [
+   6.51,
+   "12 de sodium,"
+  ],
+  [
+   7.62,
+   "et environ 7 mg de nitrates."
+  ],
+  [
+   10.46,
+   "C'est une eau peu minéralisée,"
+  ],
+  [
+   11.98,
+   "qui vient des volcans d'Auvergne."
+  ],
+  [
+   13.9,
+   "À ton avis,"
+  ],
+  [
+   14.76,
+   "au-dessous de quelle quantité de sodium"
+  ],
+  [
+   16.5,
+   "une eau peut être dite adaptée"
+  ],
+  [
+   18.44,
+   "à un régime pauvre en sel ?"
+  ],
+  [
+   20.34,
+   "20,"
+  ],
+  [
+   20.81,
+   "50 ou 100 mg par litre ?"
+  ],
+  [
+   23.36,
+   "Réponds en commentaire."
+  ],
+  [
+   24.96,
+   "C'est 20."
+  ],
+  [
+   25.96,
+   "Volvic est donc en dessous."
+  ],
+  [
+   27.32,
+   "Son point fort :"
+  ],
+  [
+   28.8,
+   "la silice,"
+  ],
+  [
+   29.66,
+   "un minéral qu'on trouve dans les eaux volcaniques."
+  ],
+  [
+   32.0,
+   "Son point faible :"
+  ],
+  [
+   33.12,
+   "très peu de calcium et de magnésium."
+  ],
+  [
+   35.34,
+   "Si tu manques de calcium,"
+  ],
+  [
+   36.74,
+   "alterne avec une eau plus riche."
+  ],
+  [
+   38.62,
+   "Le bon réflexe :"
+  ],
+  [
+   39.57,
+   "changer d'eau de temps en temps"
+  ],
+  [
+   41.02,
+   "plutôt que boire toujours la même."
+  ],
+  [
+   42.94,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.6,
+   "le devant du paquet,"
+  ],
+  [
+   45.7,
+   "c'est de la publicité."
+  ],
+  [
+   47.26,
+   "Le dos du paquet,"
+  ],
+  [
+   48.24,
+   "avec la liste des ingrédients et"
+  ],
+  [
+   49.88,
+   "le tableau nutritionnel,"
+  ],
+  [
+   51.1,
+   "c'est ce que la loi oblige à écrire."
+  ],
+  [
+   53.38,
+   "C'est là qu'il faut regarder."
+  ]
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "voice": "audio/v08.mp3",
+ "voiceDur": 52.85,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Thé vert menthe Twinings (5055953900117)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "7 % D'ARÔME",
+   "pill": "THÉ VERT MENTHE TWININGS",
+   "t": 0
+  },
+  {
+   "type": "bars",
+   "title": "DANS LE SACHET",
+   "unit": "%",
+   "rows": [
+    {
+     "label": "THÉ VERT",
+     "value": 73,
+     "at": 5.07
+    },
+    {
+     "label": "MENTHE",
+     "value": 20,
+     "at": 6.59
+    },
+    {
+     "label": "ARÔME MENTHE",
+     "value": 7,
+     "at": 8.55,
+     "hot": true
+    }
+   ],
+   "t": 3.22
+  },
+  {
+   "type": "quiz",
+   "question": "POURQUOI DE L'ARÔME S'IL Y A DÉJÀ DE LA MENTHE ?",
+   "options": [],
+   "ctaAt": 14.6,
+   "t": 10.76
+  },
+  {
+   "type": "statement",
+   "title": "UN GOÛT PLUS FORT, TOUJOURS IDENTIQUE",
+   "pill": "LA RÉPONSE",
+   "sub": "QUELLE QUE SOIT LA RÉCOLTE",
+   "subAt": 20.0,
+   "t": 16.28
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "À CAUSE DE L'ARÔME",
+   "t": 21.36
+  },
+  {
+   "type": "statement",
+   "title": "SANS SUCRE, SANS CALORIE",
+   "pill": "PAS DE PANIQUE",
+   "sub": "BIEN MEILLEUR QU'UN SODA",
+   "subAt": 27.7,
+   "t": 24.84
+  },
+  {
+   "type": "alt",
+   "title": "100 % NATUREL",
+   "lines": [
+    "Thé vert nature",
+    "+ feuilles de menthe fraîche"
+   ],
+   "stats": [
+    {
+     "text": "2 INGRÉDIENTS",
+     "at": 38.84
+    }
+   ],
+   "t": 29.21
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 42.54
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 46.28
+    },
+    {
+     "text": "ARÔMES",
+     "at": 49.2
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 49.8
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 50.1
+    }
+   ],
+   "t": 40.28
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Ton thé vert à la menthe…"
+  ],
+  [
+   1.46,
+   "contient de l'arôme."
+  ],
+  [
+   3.22,
+   "Dans ce sachet Twinings,"
+  ],
+  [
+   4.64,
+   "il y a 73 %"
+  ],
+  [
+   5.92,
+   "de thé vert,"
+  ],
+  [
+   6.59,
+   "20 % de feuilles de menthe,"
+  ],
+  [
+   8.28,
+   "et 7 % d'arôme menthe."
+  ],
+  [
+   10.76,
+   "À ton avis,"
+  ],
+  [
+   11.76,
+   "pourquoi ajouter de l'arôme alors qu'il"
+  ],
+  [
+   13.26,
+   "y a déjà de la menthe ?"
+  ],
+  [
+   14.6,
+   "Réponds en commentaire."
+  ],
+  [
+   16.28,
+   "La réponse :"
+  ],
+  [
+   17.52,
+   "pour un goût plus fort et toujours identique,"
+  ],
+  [
+   20.0,
+   "quelle que soit la récolte."
+  ],
+  [
+   21.36,
+   "Et c'est cet arôme qui fait"
+  ],
+  [
+   22.46,
+   "classer le thé en ultra-transformé."
+  ],
+  [
+   24.84,
+   "Pas de panique :"
+  ],
+  [
+   25.74,
+   "c'est sans sucre, sans calorie,"
+  ],
+  [
+   27.36,
+   "et bien meilleur qu'un soda."
+  ],
+  [
+   29.21,
+   "Mais si tu veux un thé"
+  ],
+  [
+   30.16,
+   "à la menthe 100 % naturel,"
+  ],
+  [
+   32.04,
+   "c'est simple."
+  ],
+  [
+   32.88,
+   "Du thé vert nature,"
+  ],
+  [
+   33.78,
+   "et quelques feuilles de menthe fraîche"
+  ],
+  [
+   35.54,
+   "dans la tasse."
+  ],
+  [
+   36.54,
+   "Le goût est plus doux,"
+  ],
+  [
+   37.54,
+   "et la liste d'ingrédients tient en deux mots."
+  ],
+  [
+   40.28,
+   "Et retiens cette astuce :"
+  ],
+  [
+   41.78,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   44.28,
+   "il regarde la transformation."
+  ],
+  [
+   46.28,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   47.92,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   49.5,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ]
+}

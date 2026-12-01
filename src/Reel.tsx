@@ -8,11 +8,13 @@ export type Seg =
   | { type: "bignum"; t: number; value: number; decimals?: number; unit: string; sub: string; card?: { top: string; bottom: string; at: number } }
   | { type: "quiz"; t: number; question: string; options: { text: string; at: number }[]; ctaAt: number }
   | { type: "cubes"; t: number; title: string; count: number; at: number; note?: string }
-  | { type: "chips"; t: number; count: number; label: string; items: { code: string; name: string }[]; extra?: { text: string; at: number } }
+  | { type: "chips"; t: number; count: number; label: string; items: { code?: string; name: string }[]; extra?: { text: string; at: number } }
   | { type: "scores"; t: number; ns?: string; novaAt?: number; nova?: number }
-  | { type: "nuance"; t: number; ok: string; warn: string; okAt: number; warnAt: number }
+  | { type: "nuance"; t: number; title?: string; ok: string; warn: string; okAt: number; warnAt: number }
   | { type: "alt"; t: number; title: string; lines: string[]; stats: { text: string; at: number }[] }
-  | { type: "tip"; t: number; title: string; items: { text: string; at: number }[]; stamp?: { text: string; at: number } }
+  | { type: "tip"; t: number; label?: string; title: string; items: { text: string; at: number }[]; stamp?: { text: string; at: number } }
+  | { type: "statement"; t: number; pill?: string; title: string; sub?: string; subAt?: number; stamp?: { text: string; at: number } }
+  | { type: "bars"; t: number; title: string; unit: string; rows: { label: string; value: number; at: number; hot?: boolean }[] }
   | { type: "cta"; t: number };
 
 export type Platform = "instagram" | "tiktok" | "youtube";
@@ -87,7 +89,7 @@ const Check: React.FC<{ ok: boolean }> = ({ ok }) => (
 // ---------- scenes ----------
 const Hook: React.FC<L & { s: Extract<Seg, { type: "hook" }> }> = ({ lf, fps, s }) => {
   const a = sp(lf, fps, 0, 260, 11), b = sp(lf, fps, 6), c = sp(lf, fps, 16, 180, 12);
-  const big = s.title.length > 14 ? 130 : 170;
+  const big = s.title.length > 22 ? 104 : s.title.length > 14 ? 130 : 170;
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
       <div style={{ position: "absolute", top: 300, left: 90, right: 130, textAlign: "center", transform: `scale(${interpolate(a, [0, 1], [0.86, 1])})` }}>
@@ -137,8 +139,8 @@ const BigNum: React.FC<L & { s: Extract<Seg, { type: "bignum" }> }> = ({ lf, fps
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
       <div style={{ position: "absolute", top: 300, textAlign: "center", opacity: a }}>
-        <div style={{ fontFamily: TITLE, fontSize: 250, color: C.white, lineHeight: 1 }}>{v.toFixed(s.decimals ?? 0).replace(".", ",")} {s.unit}</div>
-        <div style={{ fontFamily: TITLE, fontSize: 66, color: C.ink }}>{s.sub}</div>
+        <div style={{ fontFamily: TITLE, fontSize: (s.unit.length + String(s.value).length) > 6 ? 190 : 250, color: C.white, lineHeight: 1 }}>{v.toFixed(s.decimals ?? 0).replace(".", ",")} {s.unit}</div>
+        <div style={{ fontFamily: TITLE, fontSize: s.sub.length > 26 ? 54 : 66, color: C.ink, maxWidth: 880, lineHeight: 1.1 }}>{s.sub}</div>
       </div>
       {s.card && (
         <div style={{ position: "absolute", top: 720, opacity: card, transform: `scale(${interpolate(card, [0, 1], [0.7, 1])})`, textAlign: "center" }}>
@@ -159,16 +161,17 @@ const Quiz: React.FC<L & { s: Extract<Seg, { type: "quiz" }> }> = ({ lf, fps, s 
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
       <div style={{ position: "absolute", top: 270, opacity: a }}><Pill bg={C.ink} color={C.white} size={54}>QUIZ</Pill></div>
-      <div style={{ position: "absolute", top: 380, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: 86, color: C.white, lineHeight: 1.05, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)` }}>{s.question}</div>
-      <div style={{ position: "absolute", top: 720, display: "flex", gap: 40 }}>
+      <div style={{ position: "absolute", top: 380, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: s.question.length > 55 ? 68 : 86, color: C.white, lineHeight: 1.05, opacity: a, transform: `translateY(${interpolate(a, [0, 1], [40, 0])}px)` }}>{s.question}</div>
+      {(() => { const long = s.options.some((o) => o.text.length > 5); return (
+      <div style={{ position: "absolute", top: long ? 690 : 720, display: "flex", flexDirection: long ? "column" : "row", gap: long ? 18 : 40, alignItems: "center" }}>
         {s.options.map((o, i) => {
           const k = sp(lf, fps, sec(o.at - s.t, fps), 320, 10);
           return (
-            <div key={i} style={{ minWidth: 200, height: 200, padding: "0 20px", borderRadius: 34, background: C.white, color: C.ink, fontFamily: TITLE, fontSize: o.text.length > 3 ? 70 : 120, display: "flex", alignItems: "center", justifyContent: "center", opacity: k, transform: `scale(${interpolate(k, [0, 1], [0.3, 1])})`, boxShadow: "0 12px 30px rgba(16,24,40,.25)" }}>{o.text}</div>
+            <div key={i} style={{ minWidth: long ? 0 : 200, height: long ? 96 : 200, padding: long ? "0 36px" : "0 20px", borderRadius: long ? 24 : 34, background: C.white, color: C.ink, fontFamily: TITLE, fontSize: long ? (o.text.length > 20 ? 46 : 58) : o.text.length > 3 ? 70 : 120, display: "flex", alignItems: "center", justifyContent: "center", opacity: k, transform: `scale(${interpolate(k, [0, 1], [0.3, 1])})`, boxShadow: "0 12px 30px rgba(16,24,40,.25)" }}>{o.text}</div>
           );
         })}
-      </div>
-      <div style={{ position: "absolute", top: 1000, opacity: cta, transform: `scale(${interpolate(cta, [0, 1], [0.5, 1]) * pulse})` }}>
+      </div>); })()}
+      <div style={{ position: "absolute", top: s.options.some((o) => o.text.length > 5) ? 1060 : 1000, opacity: cta, transform: `scale(${interpolate(cta, [0, 1], [0.5, 1]) * pulse})` }}>
         <div style={{ display: "flex", alignItems: "center", gap: 20, background: C.ink, color: C.white, fontFamily: TITLE, fontSize: 64, padding: "18px 44px", borderRadius: 60 }}>
           <svg width={64} height={64} viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="#ffffff" strokeWidth={2.4} strokeLinejoin="round" /></svg>
           RÉPONDS EN COMMENTAIRE
@@ -182,14 +185,14 @@ const Cubes: React.FC<L & { s: Extract<Seg, { type: "cubes" }> }> = ({ lf, fps, 
   const a = sp(lf, fps, 0, 300, 10);
   const at = sec(s.at - s.t, fps);
   const n = Math.min(s.count, 6);
-  const size = 150, gap = 20, total = n * size + (n - 1) * gap, x0 = (1080 - total) / 2;
+  const size = n > 4 ? 120 : 150, gap = 20, total = n * size + (n - 1) * gap, x0 = (1080 - total) / 2;
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
       <div style={{ position: "absolute", top: 760, left: 0, right: 0, height: 200 }}>
         {Array.from({ length: n }).map((_, i) => <Cube key={i} lf={lf} at={at + i * 6} x={x0 + i * (size + gap)} fps={fps} size={size} />)}
       </div>
       <div style={{ position: "absolute", top: 290, opacity: a }}><Pill bg={C.ink} color={C.white} size={54}>LA RÉPONSE</Pill></div>
-      <div style={{ position: "absolute", top: 400, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: 120, color: C.white, lineHeight: 1, transform: `scale(${interpolate(a, [0, 1], [0.6, 1])})` }}>{s.title}</div>
+      <div style={{ position: "absolute", top: 400, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: s.title.length > 20 ? 96 : 120, color: C.white, lineHeight: 1, transform: `scale(${interpolate(a, [0, 1], [0.6, 1])})` }}>{s.title}</div>
       {s.note && <div style={{ position: "absolute", top: 1000, fontFamily: TITLE, fontSize: 62, color: C.ink, opacity: interpolate(lf, [at + n * 6, at + n * 6 + 8], [0, 1], clamp) }}>{s.note}</div>}
     </AbsoluteFill>
   );
@@ -205,8 +208,8 @@ const Chips: React.FC<L & { s: Extract<Seg, { type: "chips" }> }> = ({ lf, fps, 
         {s.items.map((it, i) => {
           const k = sp(lf, fps, 3 + i * 4);
           return (
-            <div key={it.code} style={{ display: "flex", alignItems: "center", gap: 26, width: 840, padding: "12px 26px", borderRadius: 20, background: C.soft, opacity: k, transform: `translateX(${interpolate(k, [0, 1], [-140, 0])}px)` }}>
-              <div style={{ fontFamily: TITLE, fontSize: 62, color: C.lime, width: 190 }}>{it.code}</div>
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 26, width: 840, padding: "12px 26px", borderRadius: 20, background: C.soft, opacity: k, transform: `translateX(${interpolate(k, [0, 1], [-140, 0])}px)` }}>
+              {it.code && <div style={{ fontFamily: TITLE, fontSize: 62, color: C.lime, width: 190 }}>{it.code}</div>}
               <div style={{ fontFamily: BODY, fontWeight: 700, fontSize: 42, color: C.white }}>{it.name}</div>
             </div>
           );
@@ -249,7 +252,7 @@ const Nuance: React.FC<L & { s: Extract<Seg, { type: "nuance" }> }> = ({ lf, fps
   const a = sp(lf, fps), l1 = sp(lf, fps, sec(s.okAt - s.t, fps)), l2 = sp(lf, fps, sec(s.warnAt - s.t, fps));
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
-      <div style={{ position: "absolute", top: 300, fontFamily: TITLE, fontSize: 96, color: C.white, opacity: a }}>ON INTERDIT ?</div>
+      <div style={{ position: "absolute", top: 300, fontFamily: TITLE, fontSize: 96, color: C.white, opacity: a }}>{s.title ?? "ON INTERDIT ?"}</div>
       <div style={{ position: "absolute", top: 470, display: "flex", flexDirection: "column", gap: 50, width: 860 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 28, opacity: l1, transform: `translateX(${interpolate(l1, [0, 1], [100, 0])}px)` }}>
           <Check ok /><div style={{ fontFamily: TITLE, fontSize: 64, color: C.white, lineHeight: 1.05 }}>{s.ok}</div>
@@ -286,12 +289,12 @@ const Tip: React.FC<L & { s: Extract<Seg, { type: "tip" }> }> = ({ lf, fps, s })
   const st = s.stamp ? sp(lf, fps, sec(s.stamp.at - s.t, fps), 320, 10) : 0;
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
-      <div style={{ position: "absolute", top: 270, opacity: a }}><Pill bg={C.white} size={54}>💡 L'ASTUCE</Pill></div>
-      <div style={{ position: "absolute", top: 380, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: 96, color: C.white, lineHeight: 1.02, opacity: a }}>{s.title}</div>
-      <div style={{ position: "absolute", top: 600, display: "flex", flexDirection: "column", gap: 18, alignItems: "center" }}>
+      <div style={{ position: "absolute", top: 270, opacity: a }}><Pill bg={C.white} size={54}>{s.label ?? "💡 L'ASTUCE"}</Pill></div>
+      <div style={{ position: "absolute", top: 380, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: s.title.length > 22 ? 78 : 96, color: C.white, lineHeight: 1.02, opacity: a }}>{s.title}</div>
+      <div style={{ position: "absolute", top: s.title.length > 22 ? 640 : 600, display: "flex", flexDirection: "column", gap: 18, alignItems: "center" }}>
         {s.items.map((it, i) => {
           const k = sp(lf, fps, sec(it.at - s.t, fps), 300, 12);
-          return <div key={i} style={{ fontFamily: TITLE, fontSize: 70, color: C.white, background: C.soft, padding: "8px 40px", borderRadius: 18, opacity: k, transform: `translateX(${interpolate(k, [0, 1], [i % 2 ? 160 : -160, 0])}px)` }}>{it.text}</div>;
+          return <div key={i} style={{ fontFamily: TITLE, fontSize: it.text.length > 22 ? 52 : 70, color: C.white, background: C.soft, maxWidth: 860, textAlign: "center", padding: "8px 40px", borderRadius: 18, opacity: k, transform: `translateX(${interpolate(k, [0, 1], [i % 2 ? 160 : -160, 0])}px)` }}>{it.text}</div>;
         })}
       </div>
       {s.stamp && (
@@ -299,6 +302,55 @@ const Tip: React.FC<L & { s: Extract<Seg, { type: "tip" }> }> = ({ lf, fps, s })
           <div style={{ border: `10px solid ${C.red}`, color: C.red, fontFamily: TITLE, fontSize: 80, padding: "4px 30px", borderRadius: 18, background: "rgba(255,255,255,.95)" }}>{s.stamp.text}</div>
         </div>
       )}
+    </AbsoluteFill>
+  );
+};
+
+
+const Statement: React.FC<L & { s: Extract<Seg, { type: "statement" }> }> = ({ lf, fps, s }) => {
+  const a = sp(lf, fps, 0, 260, 11), t = sp(lf, fps, 3, 280, 12);
+  const sub = sp(lf, fps, s.subAt !== undefined ? sec(s.subAt - s.t, fps) : 10);
+  const st = s.stamp ? sp(lf, fps, sec(s.stamp.at - s.t, fps), 320, 10) : 0;
+  const n = s.title.length, fs = n <= 10 ? 170 : n <= 16 ? 140 : n <= 26 ? 112 : n <= 40 ? 92 : 76;
+  return (
+    <AbsoluteFill style={{ alignItems: "center" }}>
+      {s.pill && <div style={{ position: "absolute", top: s.sub ? 330 : 400, opacity: a }}><Pill bg={C.ink} color={C.white} size={54}>{s.pill}</Pill></div>}
+      <div style={{ position: "absolute", top: (s.pill ? 440 : 400) + (s.sub ? 0 : 70), left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: fs, color: C.white, lineHeight: 1.0, transform: `scale(${interpolate(t, [0, 1], [0.6, 1])})`, opacity: t, textShadow: "0 8px 30px rgba(0,0,0,.25)" }}>{s.title}</div>
+      {s.sub && <div style={{ position: "absolute", top: 900, left: 110, right: 150, textAlign: "center", opacity: sub, transform: `translateY(${interpolate(sub, [0, 1], [40, 0])}px)` }}>
+        <div style={{ display: "inline-block", background: C.white, color: C.ink, fontFamily: TITLE, fontSize: s.sub.length > 30 ? 54 : 66, lineHeight: 1.08, padding: "16px 34px", borderRadius: 22 }}>{s.sub}</div>
+      </div>}
+      {s.stamp && <div style={{ position: "absolute", top: 1100, opacity: st, transform: `rotate(-6deg) scale(${interpolate(st, [0, 1], [2.2, 1])})` }}>
+        <div style={{ border: `10px solid ${C.red}`, color: C.red, fontFamily: TITLE, fontSize: s.stamp.text.length > 16 ? 60 : 80, padding: "4px 30px", borderRadius: 18, background: "rgba(255,255,255,.95)" }}>{s.stamp.text}</div>
+      </div>}
+    </AbsoluteFill>
+  );
+};
+
+const Bars: React.FC<L & { s: Extract<Seg, { type: "bars" }> }> = ({ lf, fps, s }) => {
+  const a = sp(lf, fps);
+  const max = Math.max(...s.rows.map((r) => r.value));
+  return (
+    <AbsoluteFill style={{ alignItems: "center" }}>
+      <div style={{ position: "absolute", top: 290, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: s.title.length > 20 ? 80 : 100, color: C.white, opacity: a, lineHeight: 1 }}>{s.title}</div>
+      <div style={{ position: "absolute", top: s.title.length > 20 ? 500 : 460, display: "flex", flexDirection: "column", gap: 26, width: 860 }}>
+        {s.rows.map((r, i) => {
+          const at = sec(r.at - s.t, fps);
+          const k = sp(lf, fps, at);
+          const w = interpolate(lf, [at, at + 18], [0, Math.max(0.04, r.value / max)], { ...clamp, easing: Easing.out(Easing.cubic) });
+          const val = interpolate(lf, [at, at + 18], [0, r.value], clamp);
+          const dec = r.value % 1 !== 0 ? 1 : 0;
+          return (
+            <div key={i} style={{ opacity: k }}>
+              <div style={{ display: "flex", justifyContent: "space-between", fontFamily: TITLE, fontSize: 52, color: r.hot ? C.ink : C.white }}>
+                <span>{r.label}</span><span>{val.toFixed(dec).replace(".", ",")} {s.unit}</span>
+              </div>
+              <div style={{ height: 40, borderRadius: 20, background: "rgba(16,24,40,.18)", marginTop: 6 }}>
+                <div style={{ height: 40, borderRadius: 20, width: `${w * 100}%`, background: r.hot ? C.red : C.ink }} />
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </AbsoluteFill>
   );
 };
@@ -370,6 +422,8 @@ export const Reel: React.FC<ReelProps> = (p) => {
     case "nuance": scene = <Nuance {...l} s={s} />; break;
     case "alt": scene = <Alt {...l} s={s} />; break;
     case "tip": scene = <Tip {...l} s={s} />; break;
+    case "statement": scene = <Statement {...l} s={s} />; break;
+    case "bars": scene = <Bars {...l} s={s} />; break;
     case "cta": scene = <Cta {...l} />; break;
   }
   return (
@@ -381,7 +435,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
       <Audio src={staticFile(p.voice)} />
       <Sequence from={sec(ctaT, fps)}><Audio src={staticFile(cta.file)} /></Sequence>
       <div style={{ position: "absolute", top: 1552, left: 90, right: 130, textAlign: "center", fontFamily: BODY, fontSize: 26, color: C.grey }}>{p.source}</div>
-      <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${(frame / durationInFrames) * 100}%`, background: C.ink }} />
+      {frame < sec(ctaT, fps) && <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${Math.min(1, frame / sec(ctaT, fps)) * 100}%`, background: C.ink }} />}
       <AbsoluteFill style={{ background: "#fff", opacity: i === 0 ? 0 : flash }} />
       {p.showSafe && (
         <AbsoluteFill>

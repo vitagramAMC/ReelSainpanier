@@ -1,0 +1,281 @@
+{
+ "voice": "audio/v07.mp3",
+ "voiceDur": 56.19,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Sauce bolognaise pur bœuf Panzani (3038359007620)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "18 % DE BŒUF",
+   "pill": "BOLOGNAISE PUR BŒUF PANZANI",
+   "t": 0
+  },
+  {
+   "type": "bignum",
+   "value": 18,
+   "unit": "%",
+   "sub": "DE VIANDE DANS LE POT",
+   "decimals": 0,
+   "t": 4.26
+  },
+  {
+   "type": "tip",
+   "label": "LE RESTE ?",
+   "title": "LE RESTE DU POT",
+   "items": [
+    {
+     "text": "TOMATES, CAROTTES, OIGNONS",
+     "at": 8.38
+    },
+    {
+     "text": "SUCRE AJOUTÉ",
+     "at": 12.04
+    },
+    {
+     "text": "AMIDON TRANSFORMÉ",
+     "at": 13.26
+    },
+    {
+     "text": "ARÔMES",
+     "at": 14.2
+    }
+   ],
+   "t": 7.1
+  },
+  {
+   "type": "quiz",
+   "question": "LA PART DE VIANDE DANS LE POT ?",
+   "options": [
+    {
+     "text": "18 %",
+     "at": 18.37
+    },
+    {
+     "text": "30 %",
+     "at": 19.27
+    },
+    {
+     "text": "50 %",
+     "at": 20.05
+    }
+   ],
+   "ctaAt": 21.04,
+   "t": 15.66
+  },
+  {
+   "type": "statement",
+   "title": "18 %",
+   "pill": "LA RÉPONSE",
+   "t": 23.12
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉE",
+   "pill": "AMIDON + ARÔMES",
+   "t": 24.44
+  },
+  {
+   "type": "nuance",
+   "ok": "PAS LE PIRE DU RAYON",
+   "okAt": 28.78,
+   "warn": "PAS LA SAUCE DE MAMIE",
+   "warnAt": 31.32,
+   "title": "LE PIRE ?",
+   "t": 28.78
+  },
+  {
+   "type": "alt",
+   "title": "SAUCE TOMATE BARILLA PROVENÇALE",
+   "lines": [
+    "+ ta propre viande hachée"
+   ],
+   "stats": [
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 36.81
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 38.04
+    },
+    {
+     "text": "TU CHOISIS LE BŒUF",
+     "at": 41.36
+    }
+   ],
+   "t": 32.94
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "L'ORDRE DES INGRÉDIENTS",
+   "items": [
+    {
+     "text": "1er = LE PLUS PRÉSENT",
+     "at": 49.12
+    },
+    {
+     "text": "DERNIER = LE MOINS PRÉSENT",
+     "at": 49.96
+    },
+    {
+     "text": "SUCRE DANS LE TOP 3 ?",
+     "at": 51.38
+    }
+   ],
+   "stamp": {
+    "text": "= PRODUIT SUCRÉ",
+    "at": 53.48
+   },
+   "t": 44.78
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non, une sauce bolognaise pur bœuf,"
+  ],
+  [
+   2.32,
+   "ce n'est pas surtout du bœuf."
+  ],
+  [
+   4.26,
+   "Dans ce pot Panzani,"
+  ],
+  [
+   5.54,
+   "la viande pèse 18 %."
+  ],
+  [
+   7.1,
+   "Le reste ?"
+  ],
+  [
+   8.38,
+   "Des tomates surtout, des carottes, des oignons…"
+  ],
+  [
+   11.34,
+   "mais aussi du sucre ajouté,"
+  ],
+  [
+   13.06,
+   "de l'amidon transformé et des arômes."
+  ],
+  [
+   15.66,
+   "À ton avis,"
+  ],
+  [
+   16.58,
+   "quelle est la part de viande"
+  ],
+  [
+   17.62,
+   "dans le pot ?"
+  ],
+  [
+   18.37,
+   "18, 30 ou 50 % ?"
+  ],
+  [
+   21.04,
+   "Réponds en commentaire."
+  ],
+  [
+   23.12,
+   "C'est 18."
+  ],
+  [
+   24.44,
+   "Avec l'amidon transformé et les arômes,"
+  ],
+  [
+   26.66,
+   "la sauce est classée ultra-transformée."
+  ],
+  [
+   28.78,
+   "Ce n'est pas le pire du rayon,"
+  ],
+  [
+   30.64,
+   "mais ce n'est pas la sauce de mamie."
+  ],
+  [
+   32.94,
+   "L'astuce :"
+  ],
+  [
+   34.06,
+   "une sauce tomate simple,"
+  ],
+  [
+   35.38,
+   "comme la Provençale de Barilla,"
+  ],
+  [
+   36.81,
+   "Nutri-Score A et sans additif,"
+  ],
+  [
+   39.2,
+   "et tu ajoutes ta propre viande hachée."
+  ],
+  [
+   41.36,
+   "Tu contrôles la quantité de bœuf,"
+  ],
+  [
+   43.24,
+   "et il n'y a rien de caché."
+  ],
+  [
+   44.78,
+   "Et retiens cette astuce :"
+  ],
+  [
+   46.4,
+   "sur une étiquette,"
+  ],
+  [
+   47.48,
+   "les ingrédients sont toujours classés du"
+  ],
+  [
+   49.3,
+   "plus présent au moins présent."
+  ],
+  [
+   51.38,
+   "Si le sucre arrive dans les 3 premiers,"
+  ],
+  [
+   53.48,
+   "c'est un produit sucré,"
+  ],
+  [
+   54.39,
+   "quoi que dise l'emballage."
+  ]
+ ]
+}

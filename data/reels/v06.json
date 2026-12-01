@@ -1,0 +1,278 @@
+{
+ "voice": "audio/v06.mp3",
+ "voiceDur": 54.6,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Arôme Maggi (3033710084913)",
+ "segs": [
+  {
+   "type": "bignum",
+   "value": 18,
+   "unit": "g",
+   "sub": "DE SEL POUR 100 g",
+   "decimals": 0,
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "DANS TOUS LES BOUILLONS",
+   "pill": "ARÔME MAGGI",
+   "t": 2.32
+  },
+  {
+   "type": "quiz",
+   "question": "SON 1er INGRÉDIENT ?",
+   "options": [
+    {
+     "text": "SOJA",
+     "at": 6.96
+    },
+    {
+     "text": "SEL",
+     "at": 7.86
+    },
+    {
+     "text": "ARÔMES",
+     "at": 8.26
+    }
+   ],
+   "ctaAt": 9.74,
+   "t": 4.7
+  },
+  {
+   "type": "statement",
+   "title": "DES ARÔMES",
+   "pill": "LA RÉPONSE",
+   "sub": "À BASE DE PROTÉINES DE BLÉ",
+   "subAt": 12.75,
+   "t": 11.26
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "EXHAUSTEURS DE GOÛT",
+   "items": [
+    {
+     "name": "Glutamate",
+     "at": 17.58,
+     "code": "E621"
+    },
+    {
+     "name": "Inosinate",
+     "at": 18.66,
+     "code": "E631"
+    }
+   ],
+   "extra": {
+    "text": "POUR QU'ON EN VEUILLE PLUS",
+    "at": 23.84
+   },
+   "t": 15.16
+  },
+  {
+   "type": "statement",
+   "title": "≈ 1/5 DU SEL DE LA JOURNÉE",
+   "pill": "1 CUILLÈRE À CAFÉ",
+   "t": 25.42
+  },
+  {
+   "type": "statement",
+   "title": "QUELQUES GOUTTES ? PAS UN DRAME",
+   "t": 30.44
+  },
+  {
+   "type": "alt",
+   "title": "TAMARI",
+   "lines": [
+    "Sauce soja fermentée",
+    "Eau, soja, riz, sel"
+   ],
+   "stats": [
+    {
+     "text": "PAS MOINS SALÉ",
+     "at": 36.82
+    },
+    {
+     "text": "4 INGRÉDIENTS",
+     "at": 38.38
+    },
+    {
+     "text": "0 EXHAUSTEUR",
+     "at": 42.36
+    }
+   ],
+   "t": 32.92
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 47.78
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 49.26
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 52.2
+   },
+   "t": 43.94
+  }
+ ],
+ "caps": [
+  [
+   0.54,
+   "18 g de sel pour 100 g."
+  ],
+  [
+   2.32,
+   "C'est la sauce que tout le"
+  ],
+  [
+   3.46,
+   "monde met dans son bouillon."
+  ],
+  [
+   4.7,
+   "Selon toi, son premier ingrédient :"
+  ],
+  [
+   6.96,
+   "le soja, le sel,"
+  ],
+  [
+   8.26,
+   "ou des arômes ?"
+  ],
+  [
+   9.74,
+   "Dis-le en commentaire."
+  ],
+  [
+   11.26,
+   "Réponse :"
+  ],
+  [
+   12.22,
+   "des arômes,"
+  ],
+  [
+   12.75,
+   "faits à partir de protéines de blé."
+  ],
+  [
+   15.16,
+   "Ensuite, deux exhausteurs de goût,"
+  ],
+  [
+   17.58,
+   "E621 et E631."
+  ],
+  [
+   20.12,
+   "Le premier, c'est le glutamate."
+  ],
+  [
+   21.63,
+   "Ils rendent le goût plus intense,"
+  ],
+  [
+   23.84,
+   "pour qu'on en veuille plus."
+  ],
+  [
+   25.42,
+   "Une cuillère à café,"
+  ],
+  [
+   26.58,
+   "c'est déjà environ un cinquième du"
+  ],
+  [
+   28.28,
+   "sel conseillé pour toute une journée."
+  ],
+  [
+   30.44,
+   "Quelques gouttes de temps en temps,"
+  ],
+  [
+   31.58,
+   "ce n'est pas un drame."
+  ],
+  [
+   32.92,
+   "L'alternative :"
+  ],
+  [
+   34.1,
+   "le tamari, une sauce soja fermentée."
+  ],
+  [
+   36.82,
+   "Elle n'est pas moins salée,"
+  ],
+  [
+   38.06,
+   "mais elle n'a que 4 ingrédients :"
+  ],
+  [
+   39.52,
+   "eau, soja, riz, sel."
+  ],
+  [
+   42.36,
+   "Zéro exhausteur de goût."
+  ],
+  [
+   43.94,
+   "Et retiens cette astuce :"
+  ],
+  [
+   45.46,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   47.78,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   49.16,
+   "mais plus la liste est longue,"
+  ],
+  [
+   50.56,
+   "plus le produit est transformé."
+  ],
+  [
+   52.2,
+   "Moins de codes E,"
+  ],
+  [
+   53.32,
+   "c'est souvent bon signe."
+  ]
+ ]
+}

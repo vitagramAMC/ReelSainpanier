@@ -1,0 +1,297 @@
+{
+ "voice": "audio/v05.mp3",
+ "voiceDur": 51.96,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Danette chocolat (3033491279713)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "UNE DANETTE = ? SUCRES",
+   "pill": "DANETTE CHOCOLAT",
+   "t": 0
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE MORCEAUX DE SUCRE DANS UN POT ?",
+   "options": [
+    {
+     "text": "2",
+     "at": 4.52
+    },
+    {
+     "text": "3",
+     "at": 5.0
+    },
+    {
+     "text": "4",
+     "at": 5.48
+    }
+   ],
+   "ctaAt": 6.46,
+   "t": 2.38
+  },
+  {
+   "type": "cubes",
+   "title": "PLUS DE 4 MORCEAUX",
+   "count": 4,
+   "note": "1 POT (125 g) ≈ 22 g DE SUCRE",
+   "t": 8.0,
+   "at": 9.1
+  },
+  {
+   "type": "bignum",
+   "value": 17.5,
+   "unit": "g",
+   "sub": "DE SUCRE POUR 100 g",
+   "decimals": 1,
+   "t": 9.84
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Amidon transformé",
+     "at": 17.7
+    },
+    {
+     "name": "Carraghénanes",
+     "at": 19.26,
+     "code": "E407"
+    }
+   ],
+   "extra": {
+    "text": "FAIT DÉBAT",
+    "at": 21.62
+   },
+   "t": 14.64
+  },
+  {
+   "type": "bignum",
+   "value": 2.2,
+   "unit": "%",
+   "sub": "DE CHOCOLAT",
+   "decimals": 1,
+   "t": 23.32
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "RÉSULTAT",
+   "t": 26.72
+  },
+  {
+   "type": "nuance",
+   "ok": "UN DESSERT : OUI",
+   "okAt": 30.24,
+   "warn": "PAS UN LAITAGE DU QUOTIDIEN",
+   "warnAt": 31.36,
+   "title": "ALORS ?",
+   "t": 29.2
+  },
+  {
+   "type": "alt",
+   "title": "YAOURT NATURE",
+   "lines": [
+    "+ cacao non sucré",
+    "+ un peu de miel"
+   ],
+   "stats": [
+    {
+     "text": "≈ 2× MOINS DE SUCRE",
+     "at": 37.86
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 40.12
+    }
+   ],
+   "t": 32.62
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "COMPARE POUR 100 g",
+   "items": [
+    {
+     "text": "POUR 100 g : OUI",
+     "at": 44.48
+    },
+    {
+     "text": "PAR PORTION : NON",
+     "at": 45.4
+    },
+    {
+     "text": "LA PORTION = CHOIX DE LA MARQUE",
+     "at": 47.92
+    }
+   ],
+   "stamp": {
+    "text": "SOUVENT TROP PETITE",
+    "at": 49.86
+   },
+   "t": 41.3
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Tu manges une Danette au chocolat"
+  ],
+  [
+   1.34,
+   "après le repas ?"
+  ],
+  [
+   2.38,
+   "Combien de morceaux de sucre dans un pot,"
+  ],
+  [
+   3.84,
+   "selon toi ?"
+  ],
+  [
+   4.52,
+   "2, 3 ou 4 ?"
+  ],
+  [
+   6.46,
+   "Réponds en commentaire."
+  ],
+  [
+   8.0,
+   "La réponse :"
+  ],
+  [
+   9.1,
+   "plus de 4."
+  ],
+  [
+   9.84,
+   "17,5 g pour 100 g,"
+  ],
+  [
+   12.46,
+   "et un pot fait 125 g."
+  ],
+  [
+   14.64,
+   "Et ce n'est pas tout."
+  ],
+  [
+   15.96,
+   "Pour la texture crémeuse,"
+  ],
+  [
+   17.3,
+   "il y a de l'amidon transformé"
+  ],
+  [
+   18.64,
+   "et des carraghénanes,"
+  ],
+  [
+   19.7,
+   "un épaississant extrait d'algues qui fait"
+  ],
+  [
+   21.83,
+   "débat chez les chercheurs."
+  ],
+  [
+   23.32,
+   "Le chocolat, lui,"
+  ],
+  [
+   24.38,
+   "ne pèse que 2,2 %."
+  ],
+  [
+   26.72,
+   "Résultat :"
+  ],
+  [
+   27.54,
+   "produit ultra-transformé."
+  ],
+  [
+   29.2,
+   "Une Danette, c'est un dessert,"
+  ],
+  [
+   31.36,
+   "pas un laitage du quotidien."
+  ],
+  [
+   32.62,
+   "Pour tous les jours :"
+  ],
+  [
+   34.22,
+   "un yaourt nature,"
+  ],
+  [
+   35.4,
+   "une cuillère de cacao non sucré"
+  ],
+  [
+   37.02,
+   "et un peu de miel."
+  ],
+  [
+   37.86,
+   "Environ deux fois moins de sucre,"
+  ],
+  [
+   39.86,
+   "et aucun additif."
+  ],
+  [
+   41.3,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.94,
+   "compare toujours les valeurs pour 100 g,"
+  ],
+  [
+   45.4,
+   "jamais pour une portion."
+  ],
+  [
+   46.78,
+   "La portion,"
+  ],
+  [
+   47.92,
+   "c'est la marque qui la choisit,"
+  ],
+  [
+   49.22,
+   "et elle est souvent plus petite"
+  ],
+  [
+   50.74,
+   "que ce qu'on mange vraiment."
+  ]
+ ]
+}

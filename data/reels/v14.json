@@ -1,0 +1,245 @@
+{
+ "voice": "audio/v14.mp3",
+ "voiceDur": 52.27,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Cheetos Crispy Ball fromage (3168930177852)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "2 EXHAUSTEURS DE GOÛT",
+   "pill": "CHEETOS CRISPY BALL",
+   "t": 0
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "EXHAUSTEURS",
+   "items": [
+    {
+     "name": "Glutamate",
+     "at": 3.8,
+     "code": "E621"
+    },
+    {
+     "name": "Inosinate disodique",
+     "at": 5.96,
+     "code": "E631"
+    }
+   ],
+   "extra": {
+    "text": "DUR DE S'ARRÊTER",
+    "at": 10.34
+   },
+   "t": 3.8
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE GRAS POUR 100 g ?",
+   "options": [
+    {
+     "text": "10 g",
+     "at": 14.63
+    },
+    {
+     "text": "20 g",
+     "at": 15.06
+    },
+    {
+     "text": "28 g",
+     "at": 15.88
+    }
+   ],
+   "ctaAt": 17.08,
+   "t": 11.1
+  },
+  {
+   "type": "statement",
+   "title": "28 g DE GRAS",
+   "pill": "LA RÉPONSE",
+   "sub": "+ 1,7 g DE SEL, COLORANT, ARÔMES",
+   "subAt": 20.04,
+   "t": 18.1
+  },
+  {
+   "type": "scores",
+   "ns": "D",
+   "nova": 4,
+   "novaAt": 26.72,
+   "t": 25.4
+  },
+  {
+   "type": "alt",
+   "title": "POP-CORN MAISON",
+   "lines": [
+    "Maïs à éclater + filet d'huile + pincée de sel"
+   ],
+   "stats": [
+    {
+     "text": "3 INGRÉDIENTS",
+     "at": 37.38
+    },
+    {
+     "text": "TU CHOISIS LE SEL",
+     "at": 38.98
+    }
+   ],
+   "t": 28.5
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 44.98
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 46.94
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 49.56
+   },
+   "t": 40.78
+  }
+ ],
+ "caps": [
+  [
+   1.12,
+   "Deux exhausteurs de goût."
+  ],
+  [
+   1.54,
+   "C'est le secret des Cheetos Crispy Ball."
+  ],
+  [
+   3.8,
+   "Le glutamate et l'inosinate disodique."
+  ],
+  [
+   6.88,
+   "Ils rendent le goût plus intense,"
+  ],
+  [
+   8.58,
+   "et c'est en partie pour ça"
+  ],
+  [
+   10.02,
+   "qu'on a du mal à s'arrêter."
+  ],
+  [
+   11.1,
+   "À ton avis,"
+  ],
+  [
+   12.68,
+   "combien de gras pour 100 g ?"
+  ],
+  [
+   14.63,
+   "10, 20 ou 28 g ?"
+  ],
+  [
+   17.08,
+   "Réponds en commentaire."
+  ],
+  [
+   18.1,
+   "C'est 28 g."
+  ],
+  [
+   20.04,
+   "Ajoute 1,7 g de sel,"
+  ],
+  [
+   22.38,
+   "un colorant à l'extrait de paprika,"
+  ],
+  [
+   24.24,
+   "et des arômes."
+  ],
+  [
+   25.4,
+   "Nutri-Score D, produit ultra-transformé."
+  ],
+  [
+   28.5,
+   "Pour l'apéro,"
+  ],
+  [
+   29.84,
+   "une alternative croustillante qui coûte presque rien :"
+  ],
+  [
+   32.42,
+   "le pop-corn maison."
+  ],
+  [
+   33.74,
+   "Du maïs à éclater, un filet d'huile,"
+  ],
+  [
+   36.4,
+   "une pincée de sel."
+  ],
+  [
+   37.38,
+   "3 ingrédients,"
+  ],
+  [
+   38.68,
+   "et tu choisis toi-même la quantité de sel."
+  ],
+  [
+   40.78,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.44,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   44.98,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   46.5,
+   "mais plus la liste est longue,"
+  ],
+  [
+   48.24,
+   "plus le produit est transformé."
+  ],
+  [
+   49.56,
+   "Moins de codes E,"
+  ],
+  [
+   51.08,
+   "c'est souvent bon signe."
+  ]
+ ]
+}

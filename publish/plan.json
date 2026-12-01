@@ -1,0 +1,2206 @@
+{
+ "organizationId": "6b0d8c14de854af142aaa6f3",
+ "timezone": "Europe/Paris",
+ "entries": [
+  {
+   "n": 1,
+   "produit": "Kinder Délice",
+   "hook_type": "Question",
+   "dueAt": "2026-12-01T17:30:00+01:00",
+   "status": "published",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp01_kinder_instagram.mp4",
+     "text": "Kinder Délice : Goûter… ou bonbon ?\n\nQuiz : Combien de morceaux de sucre dans un Kinder Délice ? 1, 2 ou 3 ? Réponds en commentaire 👇\n\nL'alternative : Pain complet + 2 carrés de chocolat noir 70 %.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (8000500411537).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp01_kinder_tiktok.mp4",
+     "text": "Kinder Délice : Goûter… ou bonbon ?. Quiz : Combien de morceaux de sucre dans un Kinder Délice ? 1, 2 ou 3 ? 👇 L'alternative : Pain complet + 2 carrés de chocolat noir 70 %. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp01_kinder_youtube.mp4",
+     "text": "Kinder Délice : Goûter… ou bonbon ?\n\nQuiz : Combien de morceaux de sucre dans un Kinder Délice ? 1, 2 ou 3 ?\n\nL'alternative : Pain complet + 2 carrés de chocolat noir 70 %.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (8000500411537).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Kinder Délice : Goûter… ou bonbon ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 2,
+   "produit": "Eau Cristaline",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-03T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp02_instagram.mp4",
+     "text": "Eau Cristaline : Une marque, plusieurs eaux\n\nQuiz : Comment savoir de quelle source vient ta Cristaline ? Réponds en commentaire 👇\n\nL'alternative : Toujours vérifier le nom de la source et ses minéraux sur l'étiquette.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3268840001008).\n\n#sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp02_tiktok.mp4",
+     "text": "Eau Cristaline : Une marque, plusieurs eaux. Quiz : Comment savoir de quelle source vient ta Cristaline ? 👇 L'alternative : Toujours vérifier le nom de la source et ses minéraux sur l'étiquette. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp02_youtube.mp4",
+     "text": "Eau Cristaline : Une marque, plusieurs eaux\n\nQuiz : Comment savoir de quelle source vient ta Cristaline ?\n\nL'alternative : Toujours vérifier le nom de la source et ses minéraux sur l'étiquette.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3268840001008).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Eau Cristaline : Une marque, plusieurs eaux #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 3,
+   "produit": "Coca-Cola sans sucres",
+   "hook_type": "Négation",
+   "dueAt": "2026-12-04T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp03_instagram.mp4",
+     "text": "Coca-Cola sans sucres : Zéro sucre ≠ zéro souci\n\nQuiz : Combien d'édulcorants dans un Coca sans sucres ? Réponds en commentaire 👇\n\nL'alternative : Eau pétillante + citron pressé.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (5449000214799).\n\n#sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp03_tiktok.mp4",
+     "text": "Coca-Cola sans sucres : Zéro sucre ≠ zéro souci. Quiz : Combien d'édulcorants dans un Coca sans sucres ? 👇 L'alternative : Eau pétillante + citron pressé. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp03_youtube.mp4",
+     "text": "Coca-Cola sans sucres : Zéro sucre ≠ zéro souci\n\nQuiz : Combien d'édulcorants dans un Coca sans sucres ?\n\nL'alternative : Eau pétillante + citron pressé.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (5449000214799).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Coca-Cola sans sucres : Zéro sucre ≠ zéro souci #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 4,
+   "produit": "Chocapic",
+   "hook_type": "Révélation",
+   "dueAt": "2026-12-07T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp04_instagram.mp4",
+     "text": "Chocapic : Nutri-Score B… mais ?\n\nQuiz : Portion prévue pour Chocapic ? 30, 60 ou 90 g Réponds en commentaire 👇\n\nL'alternative : Flocons d'avoine + cacao non sucré.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp04_tiktok.mp4",
+     "text": "Chocapic : Nutri-Score B… mais ?. Quiz : Portion prévue pour Chocapic ? 30, 60 ou 90 g 👇 L'alternative : Flocons d'avoine + cacao non sucré. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp04_youtube.mp4",
+     "text": "Chocapic : Nutri-Score B… mais ?\n\nQuiz : Portion prévue pour Chocapic ? 30, 60 ou 90 g\n\nL'alternative : Flocons d'avoine + cacao non sucré.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Chocapic : Nutri-Score B… mais ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 5,
+   "produit": "Danette chocolat",
+   "hook_type": "Question",
+   "dueAt": "2026-12-08T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp05_instagram.mp4",
+     "text": "Danette chocolat : Une danette = ? sucres\n\nQuiz : Combien de morceaux de sucre dans une Danette chocolat (125 g) ? Réponds en commentaire 👇\n\nL'alternative : Yaourt nature + cacao non sucré + un peu de miel.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #dessert",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp05_tiktok.mp4",
+     "text": "Danette chocolat : Une danette = ? sucres. Quiz : Combien de morceaux de sucre dans une Danette chocolat (125 g) ? 👇 L'alternative : Yaourt nature + cacao non sucré + un peu de miel. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #dessert",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp05_youtube.mp4",
+     "text": "Danette chocolat : Une danette = ? sucres\n\nQuiz : Combien de morceaux de sucre dans une Danette chocolat (125 g) ?\n\nL'alternative : Yaourt nature + cacao non sucré + un peu de miel.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Danette chocolat : Une danette = ? sucres #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 6,
+   "produit": "Arôme Maggi",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-09T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp06_instagram.mp4",
+     "text": "Arôme Maggi : 18 g de sel\n\nQuiz : 1er ingrédient de l'Arôme Maggi : soja, sel ou arômes ? Réponds en commentaire 👇\n\nL'alternative : Tamari Autour du Riz.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp06_tiktok.mp4",
+     "text": "Arôme Maggi : 18 g de sel. Quiz : 1er ingrédient de l'Arôme Maggi : soja, sel ou arômes ? 👇 L'alternative : Tamari Autour du Riz. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp06_youtube.mp4",
+     "text": "Arôme Maggi : 18 g de sel\n\nQuiz : 1er ingrédient de l'Arôme Maggi : soja, sel ou arômes ?\n\nL'alternative : Tamari Autour du Riz.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Arôme Maggi : 18 g de sel #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 7,
+   "produit": "Sauce bolognaise pur bœuf Panzani",
+   "hook_type": "Négation",
+   "dueAt": "2026-12-10T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp07_instagram.mp4",
+     "text": "Sauce bolognaise pur bœuf Panzani : 18 % de bœuf\n\nQuiz : Part de viande dans la bolognaise Panzani ? 18, 30 ou 50 % Réponds en commentaire 👇\n\nL'alternative : Sauce tomate Barilla Provençale + ta viande hachée.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp07_tiktok.mp4",
+     "text": "Sauce bolognaise pur bœuf Panzani : 18 % de bœuf. Quiz : Part de viande dans la bolognaise Panzani ? 18, 30 ou 50 % 👇 L'alternative : Sauce tomate Barilla Provençale + ta viande hachée. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp07_youtube.mp4",
+     "text": "Sauce bolognaise pur bœuf Panzani : 18 % de bœuf\n\nQuiz : Part de viande dans la bolognaise Panzani ? 18, 30 ou 50 %\n\nL'alternative : Sauce tomate Barilla Provençale + ta viande hachée.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Sauce bolognaise pur bœuf Panzani : 18 % de bœuf #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 8,
+   "produit": "Thé vert menthe Twinings",
+   "hook_type": "Révélation",
+   "dueAt": "2026-12-11T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp08_instagram.mp4",
+     "text": "Thé vert menthe Twinings : 7 % d'arôme\n\nQuiz : Pourquoi ajouter de l'arôme menthe ? Réponds en commentaire 👇\n\nL'alternative : Thé vert nature + feuilles de menthe fraîche.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (5055953900117).\n\n#sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp08_tiktok.mp4",
+     "text": "Thé vert menthe Twinings : 7 % d'arôme. Quiz : Pourquoi ajouter de l'arôme menthe ? 👇 L'alternative : Thé vert nature + feuilles de menthe fraîche. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp08_youtube.mp4",
+     "text": "Thé vert menthe Twinings : 7 % d'arôme\n\nQuiz : Pourquoi ajouter de l'arôme menthe ?\n\nL'alternative : Thé vert nature + feuilles de menthe fraîche.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (5055953900117).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Thé vert menthe Twinings : 7 % d'arôme #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 9,
+   "produit": "Eau Volvic",
+   "hook_type": "Question",
+   "dueAt": "2026-12-14T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp09_instagram.mp4",
+     "text": "Eau Volvic : Volvic : très peu minéralisée ?\n\nQuiz : Seuil de sodium pour « régime pauvre en sodium » ? 20, 50 ou 100 mg/L Réponds en commentaire 👇\n\nL'alternative : Alterner avec une eau plus riche en calcium si besoin.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3057640257773).\n\n#sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp09_tiktok.mp4",
+     "text": "Eau Volvic : Volvic : très peu minéralisée ?. Quiz : Seuil de sodium pour « régime pauvre en sodium » ? 20, 50 ou 100 mg/L 👇 L'alternative : Alterner avec une eau plus riche en calcium si besoin. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp09_youtube.mp4",
+     "text": "Eau Volvic : Volvic : très peu minéralisée ?\n\nQuiz : Seuil de sodium pour « régime pauvre en sodium » ? 20, 50 ou 100 mg/L\n\nL'alternative : Alterner avec une eau plus riche en calcium si besoin.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3057640257773).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Eau Volvic : Volvic : très peu minéralisée ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 10,
+   "produit": "Trésor Kellogg's",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-15T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp10_instagram.mp4",
+     "text": "Trésor Kellogg's : 26 % de sucre\n\nQuiz : Grammes de gras pour 100 g de Trésor ? 5, 10 ou 14 Réponds en commentaire 👇\n\nL'alternative : Funkie Les Fourrées beurre de cacahuète & cacao.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp10_tiktok.mp4",
+     "text": "Trésor Kellogg's : 26 % de sucre. Quiz : Grammes de gras pour 100 g de Trésor ? 5, 10 ou 14 👇 L'alternative : Funkie Les Fourrées beurre de cacahuète & cacao. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp10_youtube.mp4",
+     "text": "Trésor Kellogg's : 26 % de sucre\n\nQuiz : Grammes de gras pour 100 g de Trésor ? 5, 10 ou 14\n\nL'alternative : Funkie Les Fourrées beurre de cacahuète & cacao.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Trésor Kellogg's : 26 % de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 11,
+   "produit": "Activia Céréales",
+   "hook_type": "Négation",
+   "dueAt": "2026-12-16T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp11_instagram.mp4",
+     "text": "Activia Céréales : Pas qu'un yaourt\n\nQuiz : Morceaux de sucre dans un Activia Céréales (125 g) ? 1, 2 ou 3 Réponds en commentaire 👇\n\nL'alternative : Activia nature + flocons d'avoine.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp11_tiktok.mp4",
+     "text": "Activia Céréales : Pas qu'un yaourt. Quiz : Morceaux de sucre dans un Activia Céréales (125 g) ? 1, 2 ou 3 👇 L'alternative : Activia nature + flocons d'avoine. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp11_youtube.mp4",
+     "text": "Activia Céréales : Pas qu'un yaourt\n\nQuiz : Morceaux de sucre dans un Activia Céréales (125 g) ? 1, 2 ou 3\n\nL'alternative : Activia nature + flocons d'avoine.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Activia Céréales : Pas qu'un yaourt #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 12,
+   "produit": "Chips recette paysanne Lay's",
+   "hook_type": "Révélation",
+   "dueAt": "2026-12-17T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp12_instagram.mp4",
+     "text": "Chips recette paysanne Lay's : 3 ingrédients… Nutri-Score D\n\nQuiz : Gras pour 100 g de chips Lay's paysanne ? 10, 20 ou 30 g Réponds en commentaire 👇\n\nL'alternative : Brets La Paysanne + une portion dans un bol.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp12_tiktok.mp4",
+     "text": "Chips recette paysanne Lay's : 3 ingrédients… Nutri-Score D. Quiz : Gras pour 100 g de chips Lay's paysanne ? 10, 20 ou 30 g 👇 L'alternative : Brets La Paysanne + une portion dans un bol. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp12_youtube.mp4",
+     "text": "Chips recette paysanne Lay's : 3 ingrédients… Nutri-Score D\n\nQuiz : Gras pour 100 g de chips Lay's paysanne ? 10, 20 ou 30 g\n\nL'alternative : Brets La Paysanne + une portion dans un bol.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Chips recette paysanne Lay's : 3 ingrédients… Nutri-Score D #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 13,
+   "produit": "Pizza Four à Pierre bolognaise Buitoni",
+   "hook_type": "Question",
+   "dueAt": "2026-12-18T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp13_instagram.mp4",
+     "text": "Pizza Four à Pierre bolognaise Buitoni : Sel : presque ta journée\n\nQuiz : Sel dans une pizza Buitoni bolognaise entière (345 g) ? Réponds en commentaire 👇\n\nL'alternative : Pizza maison : pâte + sauce tomate + mozzarella.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (7613039967904).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp13_tiktok.mp4",
+     "text": "Pizza Four à Pierre bolognaise Buitoni : Sel : presque ta journée. Quiz : Sel dans une pizza Buitoni bolognaise entière (345 g) ? 👇 L'alternative : Pizza maison : pâte + sauce tomate + mozzarella. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp13_youtube.mp4",
+     "text": "Pizza Four à Pierre bolognaise Buitoni : Sel : presque ta journée\n\nQuiz : Sel dans une pizza Buitoni bolognaise entière (345 g) ?\n\nL'alternative : Pizza maison : pâte + sauce tomate + mozzarella.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (7613039967904).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Pizza Four à Pierre bolognaise Buitoni : Sel : presque ta journée #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 14,
+   "produit": "Cheetos Crispy Ball fromage",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-21T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp14_instagram.mp4",
+     "text": "Cheetos Crispy Ball fromage : 2 exhausteurs de goût\n\nQuiz : Gras pour 100 g de Cheetos Crispy Ball ? 10, 20 ou 28 g Réponds en commentaire 👇\n\nL'alternative : Pop-corn maison : maïs, un filet d'huile, une pincée de sel.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3168930177852).\n\n#sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp14_tiktok.mp4",
+     "text": "Cheetos Crispy Ball fromage : 2 exhausteurs de goût. Quiz : Gras pour 100 g de Cheetos Crispy Ball ? 10, 20 ou 28 g 👇 L'alternative : Pop-corn maison : maïs, un filet d'huile, une pincée de sel. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp14_youtube.mp4",
+     "text": "Cheetos Crispy Ball fromage : 2 exhausteurs de goût\n\nQuiz : Gras pour 100 g de Cheetos Crispy Ball ? 10, 20 ou 28 g\n\nL'alternative : Pop-corn maison : maïs, un filet d'huile, une pincée de sel.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3168930177852).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Cheetos Crispy Ball fromage : 2 exhausteurs de goût #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 15,
+   "produit": "Lipton Ice Tea saveur pêche",
+   "hook_type": "Négation",
+   "dueAt": "2026-12-22T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp15_instagram.mp4",
+     "text": "Lipton Ice Tea saveur pêche : 0,12 % de thé\n\nQuiz : Part de jus de pêche dans Lipton Ice Tea pêche ? 1 %, 5 % ou 0,1 % Réponds en commentaire 👇\n\nL'alternative : Thé noir infusé à froid + tranches de pêche.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3502110005403).\n\n#sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp15_tiktok.mp4",
+     "text": "Lipton Ice Tea saveur pêche : 0,12 % de thé. Quiz : Part de jus de pêche dans Lipton Ice Tea pêche ? 1 %, 5 % ou 0,1 % 👇 L'alternative : Thé noir infusé à froid + tranches de pêche. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp15_youtube.mp4",
+     "text": "Lipton Ice Tea saveur pêche : 0,12 % de thé\n\nQuiz : Part de jus de pêche dans Lipton Ice Tea pêche ? 1 %, 5 % ou 0,1 %\n\nL'alternative : Thé noir infusé à froid + tranches de pêche.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3502110005403).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Lipton Ice Tea saveur pêche : 0,12 % de thé #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 16,
+   "produit": "Special K nature Kellogg's",
+   "hook_type": "Révélation",
+   "dueAt": "2026-12-23T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp16_instagram.mp4",
+     "text": "Special K nature Kellogg's : 15 % de sucre\n\nQuiz : Sel pour 100 g de Special K nature ? 0,1, 0,5 ou 1 g Réponds en commentaire 👇\n\nL'alternative : Weetabix.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp16_tiktok.mp4",
+     "text": "Special K nature Kellogg's : 15 % de sucre. Quiz : Sel pour 100 g de Special K nature ? 0,1, 0,5 ou 1 g 👇 L'alternative : Weetabix. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp16_youtube.mp4",
+     "text": "Special K nature Kellogg's : 15 % de sucre\n\nQuiz : Sel pour 100 g de Special K nature ? 0,1, 0,5 ou 1 g\n\nL'alternative : Weetabix.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Special K nature Kellogg's : 15 % de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 17,
+   "produit": "Danonino aux fruits",
+   "hook_type": "Question",
+   "dueAt": "2026-12-24T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp17_instagram.mp4",
+     "text": "Danonino aux fruits : 4 additifs pour enfants\n\nQuiz : Combien d'additifs dans un Danonino aux fruits ? 2, 3 ou 4 Réponds en commentaire 👇\n\nL'alternative : Skyr nature + fruits frais écrasés.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #goûterenfant",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp17_tiktok.mp4",
+     "text": "Danonino aux fruits : 4 additifs pour enfants. Quiz : Combien d'additifs dans un Danonino aux fruits ? 2, 3 ou 4 👇 L'alternative : Skyr nature + fruits frais écrasés. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #goûterenfant",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp17_youtube.mp4",
+     "text": "Danonino aux fruits : 4 additifs pour enfants\n\nQuiz : Combien d'additifs dans un Danonino aux fruits ? 2, 3 ou 4\n\nL'alternative : Skyr nature + fruits frais écrasés.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Danonino aux fruits : 4 additifs pour enfants #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 18,
+   "produit": "Cacahuètes grillées salées Bénénuts",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-25T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp18_instagram.mp4",
+     "text": "Cacahuètes grillées salées Bénénuts : 54 g de gras\n\nQuiz : Le vrai problème des cacahuètes salées : gras, sel ou quantité ? Réponds en commentaire 👇\n\nL'alternative : Bénénuts grillées non salées.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp18_tiktok.mp4",
+     "text": "Cacahuètes grillées salées Bénénuts : 54 g de gras. Quiz : Le vrai problème des cacahuètes salées : gras, sel ou quantité ? 👇 L'alternative : Bénénuts grillées non salées. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #apéro",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp18_youtube.mp4",
+     "text": "Cacahuètes grillées salées Bénénuts : 54 g de gras\n\nQuiz : Le vrai problème des cacahuètes salées : gras, sel ou quantité ?\n\nL'alternative : Bénénuts grillées non salées.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Cacahuètes grillées salées Bénénuts : 54 g de gras #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 19,
+   "produit": "Knacki Veggie Herta",
+   "hook_type": "Négation",
+   "dueAt": "2026-12-28T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp19_instagram.mp4",
+     "text": "Knacki Veggie Herta : Végétal ≠ naturel\n\nQuiz : Combien d'additifs dans les Knacki Veggie ? 3, 5 ou 7 Réponds en commentaire 👇\n\nL'alternative : Merguez au blé Evernat.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp19_tiktok.mp4",
+     "text": "Knacki Veggie Herta : Végétal ≠ naturel. Quiz : Combien d'additifs dans les Knacki Veggie ? 3, 5 ou 7 👇 L'alternative : Merguez au blé Evernat. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp19_youtube.mp4",
+     "text": "Knacki Veggie Herta : Végétal ≠ naturel\n\nQuiz : Combien d'additifs dans les Knacki Veggie ? 3, 5 ou 7\n\nL'alternative : Merguez au blé Evernat.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Knacki Veggie Herta : Végétal ≠ naturel #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 20,
+   "produit": "Le pire vs le meilleur : céréales du petit-déj",
+   "hook_type": "Révélation",
+   "dueAt": "2026-12-29T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp20_instagram.mp4",
+     "text": "Le pire vs le meilleur : céréales du petit-déj\n\nQuiz : Sucre pour 100 g de Weetabix ? 4, 12 ou 20 g Réponds en commentaire 👇\n\nL'alternative : Flocons d'avoine Quaker.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp20_tiktok.mp4",
+     "text": "Le pire vs le meilleur : céréales du petit-déj. Quiz : Sucre pour 100 g de Weetabix ? 4, 12 ou 20 g 👇 L'alternative : Flocons d'avoine Quaker. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp20_youtube.mp4",
+     "text": "Le pire vs le meilleur : céréales du petit-déj\n\nQuiz : Sucre pour 100 g de Weetabix ? 4, 12 ou 20 g\n\nL'alternative : Flocons d'avoine Quaker.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Le pire vs le meilleur : céréales du petit-déj #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 21,
+   "produit": "Orangina et sa pulpe",
+   "hook_type": "Question",
+   "dueAt": "2026-12-30T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp21_instagram.mp4",
+     "text": "Orangina et sa pulpe : 10 % d'orange\n\nQuiz : Part de jus d'orange dans Orangina ? 10, 30 ou 50 % Réponds en commentaire 👇\n\nL'alternative : Jus d'orange pressé coupé d'eau pétillante.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3124480184344).\n\n#sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp21_tiktok.mp4",
+     "text": "Orangina et sa pulpe : 10 % d'orange. Quiz : Part de jus d'orange dans Orangina ? 10, 30 ou 50 % 👇 L'alternative : Jus d'orange pressé coupé d'eau pétillante. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp21_youtube.mp4",
+     "text": "Orangina et sa pulpe : 10 % d'orange\n\nQuiz : Part de jus d'orange dans Orangina ? 10, 30 ou 50 %\n\nL'alternative : Jus d'orange pressé coupé d'eau pétillante.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3124480184344).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Orangina et sa pulpe : 10 % d'orange #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 22,
+   "produit": "Eau Évian",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2026-12-31T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp22_instagram.mp4",
+     "text": "Eau Évian : 80 mg de calcium\n\nQuiz : À partir de combien de calcium une eau est-elle « calcique » ? 50, 150 ou 500 mg/L Réponds en commentaire 👇\n\nL'alternative : Pour les biberons : vérifier la mention « convient à la préparation des aliments des nourrissons ».\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3068320080000).\n\n#sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp22_tiktok.mp4",
+     "text": "Eau Évian : 80 mg de calcium. Quiz : À partir de combien de calcium une eau est-elle « calcique » ? 50, 150 ou 500 mg/L 👇 L'alternative : Pour les biberons : vérifier la mention « convient à la préparation des aliments des nourrissons ». Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp22_youtube.mp4",
+     "text": "Eau Évian : 80 mg de calcium\n\nQuiz : À partir de combien de calcium une eau est-elle « calcique » ? 50, 150 ou 500 mg/L\n\nL'alternative : Pour les biberons : vérifier la mention « convient à la préparation des aliments des nourrissons ».\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3068320080000).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Eau Évian : 80 mg de calcium #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 23,
+   "produit": "Actimel original",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-01T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp23_instagram.mp4",
+     "text": "Actimel original : 2 morceaux de sucre\n\nQuiz : Morceaux de sucre dans un Actimel (100 g) ? 1, 2 ou 3 Réponds en commentaire 👇\n\nL'alternative : Yaourt nature.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #yaourt",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp23_tiktok.mp4",
+     "text": "Actimel original : 2 morceaux de sucre. Quiz : Morceaux de sucre dans un Actimel (100 g) ? 1, 2 ou 3 👇 L'alternative : Yaourt nature. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #yaourt",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp23_youtube.mp4",
+     "text": "Actimel original : 2 morceaux de sucre\n\nQuiz : Morceaux de sucre dans un Actimel (100 g) ? 1, 2 ou 3\n\nL'alternative : Yaourt nature.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Actimel original : 2 morceaux de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 24,
+   "produit": "Fraises Tagada Haribo",
+   "hook_type": "Révélation",
+   "dueAt": "2027-01-04T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp24_instagram.mp4",
+     "text": "Fraises Tagada Haribo : Rouge… grâce à un insecte\n\nQuiz : Sucre pour 100 g de Fraises Tagada ? 50, 60 ou 74 g Réponds en commentaire 👇\n\nL'alternative : Fraises fraîches ou abricots secs.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3103220009079).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp24_tiktok.mp4",
+     "text": "Fraises Tagada Haribo : Rouge… grâce à un insecte. Quiz : Sucre pour 100 g de Fraises Tagada ? 50, 60 ou 74 g 👇 L'alternative : Fraises fraîches ou abricots secs. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp24_youtube.mp4",
+     "text": "Fraises Tagada Haribo : Rouge… grâce à un insecte\n\nQuiz : Sucre pour 100 g de Fraises Tagada ? 50, 60 ou 74 g\n\nL'alternative : Fraises fraîches ou abricots secs.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3103220009079).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Fraises Tagada Haribo : Rouge… grâce à un insecte #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 25,
+   "produit": "Jambon supérieur Fleury Michon",
+   "hook_type": "Question",
+   "dueAt": "2027-01-05T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp25_instagram.mp4",
+     "text": "Jambon supérieur Fleury Michon : Nitrite ou pas ?\n\nQuiz : À quoi sert le nitrite dans le jambon ? conservation, couleur ou les deux Réponds en commentaire 👇\n\nL'alternative : Fleury Michon Le Supérieur sans nitrite.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #charcuterie",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp25_tiktok.mp4",
+     "text": "Jambon supérieur Fleury Michon : Nitrite ou pas ?. Quiz : À quoi sert le nitrite dans le jambon ? conservation, couleur ou les deux 👇 L'alternative : Fleury Michon Le Supérieur sans nitrite. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #charcuterie",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp25_youtube.mp4",
+     "text": "Jambon supérieur Fleury Michon : Nitrite ou pas ?\n\nQuiz : À quoi sert le nitrite dans le jambon ? conservation, couleur ou les deux\n\nL'alternative : Fleury Michon Le Supérieur sans nitrite.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Jambon supérieur Fleury Michon : Nitrite ou pas ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 26,
+   "produit": "Tic Tac menthe",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-01-06T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp26_instagram.mp4",
+     "text": "Tic Tac menthe : 94,5 % de sucre\n\nQuiz : Pourquoi « moins de 2 calories » par Tic Tac ? Réponds en commentaire 👇\n\nL'alternative : Ricola menthe sans sucre — avec modération.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp26_tiktok.mp4",
+     "text": "Tic Tac menthe : 94,5 % de sucre. Quiz : Pourquoi « moins de 2 calories » par Tic Tac ? 👇 L'alternative : Ricola menthe sans sucre — avec modération. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp26_youtube.mp4",
+     "text": "Tic Tac menthe : 94,5 % de sucre\n\nQuiz : Pourquoi « moins de 2 calories » par Tic Tac ?\n\nL'alternative : Ricola menthe sans sucre — avec modération.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Tic Tac menthe : 94,5 % de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 27,
+   "produit": "Capri-Sun Multivitamin",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-07T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp27_instagram.mp4",
+     "text": "Capri-Sun Multivitamin : Pas un jus de fruits\n\nQuiz : Part de jus dans un Capri-Sun Multivitamin ? 12, 50 ou 100 % Réponds en commentaire 👇\n\nL'alternative : Jus 100 % pur jus coupé à moitié avec de l'eau.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (4000177158319).\n\n#sainpanier #mangersain #étiquettes #nutrition #jus",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp27_tiktok.mp4",
+     "text": "Capri-Sun Multivitamin : Pas un jus de fruits. Quiz : Part de jus dans un Capri-Sun Multivitamin ? 12, 50 ou 100 % 👇 L'alternative : Jus 100 % pur jus coupé à moitié avec de l'eau. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #jus",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp27_youtube.mp4",
+     "text": "Capri-Sun Multivitamin : Pas un jus de fruits\n\nQuiz : Part de jus dans un Capri-Sun Multivitamin ? 12, 50 ou 100 %\n\nL'alternative : Jus 100 % pur jus coupé à moitié avec de l'eau.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (4000177158319).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Capri-Sun Multivitamin : Pas un jus de fruits #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 28,
+   "produit": "Thé Detox Kusmi Tea",
+   "hook_type": "Révélation",
+   "dueAt": "2027-01-08T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp28_instagram.mp4",
+     "text": "Thé Detox Kusmi Tea : « detox » ?\n\nQuiz : Quels organes détoxifient le corps ? Réponds en commentaire 👇\n\nL'alternative : Garder le thé pour le goût ; eau, légumes et sommeil pour le corps.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3585803000442).\n\n#sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp28_tiktok.mp4",
+     "text": "Thé Detox Kusmi Tea : « detox » ?. Quiz : Quels organes détoxifient le corps ? 👇 L'alternative : Garder le thé pour le goût ; eau, légumes et sommeil pour le corps. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp28_youtube.mp4",
+     "text": "Thé Detox Kusmi Tea : « detox » ?\n\nQuiz : Quels organes détoxifient le corps ?\n\nL'alternative : Garder le thé pour le goût ; eau, légumes et sommeil pour le corps.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3585803000442).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Thé Detox Kusmi Tea : « detox » ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 29,
+   "produit": "Kiri crème",
+   "hook_type": "Question",
+   "dueAt": "2027-01-11T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp29_instagram.mp4",
+     "text": "Kiri crème : 32 % de crème\n\nQuiz : Graisses saturées pour 100 g de Kiri ? 5, 10 ou près de 20 g Réponds en commentaire 👇\n\nL'alternative : Fromage blanc nature.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp29_tiktok.mp4",
+     "text": "Kiri crème : 32 % de crème. Quiz : Graisses saturées pour 100 g de Kiri ? 5, 10 ou près de 20 g 👇 L'alternative : Fromage blanc nature. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp29_youtube.mp4",
+     "text": "Kiri crème : 32 % de crème\n\nQuiz : Graisses saturées pour 100 g de Kiri ? 5, 10 ou près de 20 g\n\nL'alternative : Fromage blanc nature.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Kiri crème : 32 % de crème #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 30,
+   "produit": "Pains au chocolat Pasquier",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-01-12T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp30_instagram.mp4",
+     "text": "Pains au chocolat Pasquier : 4 additifs\n\nQuiz : Graisses saturées dans un pain au chocolat Pasquier (45 g) ? 2, 4 ou 8 g Réponds en commentaire 👇\n\nL'alternative : Pain au chocolat de boulangerie artisanale.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3256540001008).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp30_tiktok.mp4",
+     "text": "Pains au chocolat Pasquier : 4 additifs. Quiz : Graisses saturées dans un pain au chocolat Pasquier (45 g) ? 2, 4 ou 8 g 👇 L'alternative : Pain au chocolat de boulangerie artisanale. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp30_youtube.mp4",
+     "text": "Pains au chocolat Pasquier : 4 additifs\n\nQuiz : Graisses saturées dans un pain au chocolat Pasquier (45 g) ? 2, 4 ou 8 g\n\nL'alternative : Pain au chocolat de boulangerie artisanale.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3256540001008).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Pains au chocolat Pasquier : 4 additifs #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 31,
+   "produit": "Mayonnaise de Dijon Amora",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-13T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp31_instagram.mp4",
+     "text": "Mayonnaise de Dijon Amora : Le jaune ? des colorants\n\nQuiz : Quels colorants dans la mayonnaise Amora ? Réponds en commentaire 👇\n\nL'alternative : Mayonnaise maison : jaune d'œuf, moutarde, huile.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (8711200548002).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp31_tiktok.mp4",
+     "text": "Mayonnaise de Dijon Amora : Le jaune ? des colorants. Quiz : Quels colorants dans la mayonnaise Amora ? 👇 L'alternative : Mayonnaise maison : jaune d'œuf, moutarde, huile. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp31_youtube.mp4",
+     "text": "Mayonnaise de Dijon Amora : Le jaune ? des colorants\n\nQuiz : Quels colorants dans la mayonnaise Amora ?\n\nL'alternative : Mayonnaise maison : jaune d'œuf, moutarde, huile.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (8711200548002).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Mayonnaise de Dijon Amora : Le jaune ? des colorants #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 32,
+   "produit": "Oreo Original",
+   "hook_type": "Révélation",
+   "dueAt": "2027-01-14T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp32_instagram.mp4",
+     "text": "Oreo Original : Pas de crème dans la crème\n\nQuiz : Part de cacao dans les Oreo ? 4, 10 ou 20 % Réponds en commentaire 👇\n\nL'alternative : Gerblé gingembre saveur citron.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp32_tiktok.mp4",
+     "text": "Oreo Original : Pas de crème dans la crème. Quiz : Part de cacao dans les Oreo ? 4, 10 ou 20 % 👇 L'alternative : Gerblé gingembre saveur citron. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp32_youtube.mp4",
+     "text": "Oreo Original : Pas de crème dans la crème\n\nQuiz : Part de cacao dans les Oreo ? 4, 10 ou 20 %\n\nL'alternative : Gerblé gingembre saveur citron.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Oreo Original : Pas de crème dans la crème #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 33,
+   "produit": "Red Bull",
+   "hook_type": "Question",
+   "dueAt": "2027-01-15T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp33_instagram.mp4",
+     "text": "Red Bull : L'énergie vient d'où ?\n\nQuiz : D'où vient l'énergie du Red Bull ? taurine, sucre ou caféine Réponds en commentaire 👇\n\nL'alternative : Un expresso + un grand verre d'eau.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (9002490205973).\n\n#sainpanier #mangersain #étiquettes #nutrition #boissonénergisante",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp33_tiktok.mp4",
+     "text": "Red Bull : L'énergie vient d'où ?. Quiz : D'où vient l'énergie du Red Bull ? taurine, sucre ou caféine 👇 L'alternative : Un expresso + un grand verre d'eau. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #boissonénergisante",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp33_youtube.mp4",
+     "text": "Red Bull : L'énergie vient d'où ?\n\nQuiz : D'où vient l'énergie du Red Bull ? taurine, sucre ou caféine\n\nL'alternative : Un expresso + un grand verre d'eau.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (9002490205973).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Red Bull : L'énergie vient d'où ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 34,
+   "produit": "Eau Mont Roucous",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-01-18T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp34_instagram.mp4",
+     "text": "Eau Mont Roucous : Presque aucun minéral\n\nQuiz : Pour qui une eau très peu minéralisée est-elle la plus adaptée ? Réponds en commentaire 👇\n\nL'alternative : Alterner avec une eau plus minéralisée pour les adultes.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3257971080617).\n\n#sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp34_tiktok.mp4",
+     "text": "Eau Mont Roucous : Presque aucun minéral. Quiz : Pour qui une eau très peu minéralisée est-elle la plus adaptée ? 👇 L'alternative : Alterner avec une eau plus minéralisée pour les adultes. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp34_youtube.mp4",
+     "text": "Eau Mont Roucous : Presque aucun minéral\n\nQuiz : Pour qui une eau très peu minéralisée est-elle la plus adaptée ?\n\nL'alternative : Alterner avec une eau plus minéralisée pour les adultes.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3257971080617).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Eau Mont Roucous : Presque aucun minéral #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 35,
+   "produit": "Mini Babybel Original",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-19T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp35_instagram.mp4",
+     "text": "Mini Babybel Original : Pas si mal, en fait\n\nQuiz : Pourquoi le Babybel a-t-il un Nutri-Score D ? Réponds en commentaire 👇\n\nL'alternative : Un morceau de fromage à la coupe, en petite portion.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3073781177916).\n\n#sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp35_tiktok.mp4",
+     "text": "Mini Babybel Original : Pas si mal, en fait. Quiz : Pourquoi le Babybel a-t-il un Nutri-Score D ? 👇 L'alternative : Un morceau de fromage à la coupe, en petite portion. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp35_youtube.mp4",
+     "text": "Mini Babybel Original : Pas si mal, en fait\n\nQuiz : Pourquoi le Babybel a-t-il un Nutri-Score D ?\n\nL'alternative : Un morceau de fromage à la coupe, en petite portion.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3073781177916).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Mini Babybel Original : Pas si mal, en fait #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 36,
+   "produit": "Crème de coco Kara",
+   "hook_type": "Révélation",
+   "dueAt": "2027-01-20T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp36_instagram.mp4",
+     "text": "Crème de coco Kara : 2 stabilisants\n\nQuiz : À quoi servent les stabilisants E466 et E415 ? Réponds en commentaire 👇\n\nL'alternative : Crème de coco Real Thai.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp36_tiktok.mp4",
+     "text": "Crème de coco Kara : 2 stabilisants. Quiz : À quoi servent les stabilisants E466 et E415 ? 👇 L'alternative : Crème de coco Real Thai. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp36_youtube.mp4",
+     "text": "Crème de coco Kara : 2 stabilisants\n\nQuiz : À quoi servent les stabilisants E466 et E415 ?\n\nL'alternative : Crème de coco Real Thai.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Crème de coco Kara : 2 stabilisants #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 37,
+   "produit": "Pasta Box fusilli bolognaise Sodebo",
+   "hook_type": "Question",
+   "dueAt": "2027-01-21T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp37_instagram.mp4",
+     "text": "Pasta Box fusilli bolognaise Sodebo : Nutri-Score B… et ?\n\nQuiz : Pourquoi la Pasta Box est-elle ultra-transformée malgré un Nutri-Score B ? Réponds en commentaire 👇\n\nL'alternative : Céréal Bio Façon Chili ou tes pâtes de la veille.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp37_tiktok.mp4",
+     "text": "Pasta Box fusilli bolognaise Sodebo : Nutri-Score B… et ?. Quiz : Pourquoi la Pasta Box est-elle ultra-transformée malgré un Nutri-Score B ? 👇 L'alternative : Céréal Bio Façon Chili ou tes pâtes de la veille. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp37_youtube.mp4",
+     "text": "Pasta Box fusilli bolognaise Sodebo : Nutri-Score B… et ?\n\nQuiz : Pourquoi la Pasta Box est-elle ultra-transformée malgré un Nutri-Score B ?\n\nL'alternative : Céréal Bio Façon Chili ou tes pâtes de la veille.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Pasta Box fusilli bolognaise Sodebo : Nutri-Score B… et ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 38,
+   "produit": "Monster Energy",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-01-22T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp38_instagram.mp4",
+     "text": "Monster Energy : 8 morceaux de sucre\n\nQuiz : Combien d'additifs dans un Monster Energy ? 3, 5 ou 7 Réponds en commentaire 👇\n\nL'alternative : Un café + de l'eau.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (5060335632302).\n\n#sainpanier #mangersain #étiquettes #nutrition #boissonénergisante",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp38_tiktok.mp4",
+     "text": "Monster Energy : 8 morceaux de sucre. Quiz : Combien d'additifs dans un Monster Energy ? 3, 5 ou 7 👇 L'alternative : Un café + de l'eau. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #boissonénergisante",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp38_youtube.mp4",
+     "text": "Monster Energy : 8 morceaux de sucre\n\nQuiz : Combien d'additifs dans un Monster Energy ? 3, 5 ou 7\n\nL'alternative : Un café + de l'eau.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (5060335632302).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Monster Energy : 8 morceaux de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 39,
+   "produit": "Cruesli chocolat noisette Quaker",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-25T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp39_instagram.mp4",
+     "text": "Cruesli chocolat noisette Quaker : B… mais sucré\n\nQuiz : Sucre pour 100 g de Cruesli chocolat noisette ? 5, 13 ou 20 g Réponds en commentaire 👇\n\nL'alternative : Flocons d'avoine + noisettes concassées + chocolat noir râpé.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp39_tiktok.mp4",
+     "text": "Cruesli chocolat noisette Quaker : B… mais sucré. Quiz : Sucre pour 100 g de Cruesli chocolat noisette ? 5, 13 ou 20 g 👇 L'alternative : Flocons d'avoine + noisettes concassées + chocolat noir râpé. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #petitdéjeuner",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp39_youtube.mp4",
+     "text": "Cruesli chocolat noisette Quaker : B… mais sucré\n\nQuiz : Sucre pour 100 g de Cruesli chocolat noisette ? 5, 13 ou 20 g\n\nL'alternative : Flocons d'avoine + noisettes concassées + chocolat noir râpé.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Cruesli chocolat noisette Quaker : B… mais sucré #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 40,
+   "produit": "La Vache qui rit",
+   "hook_type": "Révélation",
+   "dueAt": "2027-01-26T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp40_instagram.mp4",
+     "text": "La Vache qui rit : Un fromage… refondu\n\nQuiz : Qu'est-ce qui fait fondre La Vache qui rit ? Réponds en commentaire 👇\n\nL'alternative : Un morceau de comté ou d'emmental.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3073781192186).\n\n#sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp40_tiktok.mp4",
+     "text": "La Vache qui rit : Un fromage… refondu. Quiz : Qu'est-ce qui fait fondre La Vache qui rit ? 👇 L'alternative : Un morceau de comté ou d'emmental. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #fromage",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp40_youtube.mp4",
+     "text": "La Vache qui rit : Un fromage… refondu\n\nQuiz : Qu'est-ce qui fait fondre La Vache qui rit ?\n\nL'alternative : Un morceau de comté ou d'emmental.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3073781192186).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "La Vache qui rit : Un fromage… refondu #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 41,
+   "produit": "Eau Wattwiller",
+   "hook_type": "Question",
+   "dueAt": "2027-01-27T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp41_instagram.mp4",
+     "text": "Eau Wattwiller : 3 mg de sodium\n\nQuiz : Pour qui une eau très pauvre en sodium ? Réponds en commentaire 👇\n\nL'alternative : Lire le tableau des minéraux et alterner selon ses besoins.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3448781100002).\n\n#sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp41_tiktok.mp4",
+     "text": "Eau Wattwiller : 3 mg de sodium. Quiz : Pour qui une eau très pauvre en sodium ? 👇 L'alternative : Lire le tableau des minéraux et alterner selon ses besoins. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #eau",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp41_youtube.mp4",
+     "text": "Eau Wattwiller : 3 mg de sodium\n\nQuiz : Pour qui une eau très pauvre en sodium ?\n\nL'alternative : Lire le tableau des minéraux et alterner selon ses besoins.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3448781100002).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Eau Wattwiller : 3 mg de sodium #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 42,
+   "produit": "Fanta Orange",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-01-28T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp42_instagram.mp4",
+     "text": "Fanta Orange : 9 additifs\n\nQuiz : Combien d'édulcorants dans le Fanta Orange, en plus du sucre ? 0, 1 ou 2 Réponds en commentaire 👇\n\nL'alternative : Orange pressée + eau pétillante.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (5449000335906).\n\n#sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp42_tiktok.mp4",
+     "text": "Fanta Orange : 9 additifs. Quiz : Combien d'édulcorants dans le Fanta Orange, en plus du sucre ? 0, 1 ou 2 👇 L'alternative : Orange pressée + eau pétillante. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #soda",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp42_youtube.mp4",
+     "text": "Fanta Orange : 9 additifs\n\nQuiz : Combien d'édulcorants dans le Fanta Orange, en plus du sucre ? 0, 1 ou 2\n\nL'alternative : Orange pressée + eau pétillante.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (5449000335906).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Fanta Orange : 9 additifs #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 43,
+   "produit": "Confiture fraises Bonne Maman",
+   "hook_type": "Négation",
+   "dueAt": "2027-01-29T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp43_instagram.mp4",
+     "text": "Confiture fraises Bonne Maman : Pas que des fraises\n\nQuiz : Combien de cuillères de confiture pour atteindre la limite idéale de l'OMS ? Réponds en commentaire 👇\n\nL'alternative : Andros 100 % issu des fruits.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp43_tiktok.mp4",
+     "text": "Confiture fraises Bonne Maman : Pas que des fraises. Quiz : Combien de cuillères de confiture pour atteindre la limite idéale de l'OMS ? 👇 L'alternative : Andros 100 % issu des fruits. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp43_youtube.mp4",
+     "text": "Confiture fraises Bonne Maman : Pas que des fraises\n\nQuiz : Combien de cuillères de confiture pour atteindre la limite idéale de l'OMS ?\n\nL'alternative : Andros 100 % issu des fruits.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Confiture fraises Bonne Maman : Pas que des fraises #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 44,
+   "produit": "Petits Filous à boire",
+   "hook_type": "Révélation",
+   "dueAt": "2027-02-01T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp44_instagram.mp4",
+     "text": "Petits Filous à boire : 7,9 % de sucre ajouté\n\nQuiz : Sucres totaux pour 100 g de Petits Filous à boire ? 5, 8 ou 10,5 g Réponds en commentaire 👇\n\nL'alternative : Yaourt nature mixé avec une banane mûre.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #goûterenfant",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp44_tiktok.mp4",
+     "text": "Petits Filous à boire : 7,9 % de sucre ajouté. Quiz : Sucres totaux pour 100 g de Petits Filous à boire ? 5, 8 ou 10,5 g 👇 L'alternative : Yaourt nature mixé avec une banane mûre. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #goûterenfant",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp44_youtube.mp4",
+     "text": "Petits Filous à boire : 7,9 % de sucre ajouté\n\nQuiz : Sucres totaux pour 100 g de Petits Filous à boire ? 5, 8 ou 10,5 g\n\nL'alternative : Yaourt nature mixé avec une banane mûre.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Petits Filous à boire : 7,9 % de sucre ajouté #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 45,
+   "produit": "Thé Yellow Label Lipton",
+   "hook_type": "Question",
+   "dueAt": "2027-02-02T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp45_instagram.mp4",
+     "text": "Thé Yellow Label Lipton : Théine = caféine ?\n\nQuiz : Théine et caféine, même molécule ? Réponds en commentaire 👇\n\nL'alternative : Thé en vrac, bu à distance des repas si carence en fer.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (8720608603145).\n\n#sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp45_tiktok.mp4",
+     "text": "Thé Yellow Label Lipton : Théine = caféine ?. Quiz : Théine et caféine, même molécule ? 👇 L'alternative : Thé en vrac, bu à distance des repas si carence en fer. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #thé",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp45_youtube.mp4",
+     "text": "Thé Yellow Label Lipton : Théine = caféine ?\n\nQuiz : Théine et caféine, même molécule ?\n\nL'alternative : Thé en vrac, bu à distance des repas si carence en fer.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (8720608603145).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Thé Yellow Label Lipton : Théine = caféine ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 46,
+   "produit": "Le petit Gerblé nature",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-02-03T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp46_instagram.mp4",
+     "text": "Le petit Gerblé nature : 18 % de sucre\n\nQuiz : Le sucre non raffiné est-il moins sucré que le sucre blanc ? Réponds en commentaire 👇\n\nL'alternative : Une pomme + une petite poignée d'amandes.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3175681280502).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp46_tiktok.mp4",
+     "text": "Le petit Gerblé nature : 18 % de sucre. Quiz : Le sucre non raffiné est-il moins sucré que le sucre blanc ? 👇 L'alternative : Une pomme + une petite poignée d'amandes. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp46_youtube.mp4",
+     "text": "Le petit Gerblé nature : 18 % de sucre\n\nQuiz : Le sucre non raffiné est-il moins sucré que le sucre blanc ?\n\nL'alternative : Une pomme + une petite poignée d'amandes.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3175681280502).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Le petit Gerblé nature : 18 % de sucre #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 47,
+   "produit": "Pom'Potes pomme",
+   "hook_type": "Négation",
+   "dueAt": "2027-02-04T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp47_instagram.mp4",
+     "text": "Pom'Potes pomme : 99,7 % pomme… mais\n\nQuiz : Pourquoi Pom'Potes pomme est-elle ultra-transformée ? Réponds en commentaire 👇\n\nL'alternative : La pomme entière, croquée avec la peau.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3021769505602).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp47_tiktok.mp4",
+     "text": "Pom'Potes pomme : 99,7 % pomme… mais. Quiz : Pourquoi Pom'Potes pomme est-elle ultra-transformée ? 👇 L'alternative : La pomme entière, croquée avec la peau. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp47_youtube.mp4",
+     "text": "Pom'Potes pomme : 99,7 % pomme… mais\n\nQuiz : Pourquoi Pom'Potes pomme est-elle ultra-transformée ?\n\nL'alternative : La pomme entière, croquée avec la peau.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3021769505602).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Pom'Potes pomme : 99,7 % pomme… mais #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 48,
+   "produit": "Extrait de vanille Dr. Oetker",
+   "hook_type": "Révélation",
+   "dueAt": "2027-02-05T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp48_instagram.mp4",
+     "text": "Extrait de vanille Dr. Oetker : Ta vanille est-elle vanille ?\n\nQuiz : Dans le Nutella : vanille ou vanilline ? Réponds en commentaire 👇\n\nL'alternative : Un vrai extrait de vanille ou une gousse.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp48_tiktok.mp4",
+     "text": "Extrait de vanille Dr. Oetker : Ta vanille est-elle vanille ?. Quiz : Dans le Nutella : vanille ou vanilline ? 👇 L'alternative : Un vrai extrait de vanille ou une gousse. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp48_youtube.mp4",
+     "text": "Extrait de vanille Dr. Oetker : Ta vanille est-elle vanille ?\n\nQuiz : Dans le Nutella : vanille ou vanilline ?\n\nL'alternative : Un vrai extrait de vanille ou une gousse.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Extrait de vanille Dr. Oetker : Ta vanille est-elle vanille ? #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 49,
+   "produit": "Nutella",
+   "hook_type": "Question",
+   "dueAt": "2027-02-08T18:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp49_instagram.mp4",
+     "text": "Nutella : 13 % de noisettes\n\nQuiz : Part de noisettes dans le Nutella ? 13, 30 ou 50 % Réponds en commentaire 👇\n\nL'alternative : Maison : purée de noisettes 100 % + cacao non sucré + un peu de miel.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts (3017620422003).\n\n#sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp49_tiktok.mp4",
+     "text": "Nutella : 13 % de noisettes. Quiz : Part de noisettes dans le Nutella ? 13, 30 ou 50 % 👇 L'alternative : Maison : purée de noisettes 100 % + cacao non sucré + un peu de miel. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp49_youtube.mp4",
+     "text": "Nutella : 13 % de noisettes\n\nQuiz : Part de noisettes dans le Nutella ? 13, 30 ou 50 %\n\nL'alternative : Maison : purée de noisettes 100 % + cacao non sucré + un peu de miel.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts (3017620422003).\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Nutella : 13 % de noisettes #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  },
+  {
+   "n": 50,
+   "produit": "Le pire vs le meilleur : yaourts pour enfants",
+   "hook_type": "Chiffre choc",
+   "dueAt": "2027-02-09T12:30:00+01:00",
+   "status": "planned",
+   "posts": {
+    "instagram": {
+     "channelId": "6b0d8edb8541f09ecbf6eed4",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp50_instagram.mp4",
+     "text": "Le pire vs le meilleur : yaourts pour enfants\n\nQuiz : Sucres dans un yaourt nature au lait entier ? 0, 4 ou 10 g Réponds en commentaire 👇\n\nL'alternative : Yaourt nature au lait entier + fruit écrasé.\n\n💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\nDonnées : étiquette et Open Food Facts.\n\n#sainpanier #mangersain #étiquettes #nutrition #yaourt",
+     "metadata": {
+      "instagram": {
+       "type": "reel",
+       "shouldShareToFeed": true
+      }
+     }
+    },
+    "tiktok": {
+     "channelId": "6b0d96fc8541f09ecbf788e0",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp50_tiktok.mp4",
+     "text": "Le pire vs le meilleur : yaourts pour enfants. Quiz : Sucres dans un yaourt nature au lait entier ? 0, 4 ou 10 g 👇 L'alternative : Yaourt nature au lait entier + fruit écrasé. Mon guide gratuit pour décrypter les étiquettes : lien en bio. Données : Open Food Facts. #sainpanier #mangersain #étiquettes #nutrition #yaourt",
+     "metadata": {
+      "tiktok": {
+       "isAiGenerated": true
+      }
+     }
+    },
+    "youtube": {
+     "channelId": "6b0d9a218541f09ecbf7a5c2",
+     "video": "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos/sp50_youtube.mp4",
+     "text": "Le pire vs le meilleur : yaourts pour enfants\n\nQuiz : Sucres dans un yaourt nature au lait entier ? 0, 4 ou 10 g\n\nL'alternative : Yaourt nature au lait entier + fruit écrasé.\n\nMon guide gratuit pour décrypter n'importe quelle étiquette : https://vitagramamc.github.io/ReelSainpanier/\n\nDonnées : étiquette et Open Food Facts.\n#shorts #sainpanier #mangersain #étiquettes",
+     "metadata": {
+      "youtube": {
+       "type": "short",
+       "title": "Le pire vs le meilleur : yaourts pour enfants #shorts",
+       "categoryId": "27",
+       "madeForKids": false,
+       "privacy": "public"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

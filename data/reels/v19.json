@@ -1,0 +1,289 @@
+{
+ "voice": "audio/v19.mp3",
+ "voiceDur": 56.61,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Knacki Veggie Herta (7613035937420)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "VÉGÉTAL ≠ NATUREL",
+   "pill": "KNACKI VEGGIE",
+   "t": 0
+  },
+  {
+   "type": "ing1",
+   "word": "EAU",
+   "wordAt": 5.36,
+   "label": "INGRÉDIENT N°1",
+   "strikes": [],
+   "t": 2.98
+  },
+  {
+   "type": "tip",
+   "label": "ENSUITE",
+   "title": "ENSUITE",
+   "items": [
+    {
+     "text": "HUILE DE COLZA",
+     "at": 7.14
+    },
+    {
+     "text": "GLUTEN DE BLÉ",
+     "at": 8.22
+    },
+    {
+     "text": "BLANC D'ŒUF EN POUDRE",
+     "at": 9.42
+    }
+   ],
+   "t": 6.3
+  },
+  {
+   "type": "tip",
+   "label": "+ ADDITIFS",
+   "title": "UNE LONGUE SÉRIE",
+   "items": [
+    {
+     "text": "CONSERVATEURS",
+     "at": 12.76
+    },
+    {
+     "text": "GÉLIFIANTS",
+     "at": 13.64
+    },
+    {
+     "text": "ÉPAISSISSANTS",
+     "at": 14.52
+    },
+    {
+     "text": "COLORANT",
+     "at": 15.4
+    }
+   ],
+   "t": 10.82
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN D'ADDITIFS EN TOUT ?",
+   "options": [
+    {
+     "text": "3",
+     "at": 18.82
+    },
+    {
+     "text": "5",
+     "at": 19.52
+    },
+    {
+     "text": "7",
+     "at": 19.8
+    }
+   ],
+   "ctaAt": 20.98,
+   "t": 16.48
+  },
+  {
+   "type": "statement",
+   "title": "7 ADDITIFS",
+   "pill": "LA RÉPONSE",
+   "sub": "ULTRA-TRANSFORMÉ",
+   "subAt": 23.68,
+   "t": 22.62
+  },
+  {
+   "type": "nuance",
+   "ok": "BONNE IDÉE",
+   "okAt": 26.9,
+   "warn": "PAS PAR UNE SAUCISSE DE LABO",
+   "warnAt": 27.64,
+   "title": "REMPLACER LA VIANDE ?",
+   "t": 25.72
+  },
+  {
+   "type": "alt",
+   "title": "MERGUEZ AU BLÉ EVERNAT",
+   "lines": [
+    "Seitan, tournesol, tomates, épices"
+   ],
+   "stats": [
+    {
+     "text": "0 ADDITIF",
+     "at": 38.96
+    },
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 39.75
+    },
+    {
+     "text": "OU LENTILLES & POIS CHICHES",
+     "at": 42.56
+    }
+   ],
+   "t": 30.7
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 46.58
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 50.22
+    },
+    {
+     "text": "ARÔMES",
+     "at": 53.22
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 53.82
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 54.12
+    }
+   ],
+   "t": 44.3
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non, végétal ne veut pas dire naturel."
+  ],
+  [
+   2.98,
+   "Dans les Knacki Veggie, le premier ingrédient,"
+  ],
+  [
+   5.36,
+   "c'est l'eau."
+  ],
+  [
+   6.3,
+   "Ensuite, de l'huile de colza,"
+  ],
+  [
+   8.12,
+   "du gluten de blé,"
+  ],
+  [
+   9.32,
+   "du blanc d'œuf en poudre."
+  ],
+  [
+   10.82,
+   "Et une longue série d'additifs :"
+  ],
+  [
+   12.76,
+   "conservateurs, gélifiants, épaississants, colorant."
+  ],
+  [
+   16.48,
+   "À ton avis,"
+  ],
+  [
+   17.26,
+   "combien d'additifs en tout ?"
+  ],
+  [
+   18.82,
+   "3, 5 ou 7 ?"
+  ],
+  [
+   20.98,
+   "Réponds en commentaire."
+  ],
+  [
+   22.62,
+   "C'est 7."
+  ],
+  [
+   23.68,
+   "Produit ultra-transformé."
+  ],
+  [
+   25.72,
+   "Remplacer la viande, c'est une bonne idée."
+  ],
+  [
+   27.64,
+   "Mais pas forcément par une saucisse de laboratoire."
+  ],
+  [
+   30.7,
+   "Si tu veux une saucisse végétale plus simple,"
+  ],
+  [
+   33.08,
+   "regarde les merguez au blé d'Evernat :"
+  ],
+  [
+   35.2,
+   "du seitan, de l'huile de tournesol,"
+  ],
+  [
+   37.22,
+   "des tomates et des épices."
+  ],
+  [
+   38.96,
+   "Aucun additif, Nutri-Score A."
+  ],
+  [
+   41.5,
+   "Ou tout simplement,"
+  ],
+  [
+   42.56,
+   "des lentilles et des pois chiches."
+  ],
+  [
+   44.3,
+   "Et retiens cette astuce :"
+  ],
+  [
+   45.78,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   48.3,
+   "il regarde la transformation."
+  ],
+  [
+   50.22,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   51.94,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   53.52,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ]
+}

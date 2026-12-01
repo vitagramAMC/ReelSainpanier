@@ -1,0 +1,276 @@
+{
+ "voice": "audio/v38.mp3",
+ "voiceDur": 52.19,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Monster Energy (5060335632302)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "8 MORCEAUX DE SUCRE",
+   "pill": "MONSTER ENERGY",
+   "t": 0
+  },
+  {
+   "type": "bignum",
+   "value": 8.4,
+   "unit": "g",
+   "sub": "DE SUCRE / 100 ml",
+   "decimals": 1,
+   "card": {
+    "top": "1 CANETTE = 50 cl",
+    "bottom": "+ DE 40 g DE SUCRE",
+    "at": 9.24
+   },
+   "t": 2.84
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN D'ADDITIFS ?",
+   "options": [
+    {
+     "text": "3",
+     "at": 12.96
+    },
+    {
+     "text": "5",
+     "at": 13.46
+    },
+    {
+     "text": "7",
+     "at": 13.96
+    }
+   ],
+   "ctaAt": 14.98,
+   "t": 10.96
+  },
+  {
+   "type": "statement",
+   "title": "7 ADDITIFS",
+   "pill": "LA RÉPONSE",
+   "t": 16.56
+  },
+  {
+   "type": "tip",
+   "label": "DONT",
+   "title": "DONT",
+   "items": [
+    {
+     "text": "CONSERVATEURS",
+     "at": 17.7
+    },
+    {
+     "text": "ACIDIFIANTS",
+     "at": 18.78
+    },
+    {
+     "text": "COLORANT",
+     "at": 19.9
+    },
+    {
+     "text": "SUCRALOSE (ÉDULCORANT)",
+     "at": 22.1
+    }
+   ],
+   "stamp": {
+    "text": "+ DU SUCRE",
+    "at": 22.96
+   },
+   "t": 17.7
+  },
+  {
+   "type": "statement",
+   "title": "≈ 160 mg",
+   "pill": "CAFÉINE",
+   "sub": "= 2 EXPRESSOS",
+   "subAt": 26.92,
+   "t": 24.18
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "nova": 4,
+   "novaAt": 30.22,
+   "t": 28.57
+  },
+  {
+   "type": "statement",
+   "title": "DÉCONSEILLÉ AUX ENFANTS ET AUX FEMMES ENCEINTES",
+   "pill": "SUR LA CANETTE",
+   "t": 31.64
+  },
+  {
+   "type": "alt",
+   "title": "UN CAFÉ + DE L'EAU",
+   "lines": [
+    "2 expressos = même caféine"
+   ],
+   "stats": [
+    {
+     "text": "0 MORCEAU DE SUCRE",
+     "at": 40.38
+    }
+   ],
+   "t": 34.74
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "COMPARE POUR 100 g",
+   "items": [
+    {
+     "text": "POUR 100 g : OUI",
+     "at": 44.84
+    },
+    {
+     "text": "PAR PORTION : NON",
+     "at": 45.82
+    },
+    {
+     "text": "LA PORTION = CHOIX DE LA MARQUE",
+     "at": 48.36
+    }
+   ],
+   "stamp": {
+    "text": "SOUVENT TROP PETITE",
+    "at": 50.24
+   },
+   "t": 42.12
+  }
+ ],
+ "caps": [
+  [
+   0.24,
+   "8 morceaux de sucre dans une seule canette."
+  ],
+  [
+   2.84,
+   "Monster Energy,"
+  ],
+  [
+   3.96,
+   "c'est 8,4 g de"
+  ],
+  [
+   5.44,
+   "sucre pour 100 ml,"
+  ],
+  [
+   6.54,
+   "et la canette fait 50 cl."
+  ],
+  [
+   9.24,
+   "Plus de 40 g."
+  ],
+  [
+   10.96,
+   "À ton avis, combien d'additifs ?"
+  ],
+  [
+   12.96,
+   "3, 5 ou 7 ?"
+  ],
+  [
+   14.98,
+   "Réponds en commentaire."
+  ],
+  [
+   16.56,
+   "C'est 7."
+  ],
+  [
+   17.7,
+   "Des conservateurs, des acidifiants, un colorant,"
+  ],
+  [
+   20.54,
+   "et même un édulcorant, le sucralose,"
+  ],
+  [
+   22.96,
+   "en plus du sucre."
+  ],
+  [
+   24.18,
+   "Ajoute environ 160 mg de caféine,"
+  ],
+  [
+   26.92,
+   "l'équivalent de deux expressos."
+  ],
+  [
+   28.57,
+   "Nutri-Score E, ultra-transformé."
+  ],
+  [
+   31.64,
+   "La canette est déconseillée aux enfants"
+  ],
+  [
+   32.04,
+   "et aux femmes enceintes."
+  ],
+  [
+   34.74,
+   "Si tu as besoin de tenir :"
+  ],
+  [
+   36.32,
+   "un café, et de l'eau."
+  ],
+  [
+   38.14,
+   "Deux expressos, c'est la même caféine,"
+  ],
+  [
+   40.38,
+   "sans les 8 morceaux de sucre."
+  ],
+  [
+   42.12,
+   "Et retiens cette astuce :"
+  ],
+  [
+   43.36,
+   "compare toujours les valeurs pour 100 g,"
+  ],
+  [
+   45.82,
+   "jamais pour une portion."
+  ],
+  [
+   47.68,
+   "La portion,"
+  ],
+  [
+   48.36,
+   "c'est la marque qui la choisit,"
+  ],
+  [
+   49.68,
+   "et elle est souvent plus petite"
+  ],
+  [
+   51.04,
+   "que ce qu'on mange vraiment."
+  ]
+ ]
+}

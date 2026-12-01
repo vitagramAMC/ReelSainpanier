@@ -1,0 +1,272 @@
+{
+ "voice": "audio/v31.mp3",
+ "voiceDur": 51.96,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Mayonnaise de Dijon Amora (8711200548002)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "LE JAUNE ? DES COLORANTS",
+   "pill": "MAYONNAISE AMORA",
+   "t": 0
+  },
+  {
+   "type": "bignum",
+   "value": 5.1,
+   "unit": "%",
+   "sub": "DE JAUNE D'ŒUF",
+   "decimals": 1,
+   "t": 3.3
+  },
+  {
+   "type": "quiz",
+   "question": "2 COLORANTS : LESQUELS ?",
+   "options": [],
+   "ctaAt": 12.9,
+   "t": 8.14
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "COLORANTS",
+   "items": [
+    {
+     "name": "Lutéine",
+     "at": 14.5,
+     "code": "E161b"
+    },
+    {
+     "name": "Extrait de paprika",
+     "at": 16.02,
+     "code": "E160c"
+    }
+   ],
+   "extra": {
+    "text": "LA BELLE COULEUR JAUNE",
+    "at": 16.45
+   },
+   "t": 14.5
+  },
+  {
+   "type": "tip",
+   "label": "ET AUSSI",
+   "title": "ET AUSSI",
+   "items": [
+    {
+     "text": "SUCRE",
+     "at": 19.14
+    },
+    {
+     "text": "ARÔME",
+     "at": 20.04
+    },
+    {
+     "text": "GOMME XANTHANE",
+     "at": 21.12
+    }
+   ],
+   "t": 18.86
+  },
+  {
+   "type": "bignum",
+   "value": 70,
+   "unit": "g",
+   "sub": "DE GRAS : NORMAL, C'EST DE L'HUILE",
+   "decimals": 0,
+   "t": 22.76
+  },
+  {
+   "type": "statement",
+   "title": "3 ADDITIFS",
+   "sub": "ULTRA-TRANSFORMÉ",
+   "subAt": 29.92,
+   "t": 27.72
+  },
+  {
+   "type": "alt",
+   "title": "MAYO MAISON EN 2 MIN",
+   "lines": [
+    "Jaune d'œuf + moutarde + huile"
+   ],
+   "stats": [
+    {
+     "text": "3 INGRÉDIENTS",
+     "at": 37.96
+    },
+    {
+     "text": "LA COULEUR VIENT DE L'ŒUF",
+     "at": 39.14
+    }
+   ],
+   "t": 31.8
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "L'ORDRE DES INGRÉDIENTS",
+   "items": [
+    {
+     "text": "1er = LE PLUS PRÉSENT",
+     "at": 44.9
+    },
+    {
+     "text": "DERNIER = LE MOINS PRÉSENT",
+     "at": 45.74
+    },
+    {
+     "text": "SUCRE DANS LE TOP 3 ?",
+     "at": 47.18
+    }
+   ],
+   "stamp": {
+    "text": "= PRODUIT SUCRÉ",
+    "at": 49.3
+   },
+   "t": 40.72
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non,"
+  ],
+  [
+   0.62,
+   "le jaune de ta mayonnaise ne"
+  ],
+  [
+   1.9,
+   "vient pas que des œufs."
+  ],
+  [
+   3.3,
+   "Dans la mayonnaise de Dijon Amora,"
+  ],
+  [
+   5.24,
+   "le jaune d'œuf ne représente que"
+  ],
+  [
+   6.76,
+   "5,1 %."
+  ],
+  [
+   8.14,
+   "Et à la fin de la liste,"
+  ],
+  [
+   9.7,
+   "on trouve deux colorants."
+  ],
+  [
+   11.28,
+   "À ton avis, lesquels ?"
+  ],
+  [
+   12.9,
+   "Réponds en commentaire."
+  ],
+  [
+   14.5,
+   "La lutéine et l'extrait de paprika."
+  ],
+  [
+   16.45,
+   "Ils donnent la belle couleur jaune."
+  ],
+  [
+   18.86,
+   "Ajoute du sucre,"
+  ],
+  [
+   20.04,
+   "un arôme et de la gomme xanthane,"
+  ],
+  [
+   22.04,
+   "un épaississant."
+  ],
+  [
+   22.76,
+   "70 g de gras pour 100 g :"
+  ],
+  [
+   25.38,
+   "c'est normal pour une mayonnaise,"
+  ],
+  [
+   26.9,
+   "c'est surtout de l'huile."
+  ],
+  [
+   27.72,
+   "Mais 3 additifs, et produit ultra-transformé."
+  ],
+  [
+   31.8,
+   "La mayonnaise maison, c'est deux minutes :"
+  ],
+  [
+   34.06,
+   "un jaune d'œuf, une cuillère de moutarde,"
+  ],
+  [
+   36.38,
+   "de l'huile, et un fouet."
+  ],
+  [
+   37.96,
+   "3 ingrédients,"
+  ],
+  [
+   39.0,
+   "et la couleur vient de l'œuf."
+  ],
+  [
+   40.72,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.2,
+   "sur une étiquette,"
+  ],
+  [
+   43.34,
+   "les ingrédients sont toujours classés du"
+  ],
+  [
+   45.06,
+   "plus présent au moins présent."
+  ],
+  [
+   47.18,
+   "Si le sucre arrive dans les 3 premiers,"
+  ],
+  [
+   49.3,
+   "c'est un produit sucré,"
+  ],
+  [
+   50.62,
+   "quoi que dise l'emballage."
+  ]
+ ]
+}

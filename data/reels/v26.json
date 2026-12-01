@@ -1,0 +1,261 @@
+{
+ "voice": "audio/v26.mp3",
+ "voiceDur": 54.13,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Tic Tac menthe (8000500166697)",
+ "segs": [
+  {
+   "type": "bignum",
+   "value": 94.5,
+   "unit": "%",
+   "sub": "DE SUCRE",
+   "decimals": 1,
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "PRESQUE DU SUCRE PUR",
+   "pill": "TIC TAC MENTHE",
+   "t": 2.68
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "3 SUCRES EN TÊTE",
+   "items": [
+    {
+     "text": "1. SUCRE",
+     "at": 6.7
+    },
+    {
+     "text": "2. MALTODEXTRINE",
+     "at": 8.6
+    },
+    {
+     "text": "3. FRUCTOSE",
+     "at": 9.76
+    }
+   ],
+   "t": 5.48
+  },
+  {
+   "type": "quiz",
+   "question": "POURQUOI « MOINS DE 2 CALORIES » PAR PASTILLE ?",
+   "options": [],
+   "ctaAt": 17.68,
+   "t": 13.36
+  },
+  {
+   "type": "statement",
+   "title": "1 PASTILLE < 0,5 g",
+   "pill": "LA RÉPONSE",
+   "sub": "PERSONNE N'EN MANGE UNE SEULE",
+   "subAt": 23.04,
+   "t": 19.22
+  },
+  {
+   "type": "chips",
+   "count": 3,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Cire de carnauba",
+     "at": 26.62,
+     "code": "E903"
+    }
+   ],
+   "t": 24.78
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "t": 28.28
+  },
+  {
+   "type": "alt",
+   "title": "RICOLA MENTHE SANS SUCRE",
+   "lines": [
+    "À l'isomalt et aux plantes"
+   ],
+   "stats": [
+    {
+     "text": "NUTRI-SCORE B",
+     "at": 35.71
+    },
+    {
+     "text": "LAXATIF EN GRANDE QUANTITÉ",
+     "at": 37.18
+    }
+   ],
+   "t": 30.18
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LES SUCRES CACHÉS",
+   "items": [
+    {
+     "text": "SIROP DE GLUCOSE",
+     "at": 44.59
+    },
+    {
+     "text": "DEXTROSE",
+     "at": 46.09
+    },
+    {
+     "text": "FRUCTOSE",
+     "at": 46.9
+    },
+    {
+     "text": "MALTODEXTRINE",
+     "at": 47.66
+    }
+   ],
+   "stamp": {
+    "text": "= DU SUCRE",
+    "at": 48.78
+   },
+   "t": 41.38
+  }
+ ],
+ "caps": [
+  [
+   1.76,
+   "94,5 % de sucre."
+  ],
+  [
+   2.68,
+   "Un Tic Tac,"
+  ],
+  [
+   3.68,
+   "c'est presque du sucre pur."
+  ],
+  [
+   5.48,
+   "Le premier ingrédient :"
+  ],
+  [
+   6.7,
+   "le sucre."
+  ],
+  [
+   7.74,
+   "Ensuite, de la maltodextrine et du fructose."
+  ],
+  [
+   10.7,
+   "3 sucres sur les 3 premiers ingrédients."
+  ],
+  [
+   13.36,
+   "À ton avis,"
+  ],
+  [
+   14.26,
+   "pourquoi la marque peut-elle afficher moins"
+  ],
+  [
+   15.82,
+   "de deux calories par pastille ?"
+  ],
+  [
+   17.68,
+   "Réponds en commentaire."
+  ],
+  [
+   19.22,
+   "Parce qu'une pastille pèse moins d'un demi-gramme."
+  ],
+  [
+   21.8,
+   "Le calcul est juste,"
+  ],
+  [
+   22.92,
+   "mais personne n'en mange une seule."
+  ],
+  [
+   24.78,
+   "Ajoute 3 additifs,"
+  ],
+  [
+   25.93,
+   "dont de la cire de carnauba pour l'enrobage."
+  ],
+  [
+   28.28,
+   "Nutri-Score E."
+  ],
+  [
+   30.18,
+   "Si tu veux de la fraîcheur sans sucre,"
+  ],
+  [
+   32.1,
+   "les pastilles Ricola menthe sans sucre"
+  ],
+  [
+   33.88,
+   "sont faites à l'isomalt et aux plantes,"
+  ],
+  [
+   35.71,
+   "Nutri-Score B."
+  ],
+  [
+   37.18,
+   "Attention, en grande quantité,"
+  ],
+  [
+   39.02,
+   "ce type de sucre peut être laxatif."
+  ],
+  [
+   41.38,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.92,
+   "méfie-toi des sucres cachés."
+  ],
+  [
+   44.59,
+   "Sirop de glucose, dextrose, fructose, maltodextrine…"
+  ],
+  [
+   48.78,
+   "ce sont tous des sucres,"
+  ],
+  [
+   50.18,
+   "sous un autre nom."
+  ],
+  [
+   51.34,
+   "Plus il y en a dans la liste,"
+  ],
+  [
+   52.78,
+   "plus le produit est sucré."
+  ]
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "voice": "audio/v35.mp3",
+ "voiceDur": 49.63,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Mini Babybel Original (3073781177916)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "PAS SI MAL, EN FAIT",
+   "pill": "MINI BABYBEL",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "4 INGRÉDIENTS, 0 ADDITIF",
+   "items": [
+    {
+     "text": "LAIT (98 %)",
+     "at": 3.74
+    },
+    {
+     "text": "SEL",
+     "at": 7.19
+    },
+    {
+     "text": "FERMENTS LACTIQUES",
+     "at": 7.54
+    },
+    {
+     "text": "COAGULANT",
+     "at": 8.22
+    }
+   ],
+   "t": 2.84
+  },
+  {
+   "type": "quiz",
+   "question": "ALORS POURQUOI NUTRI-SCORE D ?",
+   "options": [],
+   "ctaAt": 14.84,
+   "t": 11.68
+  },
+  {
+   "type": "statement",
+   "title": "GRAISSES SATURÉES ET SEL",
+   "pill": "LA RÉPONSE",
+   "sub": "COMME LA PLUPART DES FROMAGES",
+   "subAt": 18.36,
+   "t": 16.46
+  },
+  {
+   "type": "bars",
+   "title": "POUR 100 g",
+   "unit": "g",
+   "rows": [
+    {
+     "label": "GRAISSES SATURÉES",
+     "value": 15.5,
+     "at": 20.07
+    },
+    {
+     "label": "SEL",
+     "value": 1.7,
+     "at": 22.45
+    }
+   ],
+   "t": 19.57
+  },
+  {
+   "type": "statement",
+   "title": "EMBALLAGE, CIRE, PRIX AU KILO",
+   "pill": "LE VRAI POINT FAIBLE",
+   "t": 26.78
+  },
+  {
+   "type": "alt",
+   "title": "FROMAGE À LA COUPE",
+   "lines": [
+    "Pareil, sans emballage"
+   ],
+   "stats": [
+    {
+     "text": "EN PETITE PORTION",
+     "at": 39.74
+    }
+   ],
+   "t": 32.01
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LE NUTRI-SCORE COMPARE UN RAYON",
+   "items": [
+    {
+     "text": "BONNE NOTE = MIEUX QUE LE RAYON",
+     "at": 46.54
+    }
+   ],
+   "stamp": {
+    "text": "≠ FORCÉMENT SAIN",
+    "at": 48.54
+   },
+   "t": 41.14
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non,"
+  ],
+  [
+   0.62,
+   "le Babybel n'est pas un mauvais fromage."
+  ],
+  [
+   2.84,
+   "Regarde la liste :"
+  ],
+  [
+   3.74,
+   "lait pasteurisé à 98 %, sel,"
+  ],
+  [
+   7.54,
+   "ferments lactiques, coagulant."
+  ],
+  [
+   9.22,
+   "4 ingrédients, aucun additif."
+  ],
+  [
+   11.68,
+   "À ton avis,"
+  ],
+  [
+   12.62,
+   "alors pourquoi a-t-il un Nutri-Score D ?"
+  ],
+  [
+   14.84,
+   "Réponds en commentaire."
+  ],
+  [
+   16.46,
+   "À cause des graisses saturées et du sel,"
+  ],
+  [
+   18.36,
+   "comme la plupart des fromages."
+  ],
+  [
+   19.57,
+   "15,5 g de graisses"
+  ],
+  [
+   21.87,
+   "saturées et 1,7 g"
+  ],
+  [
+   23.46,
+   "de sel pour 100 g."
+  ],
+  [
+   25.1,
+   "C'est le fromage, pas la recette."
+  ],
+  [
+   26.78,
+   "Le vrai point faible :"
+  ],
+  [
+   28.64,
+   "l'emballage individuel,"
+  ],
+  [
+   30.18,
+   "la cire et le prix au kilo."
+  ],
+  [
+   32.01,
+   "Garde-le pour la boîte à goûter"
+  ],
+  [
+   33.58,
+   "si tu veux."
+  ],
+  [
+   34.36,
+   "À la maison,"
+  ],
+  [
+   35.26,
+   "un morceau de fromage à la"
+  ],
+  [
+   36.28,
+   "coupe fait pareil, sans emballage."
+  ],
+  [
+   38.54,
+   "Et un fromage,"
+  ],
+  [
+   39.32,
+   "ça se mange en petite portion."
+  ],
+  [
+   41.14,
+   "Et retiens cette astuce :"
+  ],
+  [
+   42.68,
+   "le Nutri-Score compare les produits d'un même rayon."
+  ],
+  [
+   45.46,
+   "Une bonne note veut dire mieux"
+  ],
+  [
+   46.84,
+   "que les autres produits du rayon,"
+  ],
+  [
+   48.54,
+   "pas forcément sain."
+  ]
+ ]
+}

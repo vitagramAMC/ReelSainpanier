@@ -1,0 +1,243 @@
+{
+ "voice": "audio/v33.mp3",
+ "voiceDur": 48.04,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Red Bull (9002490205973)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "L'ÉNERGIE VIENT D'OÙ ?",
+   "pill": "RED BULL",
+   "t": 0
+  },
+  {
+   "type": "quiz",
+   "question": "D'OÙ VIENT L'ÉNERGIE ?",
+   "options": [
+    {
+     "text": "TAURINE",
+     "at": 4.64
+    },
+    {
+     "text": "SUCRE",
+     "at": 5.5
+    },
+    {
+     "text": "CAFÉINE",
+     "at": 6.44
+    }
+   ],
+   "ctaAt": 7.42,
+   "t": 3.68
+  },
+  {
+   "type": "statement",
+   "title": "SUCRE + CAFÉINE",
+   "pill": "LA RÉPONSE",
+   "t": 9.04
+  },
+  {
+   "type": "cubes",
+   "title": "1 CANETTE (25 cl)",
+   "count": 5,
+   "note": "11 g DE SUCRE / 100 ml",
+   "t": 10.91,
+   "at": 15.68
+  },
+  {
+   "type": "statement",
+   "title": "≈ 80 mg",
+   "pill": "CAFÉINE",
+   "sub": "≈ UN EXPRESSO",
+   "subAt": 19.72,
+   "t": 17.28
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "nova": 4,
+   "novaAt": 26.06,
+   "t": 20.87
+  },
+  {
+   "type": "statement",
+   "title": "DÉCONSEILLÉ AUX ENFANTS ET AUX FEMMES ENCEINTES",
+   "pill": "SUR LA CANETTE",
+   "t": 26.76
+  },
+  {
+   "type": "alt",
+   "title": "UN EXPRESSO",
+   "lines": [
+    "+ un grand verre d'eau"
+   ],
+   "stats": [
+    {
+     "text": "MÊME CAFÉINE",
+     "at": 35.28
+    },
+    {
+     "text": "0 MORCEAU DE SUCRE",
+     "at": 36.28
+    }
+   ],
+   "t": 31.32
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "COMPARE POUR 100 g",
+   "items": [
+    {
+     "text": "POUR 100 g : OUI",
+     "at": 40.88
+    },
+    {
+     "text": "PAR PORTION : NON",
+     "at": 41.9
+    },
+    {
+     "text": "LA PORTION = CHOIX DE LA MARQUE",
+     "at": 44.26
+    }
+   ],
+   "stamp": {
+    "text": "SOUVENT TROP PETITE",
+    "at": 46.04
+   },
+   "t": 37.98
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Red Bull donne des ailes…"
+  ],
+  [
+   1.64,
+   "mais l'énergie, elle vient d'où ?"
+  ],
+  [
+   3.68,
+   "À ton avis :"
+  ],
+  [
+   4.64,
+   "de la taurine, du sucre,"
+  ],
+  [
+   6.2,
+   "ou de la caféine ?"
+  ],
+  [
+   7.42,
+   "Réponds en commentaire."
+  ],
+  [
+   9.04,
+   "Surtout du sucre et de la caféine."
+  ],
+  [
+   10.91,
+   "11 g de sucre pour 100 ml :"
+  ],
+  [
+   13.86,
+   "une canette de 25 cl,"
+  ],
+  [
+   15.56,
+   "c'est plus de 5 morceaux."
+  ],
+  [
+   17.28,
+   "Et environ 80 mg de caféine,"
+  ],
+  [
+   19.72,
+   "à peu près un expresso."
+  ],
+  [
+   20.87,
+   "Ajoute des acidifiants, des colorants, des arômes."
+  ],
+  [
+   24.2,
+   "Nutri-Score E, ultra-transformé."
+  ],
+  [
+   26.76,
+   "La canette indique elle-même qu'elle est"
+  ],
+  [
+   28.78,
+   "déconseillée aux enfants et aux femmes enceintes."
+  ],
+  [
+   31.32,
+   "Si tu as besoin d'un coup"
+  ],
+  [
+   32.26,
+   "de boost :"
+  ],
+  [
+   33.04,
+   "un expresso et un grand verre d'eau."
+  ],
+  [
+   35.28,
+   "La même caféine,"
+  ],
+  [
+   36.28,
+   "sans les 5 morceaux de sucre."
+  ],
+  [
+   37.98,
+   "Et retiens cette astuce :"
+  ],
+  [
+   39.28,
+   "compare toujours les valeurs pour 100 g,"
+  ],
+  [
+   41.9,
+   "jamais pour une portion."
+  ],
+  [
+   43.6,
+   "La portion,"
+  ],
+  [
+   44.26,
+   "c'est la marque qui la choisit,"
+  ],
+  [
+   45.78,
+   "et elle est souvent plus petite"
+  ],
+  [
+   46.88,
+   "que ce qu'on mange vraiment."
+  ]
+ ]
+}

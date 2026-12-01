@@ -1,0 +1,267 @@
+{
+ "voice": "audio/v34.mp3",
+ "voiceDur": 56.69,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Eau Mont Roucous (3257971080617)",
+ "segs": [
+  {
+   "type": "bignum",
+   "value": 2.4,
+   "unit": "mg",
+   "sub": "DE CALCIUM PAR LITRE",
+   "decimals": 1,
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "L'UNE DES MOINS MINÉRALISÉES DE FRANCE",
+   "pill": "MONT ROUCOUS",
+   "t": 2.77
+  },
+  {
+   "type": "bars",
+   "title": "PAR LITRE",
+   "unit": "mg",
+   "rows": [
+    {
+     "label": "CALCIUM",
+     "value": 2.4,
+     "at": 7.14
+    },
+    {
+     "label": "MAGNÉSIUM",
+     "value": 0.5,
+     "at": 8.17
+    },
+    {
+     "label": "SODIUM",
+     "value": 3,
+     "at": 10.47
+    },
+    {
+     "label": "NITRATES",
+     "value": 3,
+     "at": 11.91
+    }
+   ],
+   "t": 6.64
+  },
+  {
+   "type": "quiz",
+   "question": "POUR QUI EST-ELLE LA PLUS ADAPTÉE ?",
+   "options": [
+    {
+     "text": "LES SPORTIFS",
+     "at": 17.14
+    },
+    {
+     "text": "LES BÉBÉS",
+     "at": 18.22
+    },
+    {
+     "text": "MANQUE DE CALCIUM",
+     "at": 19.18
+    }
+   ],
+   "ctaAt": 20.96,
+   "t": 13.62
+  },
+  {
+   "type": "statement",
+   "title": "LES BÉBÉS",
+   "pill": "LA RÉPONSE",
+   "sub": "POUR LES BIBERONS (AVEC LA MENTION)",
+   "subAt": 23.92,
+   "t": 22.78
+  },
+  {
+   "type": "nuance",
+   "ok": "TRÈS LÉGÈRE",
+   "okAt": 32.58,
+   "warn": "PRESQUE PAS DE MINÉRAUX",
+   "warnAt": 33.6,
+   "title": "ET POUR UN ADULTE ?",
+   "t": 31.16
+  },
+  {
+   "type": "statement",
+   "title": "BÉBÉ : MONT ROUCOUS",
+   "pill": "LE BON RÉFLEXE",
+   "sub": "TOI : ALTERNE AVEC UNE EAU PLUS RICHE",
+   "subAt": 38.4,
+   "t": 36.04
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LIS LES MINÉRAUX (mg/L)",
+   "items": [
+    {
+     "text": "CALCIUM · MAGNÉSIUM",
+     "at": 44.22
+    },
+    {
+     "text": "SODIUM · NITRATES",
+     "at": 46.54
+    },
+    {
+     "text": "SODIUM < 20 : PAUVRE EN SEL",
+     "at": 49.98
+    },
+    {
+     "text": "CALCIUM > 150 : CALCIQUE",
+     "at": 53.76
+    }
+   ],
+   "t": 41.4
+  }
+ ],
+ "caps": [
+  [
+   1.26,
+   "2,4 mg de calcium par litre."
+  ],
+  [
+   2.77,
+   "Mont Roucous est l'une des eaux"
+  ],
+  [
+   4.6,
+   "les moins minéralisées de France."
+  ],
+  [
+   6.64,
+   "Par litre,"
+  ],
+  [
+   7.5,
+   "on trouve aussi 0,5"
+  ],
+  [
+   9.29,
+   "milligramme de magnésium,"
+  ],
+  [
+   10.47,
+   "3 de sodium et 3 de nitrates."
+  ],
+  [
+   13.62,
+   "À ton avis,"
+  ],
+  [
+   14.58,
+   "pour qui ce type d'eau est-il"
+  ],
+  [
+   15.86,
+   "le plus adapté ?"
+  ],
+  [
+   17.14,
+   "Les sportifs, les bébés,"
+  ],
+  [
+   19.06,
+   "ou les personnes qui manquent de calcium ?"
+  ],
+  [
+   20.96,
+   "Réponds en commentaire."
+  ],
+  [
+   22.78,
+   "Les bébés."
+  ],
+  [
+   23.92,
+   "Une eau très peu minéralisée et"
+  ],
+  [
+   25.62,
+   "pauvre en nitrates est adaptée à"
+  ],
+  [
+   27.38,
+   "la préparation des biberons,"
+  ],
+  [
+   28.86,
+   "avec la mention prévue sur la bouteille."
+  ],
+  [
+   31.16,
+   "Pour un adulte,"
+  ],
+  [
+   32.18,
+   "c'est une eau très légère,"
+  ],
+  [
+   33.46,
+   "mais elle n'apporte presque pas de minéraux."
+  ],
+  [
+   36.04,
+   "Le bon réflexe :"
+  ],
+  [
+   36.83,
+   "Mont Roucous pour bébé, et pour toi,"
+  ],
+  [
+   39.46,
+   "alterne avec une eau plus riche."
+  ],
+  [
+   41.4,
+   "Et retiens cette astuce :"
+  ],
+  [
+   43.04,
+   "sur une bouteille d'eau, regarde le calcium,"
+  ],
+  [
+   45.58,
+   "le magnésium, le sodium et les nitrates,"
+  ],
+  [
+   48.18,
+   "en milligrammes par litre."
+  ],
+  [
+   49.98,
+   "Moins de 20 de sodium :"
+  ],
+  [
+   51.27,
+   "adaptée à un régime pauvre en sel."
+  ],
+  [
+   53.76,
+   "Plus de 150 de calcium :"
+  ],
+  [
+   55.37,
+   "eau calcique."
+  ]
+ ]
+}

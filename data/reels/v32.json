@@ -1,0 +1,284 @@
+{
+ "voice": "audio/v32.mp3",
+ "voiceDur": 55.25,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Oreo Original (7622300336738)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "PAS DE CRÈME DANS LA CRÈME",
+   "pill": "OREO ORIGINAL",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "LA « CRÈME »",
+   "title": "SUCRE + HUILES",
+   "items": [
+    {
+     "text": "SUCRE",
+     "at": 4.18
+    },
+    {
+     "text": "HUILE DE PALME",
+     "at": 6.06
+    },
+    {
+     "text": "HUILE DE PALMISTE",
+     "at": 7.42
+    },
+    {
+     "text": "0 GOUTTE DE LAIT",
+     "at": 7.94
+    }
+   ],
+   "t": 3.44
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE CACAO DANS LE BISCUIT ?",
+   "options": [
+    {
+     "text": "4 %",
+     "at": 12.12
+    },
+    {
+     "text": "10 %",
+     "at": 12.66
+    },
+    {
+     "text": "20 %",
+     "at": 13.47
+    }
+   ],
+   "ctaAt": 14.3,
+   "t": 9.64
+  },
+  {
+   "type": "statement",
+   "title": "4,6 % DE CACAO",
+   "pill": "LA RÉPONSE",
+   "sub": "DU CACAO MAIGRE",
+   "subAt": 17.62,
+   "t": 16.1
+  },
+  {
+   "type": "bignum",
+   "value": 35,
+   "unit": "g",
+   "sub": "DE SUCRE POUR 100 g",
+   "decimals": 0,
+   "card": {
+    "top": "+ SIROP DE GLUCOSE-FRUCTOSE",
+    "bottom": "+ 4 ADDITIFS",
+    "at": 21.32
+   },
+   "t": 18.72
+  },
+  {
+   "type": "cubes",
+   "title": "3 OREO",
+   "count": 2,
+   "note": "PLUS DE 2 MORCEAUX DE SUCRE",
+   "t": 24.49,
+   "at": 26.04
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "nova": 4,
+   "novaAt": 29.08,
+   "t": 27.61
+  },
+  {
+   "type": "alt",
+   "title": "GERBLÉ GINGEMBRE CITRON",
+   "lines": [
+    "Farine complète, sucre de canne"
+   ],
+   "stats": [
+    {
+     "text": "1 SEUL ADDITIF",
+     "at": 36.24
+    },
+    {
+     "text": "NUTRI-SCORE B",
+     "at": 36.96
+    },
+    {
+     "text": "MOINS DE SUCRE, + DE FIBRES",
+     "at": 38.6
+    }
+   ],
+   "t": 30.5
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LES SUCRES CACHÉS",
+   "items": [
+    {
+     "text": "SIROP DE GLUCOSE",
+     "at": 46.0
+    },
+    {
+     "text": "DEXTROSE",
+     "at": 47.18
+    },
+    {
+     "text": "FRUCTOSE",
+     "at": 47.94
+    },
+    {
+     "text": "MALTODEXTRINE",
+     "at": 48.91
+    }
+   ],
+   "stamp": {
+    "text": "= DU SUCRE",
+    "at": 49.88
+   },
+   "t": 42.56
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "La crème blanche des Oreo…"
+  ],
+  [
+   1.34,
+   "ne contient pas de crème."
+  ],
+  [
+   3.44,
+   "Elle est faite surtout de sucre"
+  ],
+  [
+   4.92,
+   "et d'huiles végétales,"
+  ],
+  [
+   6.06,
+   "de palme et de palmiste."
+  ],
+  [
+   7.94,
+   "Pas une goutte de lait."
+  ],
+  [
+   9.64,
+   "À ton avis,"
+  ],
+  [
+   10.54,
+   "combien de cacao dans le biscuit ?"
+  ],
+  [
+   12.12,
+   "4, 10 ou 20 % ?"
+  ],
+  [
+   14.3,
+   "Réponds en commentaire."
+  ],
+  [
+   16.1,
+   "C'est 4,6 %,"
+  ],
+  [
+   17.62,
+   "du cacao maigre."
+  ],
+  [
+   18.72,
+   "35 g de sucre pour 100 g,"
+  ],
+  [
+   21.32,
+   "du sirop de glucose-fructose, et 4 additifs."
+  ],
+  [
+   24.49,
+   "3 Oreo,"
+  ],
+  [
+   25.8,
+   "c'est plus de deux morceaux de sucre."
+  ],
+  [
+   27.61,
+   "Nutri-Score E, ultra-transformé."
+  ],
+  [
+   30.5,
+   "Envie d'un biscuit pour le café ?"
+  ],
+  [
+   32.32,
+   "Les Gerblé gingembre citron :"
+  ],
+  [
+   33.9,
+   "farine complète, sucre de canne,"
+  ],
+  [
+   36.24,
+   "un seul additif, Nutri-Score B."
+  ],
+  [
+   38.6,
+   "Moins de sucre, plus de fibres,"
+  ],
+  [
+   40.22,
+   "et toujours le plaisir du biscuit."
+  ],
+  [
+   42.56,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.16,
+   "méfie-toi des sucres cachés."
+  ],
+  [
+   46.0,
+   "Sirop de glucose, dextrose, fructose, maltodextrine…"
+  ],
+  [
+   49.88,
+   "ce sont tous des sucres,"
+  ],
+  [
+   51.18,
+   "sous un autre nom."
+  ],
+  [
+   52.46,
+   "Plus il y en a dans la liste,"
+  ],
+  [
+   53.8,
+   "plus le produit est sucré."
+  ]
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "voice": "audio/v24.mp3",
+ "voiceDur": 56.69,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Fraises Tagada Haribo (3103220009079)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "ROUGE… GRÂCE À UN INSECTE",
+   "pill": "FRAISES TAGADA",
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "EXTRAIT DE COCHENILLE",
+   "pill": "« CARMINS »",
+   "sub": "UN PETIT INSECTE",
+   "subAt": 8.9,
+   "t": 4.36
+  },
+  {
+   "type": "tip",
+   "label": "COLORANTS",
+   "title": "AUSSI",
+   "items": [
+    {
+     "text": "CURCUMINE",
+     "at": 11.3
+    },
+    {
+     "text": "CAROTÈNES",
+     "at": 12.81
+    }
+   ],
+   "t": 10.18
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE SUCRE POUR 100 g ?",
+   "options": [
+    {
+     "text": "50 g",
+     "at": 17.28
+    },
+    {
+     "text": "60 g",
+     "at": 17.87
+    },
+    {
+     "text": "74 g",
+     "at": 18.95
+    }
+   ],
+   "ctaAt": 20.4,
+   "t": 13.46
+  },
+  {
+   "type": "bignum",
+   "value": 74,
+   "unit": "g",
+   "sub": "DE SUCRE POUR 100 g",
+   "decimals": 0,
+   "t": 22.2
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "SANS FRAISE",
+   "items": [
+    {
+     "text": "SUCRE",
+     "at": 24.3
+    },
+    {
+     "text": "SIROP DE GLUCOSE",
+     "at": 25.06
+    },
+    {
+     "text": "GÉLATINE ANIMALE",
+     "at": 26.16
+    },
+    {
+     "text": "0 FRAISE, 1 ARÔME",
+     "at": 27.46
+    }
+   ],
+   "t": 24.3
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "nova": 4,
+   "novaAt": 31.96,
+   "t": 30.26
+  },
+  {
+   "type": "alt",
+   "title": "ENVIE DE SUCRÉ ?",
+   "lines": [
+    "Fraises fraîches en saison",
+    "ou quelques abricots secs"
+   ],
+   "stats": [
+    {
+     "text": "DES FIBRES, DE VRAIS FRUITS",
+     "at": 43.1
+    }
+   ],
+   "t": 33.4
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "L'ORDRE DES INGRÉDIENTS",
+   "items": [
+    {
+     "text": "1er = LE PLUS PRÉSENT",
+     "at": 49.72
+    },
+    {
+     "text": "DERNIER = LE MOINS PRÉSENT",
+     "at": 50.5
+    },
+    {
+     "text": "SUCRE DANS LE TOP 3 ?",
+     "at": 51.92
+    }
+   ],
+   "stamp": {
+    "text": "= PRODUIT SUCRÉ",
+    "at": 54.02
+   },
+   "t": 45.38
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "La couleur rouge des Fraises Tagada…"
+  ],
+  [
+   1.76,
+   "vient en partie d'un insecte."
+  ],
+  [
+   4.36,
+   "Sur la liste,"
+  ],
+  [
+   5.18,
+   "on lit « carmins » :"
+  ],
+  [
+   6.8,
+   "c'est un colorant extrait de la cochenille,"
+  ],
+  [
+   8.9,
+   "un petit insecte."
+  ],
+  [
+   10.18,
+   "À côté,"
+  ],
+  [
+   10.62,
+   "de la curcumine et des carotènes."
+  ],
+  [
+   13.46,
+   "À ton avis,"
+  ],
+  [
+   14.4,
+   "combien de sucre pour 100 g"
+  ],
+  [
+   14.58,
+   "de Fraises Tagada ?"
+  ],
+  [
+   17.28,
+   "50, 60 ou 74 g ?"
+  ],
+  [
+   20.4,
+   "Réponds en commentaire."
+  ],
+  [
+   22.2,
+   "C'est 74 g."
+  ],
+  [
+   24.3,
+   "Sucre, sirop de glucose, gélatine animale."
+  ],
+  [
+   27.46,
+   "Pas une seule fraise dans la liste,"
+  ],
+  [
+   29.2,
+   "seulement un arôme."
+  ],
+  [
+   30.26,
+   "Nutri-Score E, ultra-transformé."
+  ],
+  [
+   33.4,
+   "Un bonbon reste un bonbon :"
+  ],
+  [
+   35.16,
+   "à garder pour les occasions."
+  ],
+  [
+   36.96,
+   "Pour une envie de sucré au quotidien,"
+  ],
+  [
+   38.82,
+   "des fraises fraîches en saison,"
+  ],
+  [
+   40.32,
+   "ou quelques abricots secs."
+  ],
+  [
+   41.66,
+   "Sucrés aussi,"
+  ],
+  [
+   43.0,
+   "mais avec des fibres et de vrais fruits."
+  ],
+  [
+   45.38,
+   "Et retiens cette astuce :"
+  ],
+  [
+   46.96,
+   "sur une étiquette,"
+  ],
+  [
+   48.08,
+   "les ingrédients sont toujours classés du"
+  ],
+  [
+   49.86,
+   "plus présent au moins présent."
+  ],
+  [
+   51.92,
+   "Si le sucre arrive dans les 3 premiers,"
+  ],
+  [
+   54.02,
+   "c'est un produit sucré,"
+  ],
+  [
+   55.24,
+   "quoi que dise l'emballage."
+  ]
+ ]
+}

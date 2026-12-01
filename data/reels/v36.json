@@ -1,0 +1,265 @@
+{
+ "voice": "audio/v36.mp3",
+ "voiceDur": 55.33,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Crème de coco Kara (8886303221012)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "2 STABILISANTS",
+   "pill": "CRÈME DE COCO KARA",
+   "t": 0
+  },
+  {
+   "type": "bignum",
+   "value": 99.7,
+   "unit": "%",
+   "sub": "DE CRÈME DE COCO",
+   "decimals": 1,
+   "t": 2.46
+  },
+  {
+   "type": "chips",
+   "count": 2,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Carboxyméthylcellulose",
+     "at": 8.58,
+     "code": "E466"
+    },
+    {
+     "name": "Gomme xanthane",
+     "at": 10.22,
+     "code": "E415"
+    }
+   ],
+   "t": 6.92
+  },
+  {
+   "type": "quiz",
+   "question": "À QUOI SERVENT-ILS ?",
+   "options": [],
+   "ctaAt": 13.66,
+   "t": 11.6
+  },
+  {
+   "type": "statement",
+   "title": "UNE TEXTURE LISSE",
+   "pill": "LA RÉPONSE",
+   "sub": "LA GRAISSE NE REMONTE PAS",
+   "subAt": 16.54,
+   "t": 15.22
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "RÉSULTAT",
+   "t": 18.54
+  },
+  {
+   "type": "statement",
+   "title": "NORMAL POUR DE LA COCO",
+   "pill": "25 g DE GRAISSES SATURÉES",
+   "t": 21.54
+  },
+  {
+   "type": "alt",
+   "title": "REAL THAI",
+   "lines": [
+    "Extrait de noix de coco + eau"
+   ],
+   "stats": [
+    {
+     "text": "0 ADDITIF",
+     "at": 34.0
+    },
+    {
+     "text": "NON TRANSFORMÉE",
+     "at": 35.48
+    },
+    {
+     "text": "NUTRI-SCORE B",
+     "at": 36.32
+    }
+   ],
+   "t": 28.4
+  },
+  {
+   "type": "statement",
+   "title": "SECOUE LA BOÎTE",
+   "pill": "LA GRAISSE REMONTE ?",
+   "sub": "LE SIGNE QU'IL N'Y A RIEN D'AJOUTÉ",
+   "subAt": 40.7,
+   "t": 37.8
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 45.08
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 48.76
+    },
+    {
+     "text": "ARÔMES",
+     "at": 51.68
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 52.28
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 52.58
+    }
+   ],
+   "t": 42.74
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Ta crème de coco contient des stabilisants."
+  ],
+  [
+   2.46,
+   "Dans la Kara,"
+  ],
+  [
+   3.42,
+   "il y a 99,7"
+  ],
+  [
+   5.13,
+   "pour 100 de crème de coco…"
+  ],
+  [
+   6.92,
+   "et deux additifs :"
+  ],
+  [
+   8.54,
+   "le E466 et le E415."
+  ],
+  [
+   11.6,
+   "À ton avis, à quoi servent-ils ?"
+  ],
+  [
+   13.66,
+   "Réponds en commentaire."
+  ],
+  [
+   15.22,
+   "À garder une texture lisse,"
+  ],
+  [
+   16.54,
+   "pour que la graisse ne remonte pas."
+  ],
+  [
+   18.54,
+   "Résultat :"
+  ],
+  [
+   19.52,
+   "produit ultra-transformé."
+  ],
+  [
+   21.54,
+   "Côté nutrition,"
+  ],
+  [
+   22.11,
+   "25 g de graisses saturées pour 100 g,"
+  ],
+  [
+   25.08,
+   "c'est normal pour de la coco."
+  ],
+  [
+   26.68,
+   "Pas besoin de stabilisant pour cuisiner."
+  ],
+  [
+   28.4,
+   "La crème de coco Real Thai,"
+  ],
+  [
+   30.26,
+   "par exemple :"
+  ],
+  [
+   31.2,
+   "extrait de noix de coco et eau,"
+  ],
+  [
+   33.26,
+   "c'est tout."
+  ],
+  [
+   34.0,
+   "Aucun additif, classée non transformée, Nutri-Score B."
+  ],
+  [
+   37.8,
+   "Si la graisse remonte,"
+  ],
+  [
+   39.04,
+   "secoue la boîte avant de l'ouvrir."
+  ],
+  [
+   40.7,
+   "C'est le signe qu'il n'y a rien d'ajouté."
+  ],
+  [
+   42.74,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.24,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   46.84,
+   "il regarde la transformation."
+  ],
+  [
+   48.76,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   50.4,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   51.98,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ]
+}

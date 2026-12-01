@@ -1,0 +1,258 @@
+{
+ "voice": "audio/v10.mp3",
+ "voiceDur": 55.56,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Source : Open Food Facts · Trésor Kellogg's (5050083535079)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "26 % DE SUCRE",
+   "pill": "TRÉSOR KELLOGG'S",
+   "t": 0
+  },
+  {
+   "type": "statement",
+   "title": "SUCRE + HUILES (DONT PALME)",
+   "pill": "LE FOURRAGE",
+   "sub": "SEULEMENT 3,5 % DE CHOCOLAT",
+   "subAt": 8.64,
+   "t": 3.68
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE GRAS POUR 100 g ?",
+   "options": [
+    {
+     "text": "5 g",
+     "at": 15.35
+    },
+    {
+     "text": "10 g",
+     "at": 16.01
+    },
+    {
+     "text": "14 g",
+     "at": 17.29
+    }
+   ],
+   "ctaAt": 17.92,
+   "t": 11.76
+  },
+  {
+   "type": "statement",
+   "title": "14 g DE GRAS",
+   "pill": "LA RÉPONSE",
+   "t": 19.5
+  },
+  {
+   "type": "scores",
+   "ns": "E",
+   "nova": 4,
+   "novaAt": 24.28,
+   "t": 20.7
+  },
+  {
+   "type": "statement",
+   "title": "PLUS PROCHE D'UN BISCUIT QUE DE CÉRÉALES",
+   "t": 25.74
+  },
+  {
+   "type": "alt",
+   "title": "FUNKIE LES FOURRÉES",
+   "lines": [
+    "Beurre de cacahuète & cacao"
+   ],
+   "stats": [
+    {
+     "text": "2× MOINS DE SUCRE",
+     "at": 36.02
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 37.44
+    },
+    {
+     "text": "NUTRI-SCORE B",
+     "at": 38.16
+    }
+   ],
+   "t": 32.94
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "LES SUCRES CACHÉS",
+   "items": [
+    {
+     "text": "SIROP DE GLUCOSE",
+     "at": 45.96
+    },
+    {
+     "text": "DEXTROSE",
+     "at": 47.48
+    },
+    {
+     "text": "FRUCTOSE",
+     "at": 48.3
+    },
+    {
+     "text": "MALTODEXTRINE",
+     "at": 49.31
+    }
+   ],
+   "stamp": {
+    "text": "= DU SUCRE",
+    "at": 50.32
+   },
+   "t": 42.8
+  }
+ ],
+ "caps": [
+  [
+   0.72,
+   "26 % de sucre."
+  ],
+  [
+   1.68,
+   "Plus d'un quart du paquet."
+  ],
+  [
+   3.68,
+   "Dans les Trésor chocolat noisettes,"
+  ],
+  [
+   5.32,
+   "le fourrage est fait de sucre et d'huiles,"
+  ],
+  [
+   7.44,
+   "dont l'huile de palme,"
+  ],
+  [
+   8.64,
+   "avec seulement 3,5 pour"
+  ],
+  [
+   10.33,
+   "100 de chocolat."
+  ],
+  [
+   11.76,
+   "À ton avis,"
+  ],
+  [
+   12.6,
+   "combien de grammes de gras pour"
+  ],
+  [
+   13.99,
+   "100 g de céréales ?"
+  ],
+  [
+   15.35,
+   "5, 10 ou 14 ?"
+  ],
+  [
+   17.92,
+   "Réponds en commentaire."
+  ],
+  [
+   19.5,
+   "C'est 14."
+  ],
+  [
+   20.7,
+   "Ajoute 4 additifs, un Nutri-Score E,"
+  ],
+  [
+   23.56,
+   "et un classement ultra-transformé."
+  ],
+  [
+   25.74,
+   "Au petit-déjeuner,"
+  ],
+  [
+   26.84,
+   "c'est plus proche d'un biscuit que de céréales."
+  ],
+  [
+   28.8,
+   "Si tes enfants adorent les céréales fourrées,"
+  ],
+  [
+   31.78,
+   "il existe mieux."
+  ],
+  [
+   32.94,
+   "Les Fourrées de Funkie,"
+  ],
+  [
+   34.26,
+   "beurre de cacahuète et cacao :"
+  ],
+  [
+   36.02,
+   "deux fois moins de sucre, aucun additif,"
+  ],
+  [
+   38.16,
+   "Nutri-Score B."
+  ],
+  [
+   39.78,
+   "Le croustillant et le fondant,"
+  ],
+  [
+   41.18,
+   "sans la liste à rallonge."
+  ],
+  [
+   42.8,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.4,
+   "méfie-toi des sucres cachés."
+  ],
+  [
+   45.96,
+   "Sirop de glucose, dextrose, fructose, maltodextrine…"
+  ],
+  [
+   50.32,
+   "ce sont tous des sucres,"
+  ],
+  [
+   51.64,
+   "sous un autre nom."
+  ],
+  [
+   52.88,
+   "Plus il y en a dans la liste,"
+  ],
+  [
+   54.26,
+   "plus le produit est sucré."
+  ]
+ ]
+}
