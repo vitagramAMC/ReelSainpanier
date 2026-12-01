@@ -7,7 +7,7 @@ export type Seg =
   | { type: "ing1"; t: number; label?: string; word: string; wordAt?: number; strikes?: { text: string; at: number }[] }
   | { type: "bignum"; t: number; value: number; decimals?: number; unit: string; sub: string; card?: { top: string; bottom: string; at: number } }
   | { type: "quiz"; t: number; question: string; options: { text: string; at: number }[]; ctaAt: number }
-  | { type: "cubes"; t: number; title: string; count: number; at: number; note?: string }
+  | { type: "cubes"; t: number; pill?: string; title: string; count: number; at: number; note?: string }
   | { type: "chips"; t: number; count: number; label: string; items: { code?: string; name: string }[]; extra?: { text: string; at: number } }
   | { type: "scores"; t: number; ns?: string; novaAt?: number; nova?: number }
   | { type: "nuance"; t: number; title?: string; ok: string; warn: string; okAt: number; warnAt: number }
@@ -192,7 +192,7 @@ const Cubes: React.FC<L & { s: Extract<Seg, { type: "cubes" }> }> = ({ lf, fps, 
       <div style={{ position: "absolute", top: 760, left: 0, right: 0, height: 200 }}>
         {Array.from({ length: n }).map((_, i) => <Cube key={i} lf={lf} at={at + i * 6} x={x0 + i * (size + gap)} fps={fps} size={size} />)}
       </div>
-      <div style={{ position: "absolute", top: 290, opacity: a }}><Pill bg={C.ink} color={C.white} size={54}>LA RÉPONSE</Pill></div>
+      <div style={{ position: "absolute", top: 290, opacity: a }}><Pill bg={C.ink} color={C.white} size={54}>{s.pill ?? "LA RÉPONSE"}</Pill></div>
       <div style={{ position: "absolute", top: 400, left: 90, right: 130, textAlign: "center", fontFamily: TITLE, fontSize: s.title.length > 20 ? 96 : 120, color: C.white, lineHeight: 1, transform: `scale(${interpolate(a, [0, 1], [0.6, 1])})` }}>{s.title}</div>
       {s.note && <div style={{ position: "absolute", top: 1000, fontFamily: TITLE, fontSize: 62, color: C.ink, opacity: interpolate(lf, [at + n * 6, at + n * 6 + 8], [0, 1], clamp) }}>{s.note}</div>}
     </AbsoluteFill>

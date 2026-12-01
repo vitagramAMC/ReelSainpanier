@@ -46,8 +46,9 @@ def SC(at, ns=None, nova=None, novaAt=None):
     if nova: d["nova"] = nova; d["novaAt"] = novaAt
     return d
 
-def CU(at, title, count, cubesAt, note=None):
+def CU(at, title, count, cubesAt, note=None, pill=None):
     d = {"type": "cubes", "at": at, "title": title, "count": count, "cubesAt": cubesAt}
+    if pill: d["pill"] = pill
     if note: d["note"] = note
     return d
 
@@ -208,7 +209,7 @@ S[17] = [H("4 ADDITIFS POUR ENFANTS", "DANONINO AUX FRUITS"),
          CH("Deux amidons transformés", 4, "ADDITIFS", [(None, "Amidons transformés ×2", "Deux amidons"), ("E412", "Gomme de guar", "gomme de guar"), ("E330", "Acide citrique", "acide citrique")]),
          Q("À ton avis", "COMBIEN D'ADDITIFS DANS CE PETIT POT ?", [("2", "Deux, trois"), ("3", "trois ou"), ("4", "ou quatre")]),
          ANS("C'est quatre", "4 ADDITIFS"),
-         CU("Et un pot de cinquante", "1 POT (50 g) = 6 g DE SUCRES", 1, "plus d'un morceau", note="DONT UNE BONNE PARTIE AJOUTÉE"),
+         CU("Et un pot de cinquante", "1 POT (50 g) = 6 g DE SUCRES", 1, "plus d'un morceau", note="DONT UNE BONNE PARTIE AJOUTÉE", pill="EN SUCRE"),
          ST("Résultat", "ULTRA-TRANSFORMÉ", pill="RÉSULTAT"),
          ST("Le calcium", "LE CALCIUM VIENT DU LAIT", sub="GARDE LE LAIT, LAISSE LE RESTE", subAt="Alors garde"),
          ALT("Un skyr", "SKYR OU FROMAGE BLANC NATURE", ["+ fruits frais écrasés"], [("NUTRI-SCORE A", "Nutri-Score A"), ("0 ADDITIF", "aucun additif")])]
@@ -239,7 +240,7 @@ S[21] = [H("10 % D'ORANGE", "ORANGINA"),
          ANS("C'est dix pour cent", "10 % DE JUS D'ORANGE", sub="12 % D'AGRUMES, À BASE DE CONCENTRÉS", subAt="Douze pour cent"),
          LIST("Le reste, c'est", "LE RESTE", "LE RESTE", [("EAU GAZEUSE", "eau gazeuse"), ("SUCRE", "du sucre"), ("UN PEU DE PULPE", "un peu de pulpe")]),
          NU("Bonne nouvelle", "AUCUN ADDITIF", "aucun additif", "≈ 9 g DE SUCRE / 100 ml", "Mauvaise nouvelle", title="LE BILAN"),
-         CU("Une canette de trente-trois", "1 CANETTE (33 cl)", 6, "près de six", note="≈ 6 MORCEAUX DE SUCRE"),
+         CU("Une canette de trente-trois", "1 CANETTE (33 cl)", 6, "près de six", note="≈ 6 MORCEAUX DE SUCRE", pill="EN SUCRE"),
          SC("Nutri-Score E", ns="E"),
          ALT("Si tu veux des bulles", "JUS D'ORANGE PRESSÉ", ["+ eau pétillante"], [("PLUS DE VRAI FRUIT", "Plus de vrai fruit"), ("TU CHOISIS LA DOSE", "tu choisis la dose")])]
 S[22] = [BN(None, 80, "mg", "DE CALCIUM PAR LITRE"),
@@ -283,7 +284,7 @@ S[27] = [H("PAS UN JUS DE FRUITS", "CAPRI-SUN MULTIVITAMIN"),
          Q("À ton avis", "COMBIEN DE JUS DANS LA POCHE ?", [("12 %", "Douze,"), ("50 %", "cinquante ou"), ("100 %", "cent pour cent")]),
          ANS("C'est douze pour cent", "12 % DE JUS", sub="À BASE DE CONCENTRÉS", subAt="à base de"),
          LIST("Le premier ingrédient", "LA LISTE", "DANS L'ORDRE", [("1. EAU DE SOURCE", "l'eau de source"), ("2. JUS", "le jus"), ("3. SUCRE", "puis du sucre"), ("+ VITAMINES AJOUTÉES", "vitamines ajoutées")]),
-         CU("Une poche de vingt", "1 POCHE (20 cl) = 14 g DE SUCRE", 3, "près de trois", note="≈ 3 MORCEAUX"),
+         CU("Une poche de vingt", "1 POCHE (20 cl) = 14 g DE SUCRE", 3, "près de trois", note="≈ 3 MORCEAUX", pill="EN SUCRE"),
          ST("Les vitamines ajoutées donnent", "LES VITAMINES NE COMPENSENT PAS LE SUCRE"),
          SC("Nutri-Score D", ns="D", nova=4, novaAt="ultra-transformé"),
          ALT("Pour la gourde", "100 % PUR JUS", ["coupé à moitié avec de l'eau"], [("2× MOINS DE SUCRE", "deux fois moins"), ("AUCUN AJOUT", "aucun ajout")])]
@@ -322,13 +323,13 @@ S[32] = [H("PAS DE CRÈME DANS LA CRÈME", "OREO ORIGINAL"),
          Q("À ton avis", "COMBIEN DE CACAO DANS LE BISCUIT ?", [("4 %", "Quatre,"), ("10 %", "dix ou"), ("20 %", "vingt pour cent")]),
          ANS("C'est quatre virgule six", "4,6 % DE CACAO", sub="DU CACAO MAIGRE", subAt="du cacao maigre"),
          BN("Trente-cinq grammes", 35, "g", "DE SUCRE POUR 100 g", card=("+ SIROP DE GLUCOSE-FRUCTOSE", "+ 4 ADDITIFS", "du sirop")),
-         CU("Trois Oreo", "3 OREO", 2, "plus de deux", note="PLUS DE 2 MORCEAUX DE SUCRE"),
+         CU("Trois Oreo", "3 OREO", 2, "plus de deux", note="PLUS DE 2 MORCEAUX DE SUCRE", pill="EN SUCRE"),
          SC("Nutri-Score E", ns="E", nova=4, novaAt="ultra-transformé"),
          ALT("Envie d'un biscuit", "GERBLÉ GINGEMBRE CITRON", ["Farine complète, sucre de canne"], [("1 SEUL ADDITIF", "un seul additif"), ("NUTRI-SCORE B", "Nutri-Score B"), ("MOINS DE SUCRE, + DE FIBRES", "Moins de sucre")])]
 S[33] = [H("L'ÉNERGIE VIENT D'OÙ ?", "RED BULL"),
          Q("À ton avis", "D'OÙ VIENT L'ÉNERGIE ?", [("TAURINE", "de la taurine"), ("SUCRE", "du sucre, ou"), ("CAFÉINE", "de la caféine ?")]),
          ANS("Surtout du sucre", "SUCRE + CAFÉINE"),
-         CU("Onze grammes", "1 CANETTE (25 cl)", 5, "plus de cinq", note="11 g DE SUCRE / 100 ml"),
+         CU("Onze grammes", "1 CANETTE (25 cl)", 5, "plus de cinq", note="11 g DE SUCRE / 100 ml", pill="EN SUCRE"),
          ST("Et environ quatre-vingts", "≈ 80 mg", pill="CAFÉINE", sub="≈ UN EXPRESSO", subAt="à peu près"),
          SC("Ajoute des acidifiants", ns="E", nova=4, novaAt="ultra-transformé"),
          ST("La canette indique", "DÉCONSEILLÉ AUX ENFANTS ET AUX FEMMES ENCEINTES", pill="SUR LA CANETTE"),
@@ -402,7 +403,7 @@ S2[42] = [H("9 ADDITIFS", "FANTA ORANGE"),
           Q("À ton avis", "COMBIEN D'ÉDULCORANTS EN PLUS DU SUCRE ?", [("0", "Zéro,"), ("1", "un ou"), ("2", "ou deux")]),
           CH("C'est deux", 2, "ÉDULCORANTS", [("E950", "Acésulfame K", "acésulfame"), ("E955", "Sucralose", "sucralose")], extra=("+ DU SUCRE", "Du sucre et")),
           LIST("Ajoute des acidifiants", "+ AUSSI", "ET ENCORE", [("ACIDIFIANTS", "des acidifiants"), ("CONSERVATEUR", "un conservateur"), ("COLORANT", "un colorant"), ("ÉPAISSISSANT", "un épaississant")]),
-          CU("Huit grammes", "1 CANETTE", 5, "plus de cinq", note="8 g DE SUCRE / 100 ml"),
+          CU("Huit grammes", "1 CANETTE", 5, "plus de cinq", note="8 g DE SUCRE / 100 ml", pill="EN SUCRE"),
           SC("Nutri-Score E", ns="E", nova=4, novaAt="ultra-transformé"),
           ALT("Mais pour le goût", "ORANGE PRESSÉE", ["+ eau pétillante"], [("DU VRAI FRUIT", "Du vrai fruit"), ("0 ADDITIF", "zéro additif")])]
 S2[43] = [H("PAS QUE DES FRAISES", "CONFITURE BONNE MAMAN"),
@@ -451,7 +452,7 @@ S2[49] = [H("13 % DE NOISETTES", "NUTELLA"),
           Q("À ton avis", "COMBIEN DE NOISETTES ?", [("13 %", "treize,"), ("30 %", "trente ou"), ("50 %", "cinquante pour cent")]),
           ANS("C'est treize pour cent", "13 % DE NOISETTES"),
           BARS("Le premier ingrédient", "DANS LE POT", "%", [("SUCRE", 56, "cinquante-six", True), ("NOISETTES", 13, "Le deuxième"), ("CACAO MAIGRE", 7.4, "sept virgule quatre")]),
-          CU("Une portion de quinze", "1 PORTION (15 g)", 2, "un morceau et demi", note="+ D'1,5 MORCEAU DE SUCRE"),
+          CU("Une portion de quinze", "1 PORTION (15 g)", 2, "un morceau et demi", note="+ D'1,5 MORCEAU DE SUCRE", pill="EN SUCRE"),
           SC("Nutri-Score E", ns="E"),
           ALT("Pour une version maison", "VERSION MAISON", ["Purée de noisettes 100 %", "+ cacao non sucré + un peu de miel"], [("+ DE NOISETTES QUE DE SUCRE", "Plus de noisettes"), ("0 HUILE DE PALME", "zéro huile de palme")])]
 S2[50] = [H("LE PIRE VS LE MEILLEUR", "YAOURTS POUR ENFANTS"),
