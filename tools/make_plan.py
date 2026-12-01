@@ -55,19 +55,20 @@ def main():
         hook = sentence(d["ecran"])
         q = d["quiz"].split("→")[0].strip()
         alt = clean(d["alternative"])
+        altlab = "Le bon réflexe" if "eau " in d["produit"].lower() or "série eau" in d["produit"].lower() else "L'alternative"
         c = cat(d["produit"])
         tags = "#sainpanier #mangersain #étiquettes #nutrition" + ("" if c == "nutrition" else f" #{c}")
         src = f" ({d['sources'][0]})" if len(d["sources"]) == 1 else ""
         head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
-        ig = (f"{head}\n\nQuiz : {q} Réponds en commentaire 👇\n\nL'alternative : {alt}.\n\n"
+        ig = (f"{head}\n\nQuiz : {q} Réponds en commentaire 👇\n\n{altlab} : {alt}.\n\n"
               f"💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\n"
               f"Données : étiquette et Open Food Facts{src}.\n\n{tags}")
-        tt = (f"{head}. Quiz : {q} 👇 L'alternative : {alt}. Mon guide gratuit pour décrypter les étiquettes : lien en bio. "
+        tt = (f"{head}. Quiz : {q} 👇 {altlab} : {alt}. Mon guide gratuit pour décrypter les étiquettes : lien en bio. "
               f"Données : Open Food Facts. {tags}")
         title = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
         if len(title) > 88: title = title[:85].rstrip() + "…"
         yt_title = title + " #shorts"
-        yt = (f"{head}\n\nQuiz : {q}\n\nL'alternative : {alt}.\n\n"
+        yt = (f"{head}\n\nQuiz : {q}\n\n{altlab} : {alt}.\n\n"
               f"Mon guide gratuit pour décrypter n'importe quelle étiquette : {GUIDE}\n\n"
               f"Données : étiquette et Open Food Facts{src}.\n#shorts #sainpanier #mangersain #étiquettes")
         due = "2026-12-01T17:30:00+01:00" if n == 1 else sl[n - 2]
