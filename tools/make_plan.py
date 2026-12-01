@@ -3,6 +3,8 @@ import json, re, sys, os, datetime as dt
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "data"))
 import scripts50 as s50
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from build_reel import pretty
 
 RAW = "https://raw.githubusercontent.com/vitagramAMC/ReelSainpanier/main/videos"
 GUIDE = "https://vitagramamc.github.io/ReelSainpanier/"
@@ -54,18 +56,23 @@ def main():
         prod = clean(d["produit"])
         hook = sentence(d["ecran"])
         q = d["quiz"].split("→")[0].strip()
+        if not q.endswith("?"): q += " ?"
+        first = re.match(r".+?[.?!](?=\s|$)", d["voix"]).group(0)
+        first = pretty(first).replace("…", "…")
         alt = clean(d["alternative"])
         altlab = "Le bon réflexe" if "eau " in d["produit"].lower() or "série eau" in d["produit"].lower() else "L'alternative"
         c = cat(d["produit"])
         tags = "#sainpanier #mangersain #étiquettes #nutrition" + ("" if c == "nutrition" else f" #{c}")
         src = f" ({d['sources'][0]})" if len(d["sources"]) == 1 else ""
-        head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
+        named = any(w.lower() in first.lower() for w in re.findall(r"[\w'’-]{4,}", prod))
+        head = first if named else f"{prod} : {first}"
+        if len(head) > 110: head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
         ig = (f"{head}\n\nQuiz : {q} Réponds en commentaire 👇\n\n{altlab} : {alt}.\n\n"
               f"💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\n"
               f"Données : étiquette et Open Food Facts{src}.\n\n{tags}")
-        tt = (f"{head}. Quiz : {q} 👇 {altlab} : {alt}. Mon guide gratuit pour décrypter les étiquettes : lien en bio. "
+        tt = (f"{head}{'' if head[-1] in '.?!…' else '.'} Quiz : {q} 👇 {altlab} : {alt}. Mon guide gratuit pour décrypter les étiquettes : lien en bio. "
               f"Données : Open Food Facts. {tags}")
-        title = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
+        title = head.rstrip(".") if len(head) <= 88 else (prod if prod.lower().startswith("le pire") else f"{prod} : {hook}")
         if len(title) > 88: title = title[:85].rstrip() + "…"
         yt_title = title + " #shorts"
         yt = (f"{head}\n\nQuiz : {q}\n\n{altlab} : {alt}.\n\n"
