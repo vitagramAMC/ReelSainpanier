@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Monster Energy (5060335632302)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Monster Energy (5060335632302)",
  "segs": [
   {
    "type": "hook",
@@ -272,5 +272,6 @@
    51.04,
    "que ce qu'on mange vraiment."
   ]
- ]
+ ],
+ "photo": "products/5060335632302.jpg"
 }

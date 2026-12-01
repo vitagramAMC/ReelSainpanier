@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Orangina et sa pulpe (3124480184344)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Orangina et sa pulpe (3124480184344)",
  "segs": [
   {
    "type": "hook",
@@ -89,6 +89,7 @@
    "type": "cubes",
    "title": "1 CANETTE (33 cl)",
    "count": 6,
+   "pill": "EN SUCRE",
    "note": "≈ 6 MORCEAUX DE SUCRE",
    "t": 23.34,
    "at": 25.2
@@ -274,5 +275,6 @@
    49.14,
    "C'est là qu'il faut regarder."
   ]
- ]
+ ],
+ "photo": "products/3124480184344.jpg"
 }

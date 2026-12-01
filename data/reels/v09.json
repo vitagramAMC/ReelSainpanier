@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Eau Volvic (3057640257773)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Eau Volvic (3057640257773)",
  "segs": [
   {
    "type": "hook",
@@ -273,5 +273,6 @@
    53.38,
    "C'est là qu'il faut regarder."
   ]
- ]
+ ],
+ "photo": "products/3057640257773.jpg"
 }

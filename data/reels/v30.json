@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Pains au chocolat Pasquier (3256540001008)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Pains au chocolat Pasquier (3256540001008)",
  "segs": [
   {
    "type": "hook",
@@ -279,5 +279,6 @@
    54.34,
    "c'est souvent bon signe."
   ]
- ]
+ ],
+ "photo": "products/3256540001008.jpg"
 }

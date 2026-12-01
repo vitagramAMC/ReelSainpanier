@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Coca-Cola sans sucres (5449000214799)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Coca-Cola sans sucres (5449000214799)",
  "segs": [
   {
    "type": "hook",
@@ -278,5 +278,6 @@
    58.36,
    "c'est souvent bon signe."
   ]
- ]
+ ],
+ "photo": "products/5449000214799.jpg"
 }

@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Eau Mont Roucous (3257971080617)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Eau Mont Roucous (3257971080617)",
  "segs": [
   {
    "type": "bignum",
@@ -263,5 +263,6 @@
    55.37,
    "eau calcique."
   ]
- ]
+ ],
+ "photo": "products/3257971080617.jpg"
 }

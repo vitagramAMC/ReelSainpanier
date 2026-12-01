@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Cacahuètes grillées salées Bénénuts (3168930007340)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Cacahuètes grillées salées Bénénuts (3168930007340)",
  "segs": [
   {
    "type": "bignum",
@@ -245,5 +245,7 @@
    50.14,
    "que ce qu'on mange vraiment."
   ]
- ]
+ ],
+ "photo": "products/3168930007340.jpg",
+ "altPhoto": "products/3168930003984.jpg"
 }

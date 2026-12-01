@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Mini Babybel Original (3073781177916)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Mini Babybel Original (3073781177916)",
  "segs": [
   {
    "type": "hook",
@@ -243,5 +243,6 @@
    48.54,
    "pas forcément sain."
   ]
- ]
+ ],
+ "photo": "products/3073781177916.jpg"
 }

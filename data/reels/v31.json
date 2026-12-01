@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Mayonnaise de Dijon Amora (8711200548002)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Mayonnaise de Dijon Amora (8711200548002)",
  "segs": [
   {
    "type": "hook",
@@ -268,5 +268,6 @@
    50.62,
    "quoi que dise l'emballage."
   ]
- ]
+ ],
+ "photo": "products/8711200548002.jpg"
 }

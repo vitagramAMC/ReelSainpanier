@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Frosties, Miel Pops, Weetabix, flocons d'avoine Quaker",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Frosties, Miel Pops, Weetabix, flocons d'avoine Quaker",
  "segs": [
   {
    "type": "hook",
@@ -275,5 +275,7 @@
    50.62,
    "quoi que dise l'emballage."
   ]
- ]
+ ],
+ "photo": "products/5059319023342.jpg",
+ "altPhoto": "products/3168930009078.jpg"
 }

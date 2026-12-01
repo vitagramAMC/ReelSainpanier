@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Trésor Kellogg's (5050083535079)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Trésor Kellogg's (5050083535079)",
  "segs": [
   {
    "type": "hook",
@@ -254,5 +254,7 @@
    54.26,
    "plus le produit est sucré."
   ]
- ]
+ ],
+ "photo": "products/5050083535079.jpg",
+ "altPhoto": "products/3770008009882.jpg"
 }

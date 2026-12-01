@@ -24,6 +24,7 @@ export type ReelProps = {
   platform: Platform;
   segs: Seg[]; caps: [number, string][];
   source: string; showSafe?: boolean;
+  photo?: string; altPhoto?: string;
 };
 
 export const FPS = 30;
@@ -91,6 +92,18 @@ const Check: React.FC<{ ok: boolean }> = ({ ok }) => (
     </svg>
   </div>
 );
+
+const PhotoCard: React.FC<{ src: string; lf: number; fps: number; top?: number; h?: number }> = ({ src, lf, fps, top = 800, h = 450 }) => {
+  const k = spring({ frame: lf - 4, fps, config: { stiffness: 200, damping: 13 } });
+  const wob = Math.sin(lf / 14) * 1.5;
+  return (
+    <div style={{ position: "absolute", top, left: 0, right: 0, display: "flex", justifyContent: "center", opacity: k, transform: `translateY(${interpolate(k, [0, 1], [80, 0])}px) rotate(${-3 + wob}deg) scale(${interpolate(k, [0, 1], [0.7, 1])})` }}>
+      <div style={{ background: "#fff", borderRadius: 28, padding: 18, boxShadow: "0 18px 40px rgba(16,24,40,.28)", height: h, maxWidth: 760, display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <Img src={staticFile(src)} style={{ maxHeight: h - 36, maxWidth: 724, objectFit: "contain", borderRadius: 12 }} />
+      </div>
+    </div>
+  );
+};
 
 // ---------- scenes ----------
 const Hook: React.FC<L & { s: Extract<Seg, { type: "hook" }> }> = ({ lf, fps, s }) => {
@@ -271,14 +284,17 @@ const Nuance: React.FC<L & { s: Extract<Seg, { type: "nuance" }> }> = ({ lf, fps
   );
 };
 
-const Alt: React.FC<L & { s: Extract<Seg, { type: "alt" }> }> = ({ lf, fps, s }) => {
+const Alt: React.FC<L & { s: Extract<Seg, { type: "alt" }>; photo?: string }> = ({ lf, fps, s, photo }) => {
   const a = sp(lf, fps, 0, 260, 12), card = sp(lf, fps, 6);
   return (
     <AbsoluteFill style={{ alignItems: "center" }}>
       <div style={{ position: "absolute", top: 280, opacity: a, transform: `scale(${interpolate(a, [0, 1], [0.6, 1])})` }}><Pill bg={C.ink} color={C.white} size={60}>L'ALTERNATIVE</Pill></div>
-      <div style={{ position: "absolute", top: 420, left: 110, right: 150, background: C.white, borderRadius: 30, padding: "30px 36px", opacity: card, transform: `translateY(${interpolate(card, [0, 1], [60, 0])}px)`, boxShadow: "0 14px 40px rgba(16,24,40,.22)" }}>
-        <div style={{ fontFamily: TITLE, fontSize: 64, color: C.ink, lineHeight: 1.05 }}>{s.title}</div>
-        {s.lines.map((l, i) => <div key={i} style={{ fontFamily: BODY, fontWeight: 700, fontSize: 42, color: "#3b4556", marginTop: 10 }}>{l}</div>)}
+      <div style={{ position: "absolute", top: 420, left: 110, right: 150, background: C.white, borderRadius: 30, padding: "30px 36px", opacity: card, transform: `translateY(${interpolate(card, [0, 1], [60, 0])}px)`, boxShadow: "0 14px 40px rgba(16,24,40,.22)", display: "flex", alignItems: "center", gap: 24 }}>
+        <div style={{ flex: 1 }}>
+          <div style={{ fontFamily: TITLE, fontSize: photo ? 56 : 64, color: C.ink, lineHeight: 1.05 }}>{s.title}</div>
+          {s.lines.map((l, i) => <div key={i} style={{ fontFamily: BODY, fontWeight: 700, fontSize: photo ? 36 : 42, color: "#3b4556", marginTop: 10 }}>{l}</div>)}
+        </div>
+        {photo && <Img src={staticFile(photo)} style={{ width: 220, height: 220, objectFit: "contain", flexShrink: 0 }} />}
       </div>
       <div style={{ position: "absolute", top: 820, display: "flex", flexDirection: "column", gap: 22, alignItems: "center" }}>
         {s.stats.map((k, i) => {
@@ -426,7 +442,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
     case "chips": scene = <Chips {...l} s={s} />; break;
     case "scores": scene = <Scores {...l} s={s} />; break;
     case "nuance": scene = <Nuance {...l} s={s} />; break;
-    case "alt": scene = <Alt {...l} s={s} />; break;
+    case "alt": scene = <Alt {...l} s={s} photo={p.altPhoto} />; break;
     case "tip": scene = <Tip {...l} s={s} />; break;
     case "statement": scene = <Statement {...l} s={s} />; break;
     case "bars": scene = <Bars {...l} s={s} />; break;
@@ -436,7 +452,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
     <AbsoluteFill style={{ background: C.bg }}>
       <style>{SYM_CSS}</style>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%)` }} />
-      <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}</AbsoluteFill>
+      <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}{i === 0 && p.photo && s.type !== "cta" && <PhotoCard src={p.photo} lf={lf} fps={fps} top={s.type === "hook" ? 790 : 720} h={s.type === "hook" ? 460 : 520} />}</AbsoluteFill>
       <div style={{ position: "absolute", top: 150, left: 90 }}><Wordmark scale={0.9} /></div>
       <Caption caps={caps} />
       <Audio src={staticFile(p.voice)} />

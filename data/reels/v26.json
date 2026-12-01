@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Tic Tac menthe (8000500166697)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Tic Tac menthe (8000500166697)",
  "segs": [
   {
    "type": "bignum",
@@ -257,5 +257,7 @@
    52.78,
    "plus le produit est sucré."
   ]
- ]
+ ],
+ "photo": "products/8000500166697.jpg",
+ "altPhoto": "products/7610700023082.jpg"
 }

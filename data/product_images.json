@@ -1,0 +1,613 @@
+{
+ "codes": {
+  "8000500411537": [
+   [
+    "p",
+    1
+   ]
+  ],
+  "3268840001008": [
+   [
+    "p",
+    2
+   ]
+  ],
+  "5449000214799": [
+   [
+    "p",
+    3
+   ]
+  ],
+  "3387390123210": [
+   [
+    "p",
+    4
+   ]
+  ],
+  "3168930009078": [
+   [
+    "a",
+    4
+   ],
+   [
+    "x",
+    4
+   ],
+   [
+    "a",
+    20
+   ],
+   [
+    "x",
+    20
+   ],
+   [
+    "a",
+    39
+   ],
+   [
+    "x",
+    39
+   ]
+  ],
+  "3033491279713": [
+   [
+    "p",
+    5
+   ]
+  ],
+  "3560070845408": [
+   [
+    "a",
+    5
+   ],
+   [
+    "x",
+    5
+   ],
+   [
+    "a",
+    44
+   ],
+   [
+    "x",
+    44
+   ],
+   [
+    "a",
+    50
+   ],
+   [
+    "x",
+    50
+   ]
+  ],
+  "3033710084913": [
+   [
+    "p",
+    6
+   ]
+  ],
+  "3760275570789": [
+   [
+    "a",
+    6
+   ],
+   [
+    "x",
+    6
+   ]
+  ],
+  "3038359007620": [
+   [
+    "p",
+    7
+   ]
+  ],
+  "8076809543934": [
+   [
+    "a",
+    7
+   ],
+   [
+    "x",
+    7
+   ]
+  ],
+  "5055953900117": [
+   [
+    "p",
+    8
+   ]
+  ],
+  "3057640257773": [
+   [
+    "p",
+    9
+   ]
+  ],
+  "5050083535079": [
+   [
+    "p",
+    10
+   ]
+  ],
+  "3770008009882": [
+   [
+    "a",
+    10
+   ],
+   [
+    "x",
+    10
+   ]
+  ],
+  "6111032002208": [
+   [
+    "p",
+    11
+   ]
+  ],
+  "3033491147067": [
+   [
+    "a",
+    11
+   ],
+   [
+    "x",
+    11
+   ],
+   [
+    "a",
+    23
+   ],
+   [
+    "x",
+    23
+   ]
+  ],
+  "3168930009030": [
+   [
+    "p",
+    12
+   ]
+  ],
+  "3497917000136": [
+   [
+    "a",
+    12
+   ],
+   [
+    "x",
+    12
+   ]
+  ],
+  "7613039967904": [
+   [
+    "p",
+    13
+   ]
+  ],
+  "3168930177852": [
+   [
+    "p",
+    14
+   ]
+  ],
+  "3502110005403": [
+   [
+    "p",
+    15
+   ]
+  ],
+  "5050083739811": [
+   [
+    "p",
+    16
+   ]
+  ],
+  "5010029000023": [
+   [
+    "a",
+    16
+   ],
+   [
+    "x",
+    16
+   ],
+   [
+    "x",
+    20
+   ]
+  ],
+  "3033491225284": [
+   [
+    "p",
+    17
+   ],
+   [
+    "x",
+    50
+   ]
+  ],
+  "3329770077003": [
+   [
+    "a",
+    17
+   ],
+   [
+    "x",
+    17
+   ]
+  ],
+  "3168930007340": [
+   [
+    "p",
+    18
+   ]
+  ],
+  "3168930003984": [
+   [
+    "a",
+    18
+   ],
+   [
+    "x",
+    18
+   ]
+  ],
+  "7613035937420": [
+   [
+    "p",
+    19
+   ]
+  ],
+  "3396410254025": [
+   [
+    "a",
+    19
+   ],
+   [
+    "x",
+    19
+   ]
+  ],
+  "5059319023342": [
+   [
+    "p",
+    20
+   ]
+  ],
+  "5059319023762": [
+   [
+    "x",
+    20
+   ]
+  ],
+  "3124480184344": [
+   [
+    "p",
+    21
+   ]
+  ],
+  "3068320080000": [
+   [
+    "p",
+    22
+   ]
+  ],
+  "3033491213205": [
+   [
+    "p",
+    23
+   ]
+  ],
+  "3103220009079": [
+   [
+    "p",
+    24
+   ]
+  ],
+  "3095759526014": [
+   [
+    "p",
+    25
+   ]
+  ],
+  "3302740104091": [
+   [
+    "a",
+    25
+   ],
+   [
+    "x",
+    25
+   ]
+  ],
+  "8000500166697": [
+   [
+    "p",
+    26
+   ]
+  ],
+  "7610700023082": [
+   [
+    "a",
+    26
+   ],
+   [
+    "x",
+    26
+   ]
+  ],
+  "4000177158319": [
+   [
+    "p",
+    27
+   ]
+  ],
+  "3585803000442": [
+   [
+    "p",
+    28
+   ]
+  ],
+  "3073781131888": [
+   [
+    "p",
+    29
+   ]
+  ],
+  "3596710543823": [
+   [
+    "a",
+    29
+   ],
+   [
+    "x",
+    29
+   ]
+  ],
+  "3256540001008": [
+   [
+    "p",
+    30
+   ]
+  ],
+  "8711200548002": [
+   [
+    "p",
+    31
+   ]
+  ],
+  "7622300336738": [
+   [
+    "p",
+    32
+   ]
+  ],
+  "3175681257566": [
+   [
+    "a",
+    32
+   ],
+   [
+    "x",
+    32
+   ]
+  ],
+  "9002490205973": [
+   [
+    "p",
+    33
+   ]
+  ],
+  "3257971080617": [
+   [
+    "p",
+    34
+   ]
+  ],
+  "3073781177916": [
+   [
+    "p",
+    35
+   ]
+  ],
+  "8886303221012": [
+   [
+    "p",
+    36
+   ]
+  ],
+  "8858135003135": [
+   [
+    "a",
+    36
+   ],
+   [
+    "x",
+    36
+   ]
+  ],
+  "3242272252054": [
+   [
+    "p",
+    37
+   ]
+  ],
+  "3175681210981": [
+   [
+    "a",
+    37
+   ],
+   [
+    "x",
+    37
+   ]
+  ],
+  "5060335632302": [
+   [
+    "p",
+    38
+   ]
+  ],
+  "3168930009788": [
+   [
+    "p",
+    39
+   ]
+  ],
+  "3073781192186": [
+   [
+    "p",
+    40
+   ]
+  ],
+  "3448781100002": [
+   [
+    "p",
+    41
+   ]
+  ],
+  "5449000335906": [
+   [
+    "p",
+    42
+   ]
+  ],
+  "3608580110477": [
+   [
+    "p",
+    43
+   ]
+  ],
+  "3608580105039": [
+   [
+    "a",
+    43
+   ],
+   [
+    "x",
+    43
+   ]
+  ],
+  "3329770064065": [
+   [
+    "p",
+    44
+   ]
+  ],
+  "8720608603145": [
+   [
+    "p",
+    45
+   ]
+  ],
+  "3175681280502": [
+   [
+    "p",
+    46
+   ]
+  ],
+  "3021769505602": [
+   [
+    "p",
+    47
+   ]
+  ],
+  "5410231082921": [
+   [
+    "p",
+    48
+   ]
+  ],
+  "3017620422003": [
+   [
+    "x",
+    48
+   ],
+   [
+    "p",
+    49
+   ]
+  ],
+  "3329770063297": [
+   [
+    "p",
+    50
+   ]
+  ]
+ },
+ "img": {
+  "8000500411537": "https://images.openfoodfacts.org/images/products/800/050/041/1537/front_fr.31.400.jpg",
+  "3268840001008": "https://images.openfoodfacts.org/images/products/326/884/000/1008/front_fr.422.400.jpg",
+  "5449000214799": "https://images.openfoodfacts.org/images/products/544/900/021/4799/front_en.363.400.jpg",
+  "3387390123210": "https://images.openfoodfacts.org/images/products/338/739/012/3210/front_fr.153.400.jpg",
+  "3168930009078": "https://images.openfoodfacts.org/images/products/316/893/000/9078/front_en.148.400.jpg",
+  "3033491279713": "https://images.openfoodfacts.org/images/products/303/349/127/9713/front_fr.62.400.jpg",
+  "3560070845408": "https://images.openfoodfacts.org/images/products/356/007/084/5408/front_fr.117.400.jpg",
+  "3033710084913": "https://images.openfoodfacts.org/images/products/303/371/008/4913/front_en.257.400.jpg",
+  "3760275570789": "https://images.openfoodfacts.org/images/products/376/027/557/0789/front_fr.59.400.jpg",
+  "3038359007620": "https://images.openfoodfacts.org/images/products/303/835/900/7620/front_fr.130.400.jpg",
+  "8076809543934": "https://images.openfoodfacts.org/images/products/807/680/954/3934/front_fr.191.400.jpg",
+  "5055953900117": "https://images.openfoodfacts.org/images/products/505/595/390/0117/front_fr.25.400.jpg",
+  "3057640257773": "https://images.openfoodfacts.org/images/products/305/764/025/7773/front_en.343.400.jpg",
+  "5050083535079": "https://images.openfoodfacts.org/images/products/505/008/353/5079/front_fr.87.400.jpg",
+  "3770008009882": "https://images.openfoodfacts.org/images/products/377/000/800/9882/front_fr.76.400.jpg",
+  "6111032002208": "https://images.openfoodfacts.org/images/products/611/103/200/2208/front_fr.26.400.jpg",
+  "3033491147067": "https://images.openfoodfacts.org/images/products/303/349/114/7067/front_fr.121.400.jpg",
+  "3168930009030": "https://images.openfoodfacts.org/images/products/316/893/000/9030/front_en.100.400.jpg",
+  "3497917000136": "https://images.openfoodfacts.org/images/products/349/791/700/0136/front_en.75.400.jpg",
+  "7613039967904": "https://images.openfoodfacts.org/images/products/761/303/996/7904/front_en.4.400.jpg",
+  "3168930177852": "https://images.openfoodfacts.org/images/products/316/893/017/7852/front_en.3.400.jpg",
+  "3502110005403": "https://images.openfoodfacts.org/images/products/350/211/000/5403/front_fr.98.400.jpg",
+  "5050083739811": "https://images.openfoodfacts.org/images/products/505/008/373/9811/front_fr.136.400.jpg",
+  "5010029000023": "https://images.openfoodfacts.org/images/products/501/002/900/0023/front_en.121.400.jpg",
+  "3033491225284": "https://images.openfoodfacts.org/images/products/303/349/122/5284/front_fr.53.400.jpg",
+  "3329770077003": "https://images.openfoodfacts.org/images/products/332/977/007/7003/front_en.164.400.jpg",
+  "3168930007340": "https://images.openfoodfacts.org/images/products/316/893/000/7340/front_en.63.400.jpg",
+  "3168930003984": "https://images.openfoodfacts.org/images/products/316/893/000/3984/front_fr.68.400.jpg",
+  "7613035937420": "https://images.openfoodfacts.org/images/products/761/303/593/7420/front_en.273.400.jpg",
+  "3396410254025": "https://images.openfoodfacts.org/images/products/339/641/025/4025/front_fr.3.400.jpg",
+  "5059319023342": "https://images.openfoodfacts.org/images/products/505/931/902/3342/front_fr.43.400.jpg",
+  "5059319023762": "https://images.openfoodfacts.org/images/products/505/931/902/3762/front_fr.32.400.jpg",
+  "3124480184344": "https://images.openfoodfacts.org/images/products/312/448/018/4344/front_fr.170.400.jpg",
+  "3068320080000": "https://images.openfoodfacts.org/images/products/306/832/008/0000/front_en.98.400.jpg",
+  "3033491213205": "https://images.openfoodfacts.org/images/products/303/349/121/3205/front_en.116.400.jpg",
+  "3103220009079": "https://images.openfoodfacts.org/images/products/310/322/000/9079/front_en.140.400.jpg",
+  "3095759526014": "https://images.openfoodfacts.org/images/products/309/575/952/6014/front_fr.17.400.jpg",
+  "3302740104091": "https://images.openfoodfacts.org/images/products/330/274/010/4091/front_en.3.400.jpg",
+  "8000500166697": "https://images.openfoodfacts.org/images/products/800/050/016/6697/front_en.43.400.jpg",
+  "7610700023082": "https://images.openfoodfacts.org/images/products/761/070/002/3082/front_en.3.400.jpg",
+  "4000177158319": "https://images.openfoodfacts.org/images/products/400/017/715/8319/front_en.75.400.jpg",
+  "3585803000442": "https://images.openfoodfacts.org/images/products/358/580/300/0442/front_fr.16.400.jpg",
+  "3073781131888": "https://images.openfoodfacts.org/images/products/307/378/113/1888/front_en.769.400.jpg",
+  "3596710543823": "https://images.openfoodfacts.org/images/products/359/671/054/3823/front_fr.62.400.jpg",
+  "3256540001008": "https://images.openfoodfacts.org/images/products/325/654/000/1008/front_fr.115.400.jpg",
+  "8711200548002": "https://images.openfoodfacts.org/images/products/871/120/054/8002/front_fr.254.400.jpg",
+  "7622300336738": "https://images.openfoodfacts.org/images/products/762/230/033/6738/front_en.407.400.jpg",
+  "3175681257566": "https://images.openfoodfacts.org/images/products/317/568/125/7566/front_en.37.400.jpg",
+  "9002490205973": "https://images.openfoodfacts.org/images/products/900/249/020/5973/front_en.104.400.jpg",
+  "3257971080617": "https://images.openfoodfacts.org/images/products/325/797/108/0617/front_fr.4.400.jpg",
+  "3073781177916": "https://images.openfoodfacts.org/images/products/307/378/117/7916/front_fr.203.400.jpg",
+  "8886303221012": "https://images.openfoodfacts.org/images/products/888/630/322/1012/front_fr.12.400.jpg",
+  "8858135003135": "https://images.openfoodfacts.org/images/products/885/813/500/3135/front_fr.38.400.jpg",
+  "3242272252054": "https://images.openfoodfacts.org/images/products/324/227/225/2054/front_fr.83.400.jpg",
+  "3175681210981": "https://images.openfoodfacts.org/images/products/317/568/121/0981/front_fr.84.400.jpg",
+  "5060335632302": "https://images.openfoodfacts.org/images/products/506/033/563/2302/front_en.103.400.jpg",
+  "3168930009788": "https://images.openfoodfacts.org/images/products/316/893/000/9788/front_fr.95.400.jpg",
+  "3073781192186": "https://images.openfoodfacts.org/images/products/307/378/119/2186/front_en.25.400.jpg",
+  "3448781100002": "https://images.openfoodfacts.org/images/products/344/878/110/0002/front_fr.69.400.jpg",
+  "5449000335906": "https://images.openfoodfacts.org/images/products/544/900/033/5906/front_en.146.400.jpg",
+  "3608580110477": "https://images.openfoodfacts.org/images/products/360/858/011/0477/front_fr.8.400.jpg",
+  "3608580105039": "https://images.openfoodfacts.org/images/products/360/858/010/5039/front_fr.3.400.jpg",
+  "3329770064065": "https://images.openfoodfacts.org/images/products/332/977/006/4065/front_fr.17.400.jpg",
+  "8720608603145": "https://images.openfoodfacts.org/images/products/872/060/860/3145/front_en.15.400.jpg",
+  "3175681280502": "https://images.openfoodfacts.org/images/products/317/568/128/0502/front_fr.43.400.jpg",
+  "3021769505602": "https://images.openfoodfacts.org/images/products/302/176/950/5602/front_fr.175.400.jpg",
+  "5410231082921": "https://images.openfoodfacts.org/images/products/541/023/108/2921/front_en.6.400.jpg",
+  "3017620422003": "https://images.openfoodfacts.org/images/products/301/762/042/2003/front_en.879.400.jpg",
+  "3329770063297": "https://images.openfoodfacts.org/images/products/332/977/006/3297/front_fr.48.400.jpg"
+ }
+}

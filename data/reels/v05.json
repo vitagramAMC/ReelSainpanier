@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Danette chocolat (3033491279713)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Danette chocolat (3033491279713)",
  "segs": [
   {
    "type": "hook",
@@ -293,5 +293,7 @@
    50.74,
    "que ce qu'on mange vraiment."
   ]
- ]
+ ],
+ "photo": "products/3033491279713.jpg",
+ "altPhoto": "products/3560070845408.jpg"
 }

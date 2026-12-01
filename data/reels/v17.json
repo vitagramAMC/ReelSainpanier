@@ -1,0 +1,304 @@
+{
+ "voice": "audio/v17.mp3",
+ "voiceDur": 53.55,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Danonino aux fruits (3033491225284)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "4 ADDITIFS POUR ENFANTS",
+   "pill": "DANONINO AUX FRUITS",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "LA LISTE",
+   "title": "LIS BIEN LA LISTE",
+   "items": [
+    {
+     "text": "LAIT, SUCRE, CRÈME",
+     "at": 3.94
+    },
+    {
+     "text": "6 % DE FRUITS",
+     "at": 5.85
+    },
+    {
+     "text": "+ ÉPAISSISSANTS",
+     "at": 8.12
+    }
+   ],
+   "t": 3.94
+  },
+  {
+   "type": "chips",
+   "count": 4,
+   "label": "ADDITIFS",
+   "items": [
+    {
+     "name": "Amidons transformés ×2",
+     "at": 9.44
+    },
+    {
+     "name": "Gomme de guar",
+     "at": 11.06,
+     "code": "E412"
+    },
+    {
+     "name": "Acide citrique",
+     "at": 12.22,
+     "code": "E330"
+    }
+   ],
+   "t": 9.44
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN D'ADDITIFS DANS CE PETIT POT ?",
+   "options": [
+    {
+     "text": "2",
+     "at": 16.3
+    },
+    {
+     "text": "3",
+     "at": 16.8
+    },
+    {
+     "text": "4",
+     "at": 17.02
+    }
+   ],
+   "ctaAt": 18.26,
+   "t": 13.48
+  },
+  {
+   "type": "statement",
+   "title": "4 ADDITIFS",
+   "pill": "LA RÉPONSE",
+   "t": 19.6
+  },
+  {
+   "type": "cubes",
+   "title": "1 POT (50 g) = 6 g DE SUCRES",
+   "count": 1,
+   "pill": "EN SUCRE",
+   "note": "DONT UNE BONNE PARTIE AJOUTÉE",
+   "t": 20.66,
+   "at": 23.56
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "RÉSULTAT",
+   "t": 26.56
+  },
+  {
+   "type": "statement",
+   "title": "LE CALCIUM VIENT DU LAIT",
+   "sub": "GARDE LE LAIT, LAISSE LE RESTE",
+   "subAt": 31.98,
+   "t": 28.92
+  },
+  {
+   "type": "alt",
+   "title": "SKYR OU FROMAGE BLANC NATURE",
+   "lines": [
+    "+ fruits frais écrasés"
+   ],
+   "stats": [
+    {
+     "text": "NUTRI-SCORE A",
+     "at": 37.85
+    },
+    {
+     "text": "0 ADDITIF",
+     "at": 39.38
+    }
+   ],
+   "t": 34.56
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "CODES E = ADDITIFS",
+   "items": [
+    {
+     "text": "PAS TOUS DANGEREUX",
+     "at": 46.8
+    },
+    {
+     "text": "LISTE LONGUE = TRANSFORMÉ",
+     "at": 48.36
+    }
+   ],
+   "stamp": {
+    "text": "MOINS DE E = BON SIGNE",
+    "at": 51.26
+   },
+   "t": 42.88
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Tu donnes des Danonino aux fruits"
+  ],
+  [
+   1.36,
+   "à tes enfants ?"
+  ],
+  [
+   2.46,
+   "Lis bien la liste."
+  ],
+  [
+   3.94,
+   "Du lait, du sucre, de la crème,"
+  ],
+  [
+   5.85,
+   "6 % de fruits…"
+  ],
+  [
+   7.32,
+   "et des épaississants."
+  ],
+  [
+   9.44,
+   "Deux amidons transformés,"
+  ],
+  [
+   10.88,
+   "de la gomme de guar,"
+  ],
+  [
+   12.06,
+   "de l'acide citrique."
+  ],
+  [
+   13.48,
+   "À ton avis,"
+  ],
+  [
+   14.38,
+   "combien d'additifs dans ce petit pot ?"
+  ],
+  [
+   16.3,
+   "2, 3 ou 4 ?"
+  ],
+  [
+   18.26,
+   "Réponds en commentaire."
+  ],
+  [
+   19.6,
+   "C'est 4."
+  ],
+  [
+   20.66,
+   "Et un pot de 50 g"
+  ],
+  [
+   21.9,
+   "contient 6 g de sucres,"
+  ],
+  [
+   23.56,
+   "plus d'un morceau,"
+  ],
+  [
+   24.66,
+   "dont une bonne partie ajoutée."
+  ],
+  [
+   26.56,
+   "Résultat :"
+  ],
+  [
+   27.42,
+   "produit ultra-transformé."
+  ],
+  [
+   28.92,
+   "Le calcium,"
+  ],
+  [
+   30.28,
+   "il est surtout apporté par le lait."
+  ],
+  [
+   31.98,
+   "Alors garde le lait,"
+  ],
+  [
+   33.12,
+   "et laisse le reste."
+  ],
+  [
+   34.56,
+   "Un skyr ou un fromage blanc nature,"
+  ],
+  [
+   36.22,
+   "avec des fruits frais écrasés :"
+  ],
+  [
+   37.85,
+   "Nutri-Score A, aucun additif,"
+  ],
+  [
+   40.48,
+   "et les enfants adorent mélanger eux-mêmes."
+  ],
+  [
+   42.88,
+   "Et retiens cette astuce :"
+  ],
+  [
+   44.42,
+   "les codes E, ce sont les additifs."
+  ],
+  [
+   46.8,
+   "Tous ne sont pas dangereux,"
+  ],
+  [
+   48.28,
+   "mais plus la liste est longue,"
+  ],
+  [
+   49.64,
+   "plus le produit est transformé."
+  ],
+  [
+   51.26,
+   "Moins de codes E,"
+  ],
+  [
+   52.34,
+   "c'est souvent bon signe."
+  ]
+ ],
+ "photo": "products/3033491225284.jpg",
+ "altPhoto": "products/3329770077003.jpg"
+}

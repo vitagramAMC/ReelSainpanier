@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Lipton Ice Tea saveur pêche (3502110005403)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Lipton Ice Tea saveur pêche (3502110005403)",
  "segs": [
   {
    "type": "hook",
@@ -270,5 +270,6 @@
    53.48,
    "quoi que dise l'emballage."
   ]
- ]
+ ],
+ "photo": "products/3502110005403.jpg"
 }

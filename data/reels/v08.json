@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Thé vert menthe Twinings (5055953900117)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Thé vert menthe Twinings (5055953900117)",
  "segs": [
   {
    "type": "hook",
@@ -258,5 +258,6 @@
    49.5,
    "arômes, amidons modifiés, additifs."
   ]
- ]
+ ],
+ "photo": "products/5055953900117.jpg"
 }

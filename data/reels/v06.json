@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Arôme Maggi (3033710084913)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Arôme Maggi (3033710084913)",
  "segs": [
   {
    "type": "bignum",
@@ -274,5 +274,7 @@
    53.32,
    "c'est souvent bon signe."
   ]
- ]
+ ],
+ "photo": "products/3033710084913.jpg",
+ "altPhoto": "products/3760275570789.jpg"
 }

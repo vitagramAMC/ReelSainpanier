@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Actimel original (3033491213205)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Actimel original (3033491213205)",
  "segs": [
   {
    "type": "hook",
@@ -271,5 +271,7 @@
    54.02,
    "plus le produit est sucré."
   ]
- ]
+ ],
+ "photo": "products/3033491213205.jpg",
+ "altPhoto": "products/3033491147067.jpg"
 }

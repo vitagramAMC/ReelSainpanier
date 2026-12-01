@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Special K nature Kellogg's (5050083739811)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Special K nature Kellogg's (5050083739811)",
  "segs": [
   {
    "type": "hook",
@@ -272,5 +272,7 @@
    52.14,
    "C'est là qu'il faut regarder."
   ]
- ]
+ ],
+ "photo": "products/5050083739811.jpg",
+ "altPhoto": "products/5010029000023.jpg"
 }

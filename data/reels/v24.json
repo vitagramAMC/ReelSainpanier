@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Fraises Tagada Haribo (3103220009079)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Fraises Tagada Haribo (3103220009079)",
  "segs": [
   {
    "type": "hook",
@@ -280,5 +280,6 @@
    55.24,
    "quoi que dise l'emballage."
   ]
- ]
+ ],
+ "photo": "products/3103220009079.jpg"
 }

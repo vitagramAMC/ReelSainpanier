@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Kiri crème (3073781131888)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Kiri crème (3073781131888)",
  "segs": [
   {
    "type": "hook",
@@ -273,5 +273,7 @@
    48.76,
    "arômes, amidons modifiés, additifs."
   ]
- ]
+ ],
+ "photo": "products/3073781131888.jpg",
+ "altPhoto": "products/3596710543823.jpg"
 }

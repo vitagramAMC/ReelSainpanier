@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Oreo Original (7622300336738)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Oreo Original (7622300336738)",
  "segs": [
   {
    "type": "hook",
@@ -97,6 +97,7 @@
    "type": "cubes",
    "title": "3 OREO",
    "count": 2,
+   "pill": "EN SUCRE",
    "note": "PLUS DE 2 MORCEAUX DE SUCRE",
    "t": 24.49,
    "at": 26.04
@@ -280,5 +281,7 @@
    53.8,
    "plus le produit est sucré."
   ]
- ]
+ ],
+ "photo": "products/7622300336738.jpg",
+ "altPhoto": "products/3175681257566.jpg"
 }

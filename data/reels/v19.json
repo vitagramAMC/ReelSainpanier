@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Knacki Veggie Herta (7613035937420)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Knacki Veggie Herta (7613035937420)",
  "segs": [
   {
    "type": "hook",
@@ -285,5 +285,7 @@
    53.52,
    "arômes, amidons modifiés, additifs."
   ]
- ]
+ ],
+ "photo": "products/7613035937420.jpg",
+ "altPhoto": "products/3396410254025.jpg"
 }

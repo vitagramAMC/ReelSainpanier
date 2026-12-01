@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Cheetos Crispy Ball fromage (3168930177852)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Cheetos Crispy Ball fromage (3168930177852)",
  "segs": [
   {
    "type": "hook",
@@ -241,5 +241,6 @@
    51.08,
    "c'est souvent bon signe."
   ]
- ]
+ ],
+ "photo": "products/3168930177852.jpg"
 }

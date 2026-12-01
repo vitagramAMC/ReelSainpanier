@@ -194,6 +194,11 @@ def build(n):
         "source": plan.get("source") or (f"Source : Open Food Facts · {plan['label']}" if plan.get("label") else f"Source : Open Food Facts · {re.sub(r'\s*\(.*?\)', '', d['produit'])}" + (f" ({d['sources'][0]})" if d["sources"] else "")),
         "segs": segs, "caps": caps,
     }
+    if d["sources"] and os.path.exists(os.path.join(ROOT, "public", "products", f"{d['sources'][0]}.jpg")):
+        props["photo"] = f"products/{d['sources'][0]}.jpg"
+    if d.get("alt_code") and os.path.exists(os.path.join(ROOT, "public", "products", f"{d['alt_code']}.jpg")):
+        props["altPhoto"] = f"products/{d['alt_code']}.jpg"
+    props["source"] = props["source"].replace("Source : Open Food Facts", "Données et photo : Open Food Facts (CC BY-SA)")
     out = os.path.join(ROOT, "data", "reels", f"v{n:02d}.json")
     json.dump(props, open(out, "w"), ensure_ascii=False, indent=1)
     return props

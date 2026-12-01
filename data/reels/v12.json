@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Chips recette paysanne Lay's (3168930009030)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Chips recette paysanne Lay's (3168930009030)",
  "segs": [
   {
    "type": "hook",
@@ -269,5 +269,7 @@
    52.08,
    "que ce qu'on mange vraiment."
   ]
- ]
+ ],
+ "photo": "products/3168930009030.jpg",
+ "altPhoto": "products/3497917000136.jpg"
 }

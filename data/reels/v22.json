@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Eau Évian (3068320080000)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Eau Évian (3068320080000)",
  "segs": [
   {
    "type": "bignum",
@@ -270,5 +270,6 @@
    53.4,
    "C'est là qu'il faut regarder."
   ]
- ]
+ ],
+ "photo": "products/3068320080000.jpg"
 }

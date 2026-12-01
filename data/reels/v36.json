@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Crème de coco Kara (8886303221012)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Crème de coco Kara (8886303221012)",
  "segs": [
   {
    "type": "hook",
@@ -261,5 +261,7 @@
    51.98,
    "arômes, amidons modifiés, additifs."
   ]
- ]
+ ],
+ "photo": "products/8886303221012.jpg",
+ "altPhoto": "products/8858135003135.jpg"
 }

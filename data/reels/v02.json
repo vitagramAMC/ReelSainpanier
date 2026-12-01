@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Cristaline",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Cristaline",
  "segs": [
   {
    "type": "hook",
@@ -258,5 +258,6 @@
    58.48,
    "eau calcique."
   ]
- ]
+ ],
+ "photo": "products/3268840001008.jpg"
 }

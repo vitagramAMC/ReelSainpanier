@@ -1,0 +1,279 @@
+{
+ "voice": "audio/v11.mp3",
+ "voiceDur": 54.67,
+ "gap": 0.4,
+ "platform": "instagram",
+ "ctaFiles": {
+  "instagram": {
+   "file": "audio/cta_instagram.mp3",
+   "dur": 7.39,
+   "caps": []
+  },
+  "tiktok": {
+   "file": "audio/cta_tiktok.mp3",
+   "dur": 5.72,
+   "caps": []
+  },
+  "youtube": {
+   "file": "audio/cta_youtube.mp3",
+   "dur": 5.96,
+   "caps": []
+  }
+ },
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Activia Céréales (6111032002208)",
+ "segs": [
+  {
+   "type": "hook",
+   "title": "PAS QU'UN YAOURT",
+   "pill": "ACTIVIA CÉRÉALES",
+   "t": 0
+  },
+  {
+   "type": "tip",
+   "label": "DANS LE POT",
+   "title": "AUSSI DANS LE POT",
+   "items": [
+    {
+     "text": "SUCRE",
+     "at": 5.8
+    },
+    {
+     "text": "AMIDON MODIFIÉ",
+     "at": 7.04
+    },
+    {
+     "text": "ARÔMES",
+     "at": 8.04
+    }
+   ],
+   "t": 4.28
+  },
+  {
+   "type": "bignum",
+   "value": 14,
+   "unit": "g",
+   "sub": "DE SUCRES POUR 100 g",
+   "decimals": 0,
+   "t": 8.67
+  },
+  {
+   "type": "quiz",
+   "question": "COMBIEN DE MORCEAUX DE SUCRE DANS UN POT DE 125 g ?",
+   "options": [
+    {
+     "text": "1",
+     "at": 15.39
+    },
+    {
+     "text": "2",
+     "at": 15.69
+    },
+    {
+     "text": "3",
+     "at": 16.0
+    }
+   ],
+   "ctaAt": 17.08,
+   "t": 11.54
+  },
+  {
+   "type": "cubes",
+   "title": "≈ 3,5 MORCEAUX",
+   "count": 3,
+   "note": "UNE BONNE PARTIE AJOUTÉE",
+   "t": 18.68,
+   "at": 18.68
+  },
+  {
+   "type": "statement",
+   "title": "ULTRA-TRANSFORMÉ",
+   "pill": "RÉSULTAT",
+   "t": 23.52
+  },
+  {
+   "type": "statement",
+   "title": "LES FERMENTS : GARDE-LES",
+   "sub": "SANS LE RESTE",
+   "subAt": 29.46,
+   "t": 26.36
+  },
+  {
+   "type": "alt",
+   "title": "ACTIVIA NATURE",
+   "lines": [
+    "+ 1 cuillère de flocons d'avoine"
+   ],
+   "stats": [
+    {
+     "text": "4 g DE SUCRES (DU LAIT)",
+     "at": 32.4
+    },
+    {
+     "text": "NON TRANSFORMÉ",
+     "at": 35.04
+    },
+    {
+     "text": "RIEN DE CACHÉ",
+     "at": 40.84
+    }
+   ],
+   "t": 30.84
+  },
+  {
+   "type": "tip",
+   "label": "💡 L'ASTUCE",
+   "title": "NOVA = LA TRANSFORMATION",
+   "items": [
+    {
+     "text": "PAS LES CALORIES",
+     "at": 44.42
+    },
+    {
+     "text": "NOVA 4 =",
+     "at": 48.22
+    },
+    {
+     "text": "ARÔMES",
+     "at": 51.16
+    },
+    {
+     "text": "AMIDONS MODIFIÉS",
+     "at": 52.56
+    },
+    {
+     "text": "ADDITIFS",
+     "at": 53.06
+    }
+   ],
+   "t": 42.08
+  }
+ ],
+ "caps": [
+  [
+   0.0,
+   "Non, un yaourt aux céréales,"
+  ],
+  [
+   1.78,
+   "ce n'est pas juste du yaourt"
+  ],
+  [
+   3.0,
+   "et des céréales."
+  ],
+  [
+   4.28,
+   "Dans Activia Céréales,"
+  ],
+  [
+   5.6,
+   "il y a aussi du sucre,"
+  ],
+  [
+   6.78,
+   "de l'amidon modifié et des arômes."
+  ],
+  [
+   8.67,
+   "14 g de sucres pour 100 g."
+  ],
+  [
+   11.54,
+   "À ton avis,"
+  ],
+  [
+   12.42,
+   "combien de morceaux de sucre dans"
+  ],
+  [
+   13.54,
+   "un pot de 125 g ?"
+  ],
+  [
+   15.39,
+   "1, 2 ou 3 ?"
+  ],
+  [
+   17.08,
+   "Réponds en commentaire."
+  ],
+  [
+   18.68,
+   "Environ 3 et demi."
+  ],
+  [
+   20.26,
+   "Une partie vient du lait,"
+  ],
+  [
+   21.44,
+   "mais une bonne partie est ajoutée."
+  ],
+  [
+   23.52,
+   "Résultat :"
+  ],
+  [
+   24.05,
+   "produit ultra-transformé."
+  ],
+  [
+   26.36,
+   "Les ferments, eux, sont toujours là."
+  ],
+  [
+   28.14,
+   "Alors garde-les, mais sans le reste."
+  ],
+  [
+   30.84,
+   "Prends un Activia nature :"
+  ],
+  [
+   32.4,
+   "seulement 4 g de sucres,"
+  ],
+  [
+   33.89,
+   "ceux du lait, et classé non transformé."
+  ],
+  [
+   36.86,
+   "Ajoute toi-même une cuillère de flocons d'avoine."
+  ],
+  [
+   39.16,
+   "Le croquant, les ferments,"
+  ],
+  [
+   40.76,
+   "et rien de caché."
+  ],
+  [
+   42.08,
+   "Et retiens cette astuce :"
+  ],
+  [
+   43.62,
+   "le classement NOVA ne regarde pas les calories,"
+  ],
+  [
+   46.22,
+   "il regarde la transformation."
+  ],
+  [
+   48.22,
+   "Un produit NOVA 4 contient des"
+  ],
+  [
+   49.84,
+   "ingrédients qu'on n'a pas dans sa cuisine :"
+  ],
+  [
+   52.06,
+   "arômes, amidons modifiés, additifs."
+  ]
+ ],
+ "photo": "products/6111032002208.jpg",
+ "altPhoto": "products/3033491147067.jpg"
+}

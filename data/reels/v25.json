@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Jambon supérieur Fleury Michon (3095759526014)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Jambon supérieur Fleury Michon (3095759526014)",
  "segs": [
   {
    "type": "hook",
@@ -259,5 +259,7 @@
    54.16,
    "c'est souvent bon signe."
   ]
- ]
+ ],
+ "photo": "products/3095759526014.jpg",
+ "altPhoto": "products/3302740104091.jpg"
 }

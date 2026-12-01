@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Thé Detox Kusmi Tea (3585803000442)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Thé Detox Kusmi Tea (3585803000442)",
  "segs": [
   {
    "type": "hook",
@@ -259,5 +259,6 @@
    51.68,
    "C'est là qu'il faut regarder."
   ]
- ]
+ ],
+ "photo": "products/3585803000442.jpg"
 }

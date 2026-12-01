@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Sauce bolognaise pur bœuf Panzani (3038359007620)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Sauce bolognaise pur bœuf Panzani (3038359007620)",
  "segs": [
   {
    "type": "hook",
@@ -277,5 +277,7 @@
    54.39,
    "quoi que dise l'emballage."
   ]
- ]
+ ],
+ "photo": "products/3038359007620.jpg",
+ "altPhoto": "products/8076809543934.jpg"
 }

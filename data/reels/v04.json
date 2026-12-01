@@ -20,7 +20,7 @@
    "caps": []
   }
  },
- "source": "Source : Open Food Facts · Chocapic (3387390123210)",
+ "source": "Données et photo : Open Food Facts (CC BY-SA) · Chocapic (3387390123210)",
  "segs": [
   {
    "type": "hook",
@@ -270,5 +270,7 @@
    54.86,
    "plus le produit est sucré."
   ]
- ]
+ ],
+ "photo": "products/3387390123210.jpg",
+ "altPhoto": "products/3168930009078.jpg"
 }
