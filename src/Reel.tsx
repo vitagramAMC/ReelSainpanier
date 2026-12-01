@@ -40,9 +40,14 @@ type L = { lf: number; dur: number; fps: number; platform: Platform };
 const sp = (lf: number, fps: number, delay = 0, stiffness = 220, damping = 14) => spring({ frame: lf - delay, fps, config: { stiffness, damping } });
 const sec = (s: number, fps: number) => Math.round(s * fps);
 
-const Pill: React.FC<{ bg: string; color?: string; size?: number; children: React.ReactNode }> = ({ bg, color = C.ink, size = 46, children }) => (
-  <div style={{ display: "inline-block", background: bg, color, fontFamily: BOLD, fontSize: size, padding: `${size * 0.22}px ${size * 0.5}px`, borderRadius: 14, textAlign: "center" }}>{children}</div>
-);
+const fitSize = (text: React.ReactNode, size: number, maxW = 840) => {
+  const len = typeof text === "string" ? text.length : 0;
+  return len ? Math.min(size, Math.floor(maxW / (0.64 * len + 1))) : size;
+};
+const Pill: React.FC<{ bg: string; color?: string; size?: number; children: React.ReactNode }> = ({ bg, color = C.ink, size = 46, children }) => {
+  const fs = fitSize(children, size);
+  return <div style={{ display: "inline-block", background: bg, color, fontFamily: BOLD, fontSize: fs, padding: `${fs * 0.22}px ${fs * 0.5}px`, borderRadius: 14, textAlign: "center", whiteSpace: "nowrap" }}>{children}</div>;
+};
 
 const Wordmark: React.FC<{ scale?: number }> = ({ scale = 1 }) => (
   <div style={{ display: "flex", alignItems: "center", gap: 16 * scale }}>
