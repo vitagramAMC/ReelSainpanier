@@ -476,6 +476,21 @@ S2[50] = [H("LE PIRE VS LE MEILLEUR", "YAOURTS POUR ENFANTS"),
 S.update(S2)
 LABELS.update({20: "Frosties, Miel Pops, Weetabix, flocons d'avoine Quaker", 50: "Yop vanille, Danonino, yaourt nature"})
 
-SCENES = {n: {"scenes": v, "label": LABELS.get(n)} for n, v in S.items()}
+HOOK2 = {
+    25: {"hook2": "CE PRODUIT ET LE CANCER COLORECTAL : CE QUE DIT L'ANSES", "pill2": "JAMBON FLEURY MICHON"},
+    39: {"hook2": "ÉMULSIFIANTS ET MALADIES CARDIOVASCULAIRES", "reveal": "céréales Cruesli", "pill2": "CRUESLI CHOCOLAT NOISETTE"},
+    40: {"hook2": "PHOSPHATES AJOUTÉS : L'EUROPE ALERTE POUR LES ENFANTS", "reveal": "dans La Vache", "pill2": "LA VACHE QUI RIT"},
+    41: {"hook2": "HYPERTENSION : REGARDE LE SODIUM DE TON EAU", "reveal": "même ton eau", "pill2": "EAU WATTWILLER"},
+    42: {"hook2": "ÉDULCORANTS ET MALADIES CORONARIENNES", "reveal": "dans le Fanta", "pill2": "FANTA ORANGE"},
+    43: {"hook2": "SUCRES AJOUTÉS : CARIES, SURPOIDS, DIABÈTE", "reveal": "confiture Bonne", "pill2": "CONFITURE BONNE MAMAN"},
+    44: {"hook2": "CARIES ET SURPOIDS CHEZ L'ENFANT", "reveal": "ces Petits", "pill2": "PETITS FILOUS À BOIRE"},
+    45: {"hook2": "TON THÉ ET LE MANQUE DE FER", "reveal": "Même ce Lipton", "pill2": "THÉ LIPTON YELLOW LABEL"},
+    46: {"hook2": "SUCRE ET DIABÈTE : MÊME DANS UN BISCUIT « DIÉTÉTIQUE »", "reveal": "biscuit Gerblé", "pill2": "PETIT GERBLÉ NATURE"},
+    47: {"hook2": "ULTRA-TRANSFORMÉS : 32 PROBLÈMES DE SANTÉ (BMJ, 2024)", "reveal": "même cette compote", "pill2": "POM'POTES POMME"},
+    48: {"hook2": "TA VANILLE N'A JAMAIS VU UNE GOUSSE ?", "reveal": "une gousse", "pill2": "EXTRAIT DE VANILLE"},
+    49: {"hook2": "HUILE DE PALME ET CHOLESTÉROL", "reveal": "beaucoup dans le", "pill2": "NUTELLA"},
+    50: {"hook2": "CARIES, SURPOIDS : LE PIRE YAOURT DU RAYON", "reveal": "le pire et", "pill2": "YOP VANILLE"},
+}
+SCENES = {n: {"scenes": v, "label": LABELS.get(n), **HOOK2.get(n, {})} for n, v in S.items()}
 for n in SCENES:
     if SCENES[n]["label"] is None: del SCENES[n]["label"]

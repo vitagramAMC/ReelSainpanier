@@ -1,4 +1,5 @@
 import React from "react";
+import { Mascot, Aisle, Sticker, Mood } from "./Extras";
 import { AbsoluteFill, Audio, Sequence, Img, staticFile, interpolate, spring, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 
 // ---------- types ----------
@@ -25,6 +26,8 @@ export type ReelProps = {
   segs: Seg[]; caps: [number, string][];
   source: string; showSafe?: boolean;
   photo?: string; altPhoto?: string;
+  v2?: boolean; env?: number[]; ctaEnv?: Partial<Record<Platform, number[]>>;
+  stickers?: { t: number; icon: string }[]; hookTitle?: string; revealAt?: number; revealPill?: string;
 };
 
 export const FPS = 30;
@@ -399,17 +402,21 @@ const Cta: React.FC<L> = ({ lf, fps, platform }) => {
   );
 };
 
-const Caption: React.FC<{ caps: [number, string][] }> = ({ caps }) => {
+const Caption: React.FC<{ caps: [number, string][]; bubble?: boolean }> = ({ caps, bubble }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   let idx = 0;
+  if (!caps.length) return null;
   for (let i = 0; i < caps.length; i++) if (frame >= Math.round(caps[i][0] * fps)) idx = i;
   const start = Math.round(caps[idx][0] * fps);
   const txt = caps[idx][1];
   const pop = spring({ frame: frame - start, fps, config: { stiffness: 320, damping: 16 } });
   return (
-    <div style={{ position: "absolute", left: 90, right: 130, top: 1290, height: 250, display: "flex", alignItems: "center", justifyContent: "center" }}>
-      <div style={{ fontFamily: BOLD, fontSize: txt.length > 60 ? 44 : 52, lineHeight: 1.18, color: C.white, textAlign: "center", background: "rgba(16,24,40,.88)", padding: "14px 24px", borderRadius: 18, transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})` }}>{txt}</div>
+    <div style={{ position: "absolute", left: bubble ? 320 : 90, right: 130, top: 1290, height: 250, display: "flex", alignItems: "center", justifyContent: bubble ? "flex-start" : "center" }}>
+      <div style={{ position: "relative", fontFamily: BOLD, fontSize: bubble ? (txt.length > 50 ? 38 : 44) : txt.length > 60 ? 44 : 52, lineHeight: 1.18, color: bubble ? C.ink : C.white, textAlign: bubble ? "left" : "center", background: bubble ? "#ffffff" : "rgba(16,24,40,.88)", padding: "14px 24px", borderRadius: bubble ? 26 : 18, boxShadow: bubble ? "0 10px 24px rgba(16,24,40,.22)" : "none", transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})`, transformOrigin: "left center" }}>
+        {bubble && <div style={{ position: "absolute", left: -22, top: "50%", marginTop: -14, width: 0, height: 0, borderTop: "14px solid transparent", borderBottom: "14px solid transparent", borderRight: "24px solid #ffffff" }} />}
+        {txt}
+      </div>
     </div>
   );
 };
@@ -432,6 +439,13 @@ export const Reel: React.FC<ReelProps> = (p) => {
   const glowY = 40 + 10 * Math.sin(frame / 50);
   const cta = p.ctaFiles[p.platform];
   const caps: [number, string][] = [...p.caps, ...cta.caps.map(([a, b]) => [a + ctaT, b] as [number, string])];
+  const ctaF = sec(ctaT, fps);
+  const aisle = !!p.v2 && i === 0 && s.type !== "cta";
+  const envArr = frame < ctaF ? (p.env ?? []) : (p.ctaEnv?.[p.platform] ?? []);
+  const talk = Math.min(1, envArr[frame < ctaF ? frame : frame - ctaF] ?? 0);
+  const moodOf = (ty: string): Mood => (["chips", "cubes", "bignum", "scores", "bars"].includes(ty) ? "shock" : ty === "alt" || ty === "cta" ? "happy" : ty === "quiz" || ty === "nuance" ? "think" : ty === "hook" ? (t > (p.revealAt ?? 1.5) ? "shock" : "think") : ty === "statement" && /RISQUE|CANCER|MALADIE|DIABÈTE|ÉTUDE|CŒUR/.test(((s as { title?: string; pill?: string }).title ?? "") + ((s as { pill?: string }).pill ?? "")) ? "shock" : "neutral");
+  const mood = moodOf(s.type);
+  const sticker = (p.stickers ?? []).filter((x) => t >= x.t && t < x.t + 2.0).slice(-1)[0];
   let scene: React.ReactNode = null;
   switch (s.type) {
     case "hook": scene = <Hook {...l} s={s} />; break;
@@ -452,9 +466,15 @@ export const Reel: React.FC<ReelProps> = (p) => {
     <AbsoluteFill style={{ background: C.bg }}>
       <style>{SYM_CSS}</style>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%)` }} />
-      <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}{i === 0 && p.photo && s.type !== "cta" && <PhotoCard src={p.photo} lf={lf} fps={fps} top={s.type === "hook" ? 790 : 720} h={s.type === "hook" ? 460 : 520} />}</AbsoluteFill>
+      {aisle ? (
+        <Aisle lf={lf} fps={fps} photo={p.photo} revealAt={p.revealAt ?? 1.5} title={p.hookTitle ?? (s.type === "hook" ? s.title : "")} pill={p.revealPill} />
+      ) : (
+        <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}{!p.v2 && i === 0 && p.photo && s.type !== "cta" && <PhotoCard src={p.photo} lf={lf} fps={fps} top={s.type === "hook" ? 790 : 720} h={s.type === "hook" ? 460 : 520} />}</AbsoluteFill>
+      )}
       <div style={{ position: "absolute", top: 150, left: 90 }}><Wordmark scale={0.9} /></div>
-      <Caption caps={caps} />
+      {p.v2 && sticker && <div style={{ position: "absolute", left: 0, right: 0, top: 900, display: "flex", justifyContent: "center", transform: "scale(1.45)" }}><Sticker name={sticker.icon} lf={frame - sec(sticker.t, fps)} fps={fps} dur={sec(2.0, fps)} /></div>}
+      {p.v2 && <div style={{ position: "absolute", left: 40, top: 1270 }}><Mascot frame={frame} fps={fps} talk={talk} mood={mood} size={270} moodStart={segStart} /></div>}
+      <Caption caps={caps} bubble={p.v2} />
       <Audio src={staticFile(p.voice)} />
       <Sequence from={sec(ctaT, fps)}><Audio src={staticFile(cta.file)} /></Sequence>
       <div style={{ position: "absolute", top: 1552, left: 90, right: 130, textAlign: "center", fontFamily: BODY, fontSize: 26, color: C.grey }}>{p.source}</div>

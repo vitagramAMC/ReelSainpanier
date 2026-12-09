@@ -17,6 +17,10 @@ CTA = {
     "tiktok": {"file": "audio/cta_tiktok.mp3", "dur": 5.72},
     "youtube": {"file": "audio/cta_youtube.mp3", "dur": 5.96},
 }
+CTA_CAPS = {}
+if os.environ.get("REEL_V2"):  # nouveau style
+    CTA_CAPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "cta2_caps.json")))  # nouveau style : voix Azure Vivienne aussi pour la fin
+    CTA = {p: {"file": f"audio/cta2_{p}.mp3", "dur": float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "public", "audio", f"cta2_{p}.mp3")], capture_output=True, text=True).stdout or 0)} for p in ("instagram", "tiktok", "youtube")}
 
 
 def norm(w):
@@ -136,6 +140,60 @@ def pretty(s):
     return s
 
 
+STICKER_RULES = [
+    (r"cancer|cancérogène|colorectal", "cancer"),
+    (r"maladies? (cardio|coronar)|cardiovasculaire|infarctus|AVC|cœur|tension", "coeur"),
+    (r"diabète", "diabete"),
+    (r"caries|émail|dents", "dent"),
+    (r"surpoids|prise de poids", "poids"),
+    (r"nitrite", "nitrite"),
+    (r"édulcorant|aspartame|sucralose|acésulfame|stévia", "edulcorant"),
+    (r"huile de palme|palmiste", "palme"),
+    (r"additif|E\d{3}|émulsifiant|conservateur|colorant|épaississant|exhausteur|carraghénane|phosphate", "additif"),
+    (r"ultra-transformé", "ultra"),
+    (r"\bsel\b|sodium", "sel"),
+    (r"sucre|sirop de glucose|fructose|dextrose|maltodextrine", "sucre"),
+    (r"caféine|expresso|café", "cafe"),
+    (r"arôme", "arome"),
+    (r"cacao|chocolat", "cacao"),
+    (r"\blait\b|yaourt|fromage", "lait"),
+    (r"farine|blé", "ble"),
+    (r"œuf", "oeuf"),
+    (r"fruits?|fraises?|pêche|orange|pomme", "fruit"),
+]
+
+
+def stickers(text, tm, start_after=2.0, gap=2.6):
+    hits = []
+    for pat, icon in STICKER_RULES:
+        for m in re.finditer(pat, text, flags=re.I):
+            if icon == "sel" and re.search(r"(nitrite|ascorbate|carbonates?|sorbate|glutamate|inosinate)s? de\s*$", text[max(0, m.start() - 16):m.start()], re.I):
+                continue
+            hits.append((m.start(), icon))
+    hits.sort()
+    out, last_t, last_icon = [], -99, None
+    for c, icon in hits:
+        t = tm.time_at_char(c)
+        if t < start_after or t - last_t < gap or any(o["icon"] == icon and t - o["t"] < 15 for o in out):
+            continue
+        out.append({"t": round(t, 2), "icon": icon}); last_t, last_icon = t, icon
+    return out
+
+
+def envelope(mp3, fps=30):
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+    a = np.frombuffer(raw, dtype=np.float32)
+    hop = 16000 // fps
+    n = len(a) // hop
+    rms = np.sqrt(np.array([np.mean(a[i * hop:(i + 1) * hop] ** 2) for i in range(n)]) + 1e-9)
+    ref = np.percentile(rms, 95) or 1
+    v = np.clip((rms / ref - 0.08) / 0.8, 0, 1)
+    # light smoothing, keep syllable motion
+    v = np.convolve(v, [0.25, 0.5, 0.25], mode="same")
+    return [round(float(x), 2) for x in v]
+
+
 def resolve(spec, tm):
     """spec values: 'at' anchors -> times; nested items with 'at' too."""
     seg = dict(spec)
@@ -190,7 +248,7 @@ def build(n):
     caps = captions(text, tm)
     props = {
         "voice": f"audio/v{n:02d}.mp3", "voiceDur": round(dur, 2), "gap": 0.4, "platform": "instagram",
-        "ctaFiles": {p: {"file": v["file"], "dur": v["dur"], "caps": []} for p, v in CTA.items()},
+        "ctaFiles": {p: {"file": v["file"], "dur": v["dur"], "caps": CTA_CAPS.get(p, [])} for p, v in CTA.items()},
         "source": plan.get("source") or (f"Source : Open Food Facts · {plan['label']}" if plan.get("label") else f"Source : Open Food Facts · {re.sub(r'\s*\(.*?\)', '', d['produit'])}" + (f" ({d['sources'][0]})" if d["sources"] else "")),
         "segs": segs, "caps": caps,
     }
@@ -199,6 +257,16 @@ def build(n):
     if d.get("alt_code") and os.path.exists(os.path.join(ROOT, "public", "products", f"{d['alt_code']}.jpg")):
         props["altPhoto"] = f"products/{d['alt_code']}.jpg"
     props["source"] = props["source"].replace("Source : Open Food Facts", "Données et photo : Open Food Facts (CC BY-SA)")
+    if os.environ.get("REEL_V2"):
+        props["v2"] = True
+        props["env"] = envelope(os.path.join(ROOT, "public", "audio", f"v{n:02d}.mp3"))
+        props["ctaEnv"] = {p: envelope(os.path.join(ROOT, "public", v["file"])) for p, v in CTA.items()}
+        rev = plan.get("reveal")
+        props["revealAt"] = tm.find(rev, move=False, start=0)[0] if rev else (segs[1]["t"] - 0.25 if len(segs) > 1 else 2.0)
+        props["revealAt"] = round(max(1.2, min(props["revealAt"], segs[1]["t"] - 0.4 if len(segs) > 1 else 6)), 2)
+        props["stickers"] = stickers(text, tm, start_after=max(props["revealAt"] + 1.0, segs[1]["t"] if len(segs) > 1 else 0))
+        if plan.get("hook2"): props["hookTitle"] = plan["hook2"]
+        props["revealPill"] = plan.get("pill2") or (segs[0].get("pill") if segs[0]["type"] == "hook" else re.sub(r"\s*\(.*?\)", "", d["produit"]).upper())
     out = os.path.join(ROOT, "data", "reels", f"v{n:02d}.json")
     json.dump(props, open(out, "w"), ensure_ascii=False, indent=1)
     return props

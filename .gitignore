@@ -4,3 +4,4 @@ out/
 *.tmp.mp4
 public/*.mp3
 node_modules
+__pycache__/

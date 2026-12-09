@@ -29,7 +29,7 @@ def clean(t):
 def sentence(t):
     t = t.lower()
     t = t[0].upper() + t[1:]
-    for a, b in [("nutri-score", "Nutri-Score"), ("nova", "NOVA"), ("oms", "OMS")]:
+    for a, b in [("nutri-score", "Nutri-Score"), ("nova", "NOVA"), ("oms", "OMS"), ("l'europe", "l'Europe"), ("bmj", "BMJ")]:
         t = re.sub("(?i)" + a, b, t)
     t = re.sub(r"Nutri-Score ([a-e])\b", lambda m: "Nutri-Score " + m.group(1).upper(), t)
     return t
@@ -47,7 +47,14 @@ def cat(p):
     return "nutrition"
 
 
-def main():
+# Vidéos 39 à 50 : nouveau style (voix Azure), publiées le week-end à 11 h (déc. 2026 - janv. 2027).
+VT = json.load(open(os.path.join(ROOT, "data", "voice_texts.json")))
+WEEKEND = {n: f"{d}T11:00:00+01:00" for n, d in zip(range(39, 51), [
+    "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-26", "2026-12-27",
+    "2027-01-02", "2027-01-03", "2027-01-09", "2027-01-10", "2027-01-16", "2027-01-17"])}
+
+
+def main(out_path=None):
     start = dt.date(2026, 12, 3)  # video 2; video 1 went out on 1 Dec
     sl = slots(start, 49)
     entries = []
@@ -57,7 +64,8 @@ def main():
         hook = sentence(d["ecran"])
         q = d["quiz"].split("→")[0].strip()
         if not q.endswith("?"): q += " ?"
-        first = re.match(r".+?[.?!](?=\s|$)", d["voix"]).group(0)
+        voix = VT.get(str(n), d["voix"]) if n in WEEKEND else d["voix"]
+        first = re.match(r".+?[.?!](?=\s|$)", voix).group(0)
         first = pretty(first).replace("…", "…")
         alt = clean(d["alternative"])
         altlab = "Le bon réflexe" if "eau " in d["produit"].lower() or "série eau" in d["produit"].lower() else "L'alternative"
@@ -67,6 +75,10 @@ def main():
         named = any(w.lower() in first.lower() for w in re.findall(r"[\w'’-]{4,}", prod))
         head = first if named else f"{prod} : {first}"
         if len(head) > 110: head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
+        if n in WEEKEND:
+            from scenes import HOOK2
+            head = f"{prod} : {sentence(HOOK2[n]['hook2'])}" if not prod.lower().startswith("le pire") else f"{prod} : {sentence(HOOK2[n]['hook2'])}"
+            if n == 48: head = sentence(HOOK2[n]['hook2'])
         ig = (f"{head}\n\nQuiz : {q} Réponds en commentaire 👇\n\n{altlab} : {alt}.\n\n"
               f"💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\n"
               f"Données : étiquette et Open Food Facts{src}.\n\n{tags}")
@@ -78,13 +90,13 @@ def main():
         yt = (f"{head}\n\nQuiz : {q}\n\n{altlab} : {alt}.\n\n"
               f"Mon guide gratuit pour décrypter n'importe quelle étiquette : {GUIDE}\n\n"
               f"Données : étiquette et Open Food Facts{src}.\n#shorts #sainpanier #mangersain #étiquettes")
-        due = "2026-12-01T17:30:00+01:00" if n == 1 else sl[n - 2]
+        due = "2026-12-01T17:30:00+01:00" if n == 1 else WEEKEND.get(n) or sl[n - 2]
         N = f"{n:02d}"
         vid = {"instagram": f"{RAW}/sp{N}_instagram.mp4", "tiktok": f"{RAW}/sp{N}_tiktok.mp4", "youtube": f"{RAW}/sp{N}_youtube.mp4"}
         if n == 1:
             vid = {p: f"{RAW}/sp01_kinder_{p}.mp4" for p in CH}
         entries.append({
-            "n": n, "produit": prod, "hook_type": d["accroche"], "dueAt": due,
+            "n": n, "produit": prod, "hook_type": "Maladie + rayon flouté" if n in WEEKEND else d["accroche"], "dueAt": due,
             "status": "published" if n == 1 else "planned",
             "posts": {
                 "instagram": {"channelId": CH["instagram"], "video": vid["instagram"], "text": ig,
@@ -96,7 +108,7 @@ def main():
             }})
     os.makedirs(os.path.join(ROOT, "publish"), exist_ok=True)
     json.dump({"organizationId": "6b0d8c14de854af142aaa6f3", "timezone": "Europe/Paris", "entries": entries},
-              open(os.path.join(ROOT, "publish", "plan.json"), "w"), ensure_ascii=False, indent=1)
+              open(out_path or os.path.join(ROOT, "publish", "plan.json"), "w"), ensure_ascii=False, indent=1)
     for e in entries[:4] + entries[-2:]:
         print(e["n"], e["dueAt"], e["posts"]["youtube"]["metadata"]["youtube"]["title"])
 
