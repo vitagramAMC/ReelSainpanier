@@ -54,6 +54,11 @@ WEEKEND = {n: f"{d}T11:00:00+01:00" for n, d in zip(range(39, 51), [
     "2027-01-02", "2027-01-03", "2027-01-09", "2027-01-10", "2027-01-16", "2027-01-17"])}
 
 
+HEALTH_SRC = {39: "étude NutriNet-Santé (BMJ, 2023)", 40: "EFSA (2019)", 41: "Santé publique France", 42: "étude NutriNet-Santé (BMJ, 2022)",
+              43: "OMS (2015)", 44: "OMS (2015)", 45: "Anses", 46: "OMS (2015)", 47: "synthèse publiée dans le BMJ (2024)",
+              49: "OMS (2023)", 50: "OMS (2015)"}
+
+
 def main(out_path=None):
     start = dt.date(2026, 12, 3)  # video 2; video 1 went out on 1 Dec
     sl = slots(start, 49)
@@ -72,6 +77,7 @@ def main(out_path=None):
         c = cat(d["produit"])
         tags = "#sainpanier #mangersain #étiquettes #nutrition" + ("" if c == "nutrition" else f" #{c}")
         src = f" ({d['sources'][0]})" if len(d["sources"]) == 1 else ""
+        if n in HEALTH_SRC: src += f". Santé : {HEALTH_SRC[n]}"
         named = any(w.lower() in first.lower() for w in re.findall(r"[\w'’-]{4,}", prod))
         head = first if named else f"{prod} : {first}"
         if len(head) > 110: head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
