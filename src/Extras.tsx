@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, interpolate, spring } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile, interpolate, spring } from "remotion";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -218,5 +218,50 @@ export const Sticker: React.FC<{ name: string; lf: number; fps: number; dur: num
       </div>
       <div style={{ marginTop: 8, background: "#101828", color: "#fff", fontFamily: "'Archivo Black', sans-serif", fontSize: ic.label.length > 10 ? 20 : 24, padding: "4px 12px", borderRadius: 10, whiteSpace: "nowrap" }}>{ic.label}</div>
     </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// Real aisle hook: real store footage, pixelated until revealAt, then the aisle
+// goes soft and the real product photo pops in front with a handheld motion.
+// ---------------------------------------------------------------------------
+export const RealAisle: React.FC<{ lf: number; fps: number; clip: string; photo?: string; revealAt: number; title: string; pill?: string }> = ({ lf, fps, clip, photo, revealAt, title, pill }) => {
+  const t = lf / fps;
+  const revF = Math.round(revealAt * fps);
+  const after = lf >= revF;
+  const flash = interpolate(t, [revealAt, revealAt + 0.22], [0.7, 0], clamp);
+  const boxIn = spring({ frame: lf, fps, config: { stiffness: 260, damping: 14 } });
+  const move = spring({ frame: lf - revF, fps, config: { stiffness: 170, damping: 18 } });
+  const card = spring({ frame: lf - revF, fps, config: { stiffness: 230, damping: 13 } });
+  const shakeX = Math.sin(t * 4.3) * 7 + Math.sin(t * 9.1) * 2;
+  const shakeY = Math.sin(t * 3.1 + 1) * 9 + Math.sin(t * 7.7) * 2;
+  const rot = Math.sin(t * 2.2) * 1.6;
+  const zoom = interpolate(t, [0, 12], [1.0, 1.1], clamp);
+  const boxTop = interpolate(move, [0, 1], [760, 250]);
+  const fs = title.length > 40 ? 64 : title.length > 26 ? 76 : 92;
+  return (
+    <AbsoluteFill style={{ overflow: "hidden", background: "#000" }}>
+      <AbsoluteFill style={{ transform: `scale(${zoom})` }}>
+        <OffthreadVideo muted playbackRate={0.8} src={staticFile(after ? clip : clip.replace("/r", "/p"))} style={{ width: 1080, height: 1920, objectFit: "cover", filter: after ? "blur(7px) brightness(0.85)" : "none" }} />
+      </AbsoluteFill>
+      {after && photo && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 560, display: "flex", justifyContent: "center" }}>
+          <div style={{ transform: `translate(${shakeX}px, ${shakeY}px) rotate(${rot}deg) scale(${interpolate(card, [0, 1], [0.6, 1])})`, opacity: Math.min(1, card * 1.5), background: "#fff", borderRadius: 34, padding: 26, boxShadow: "0 30px 60px rgba(0,0,0,.45)" }}>
+            <Img src={staticFile(photo)} style={{ display: "block", height: 620, maxWidth: 760, objectFit: "contain" }} />
+          </div>
+        </div>
+      )}
+      <AbsoluteFill style={{ background: "#fff", opacity: flash }} />
+      <div style={{ position: "absolute", top: boxTop, left: 60, right: 60, display: "flex", justifyContent: "center", transform: `scale(${interpolate(boxIn, [0, 1], [0.7, 1])})` }}>
+        <div style={{ background: "#E8141B", borderRadius: 28, padding: "20px 34px", boxShadow: "0 8px 24px rgba(0,0,0,.35)", textAlign: "center" }}>
+          <div style={{ fontFamily: "'Archivo Black', SymFix, sans-serif", fontSize: fs, lineHeight: 1.08, color: "#fff", textTransform: "uppercase" }}>{title}</div>
+        </div>
+      </div>
+      {pill && after && (
+        <div style={{ position: "absolute", top: 1240, left: 0, right: 0, textAlign: "center", opacity: card }}>
+          <span style={{ background: "#101828", color: "#fff", fontFamily: "'Archivo Black', sans-serif", fontSize: 44, padding: "10px 24px", borderRadius: 14 }}>{pill}</span>
+        </div>
+      )}
+    </AbsoluteFill>
   );
 };

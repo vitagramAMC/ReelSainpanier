@@ -2601,6 +2601,7 @@
    "icon": "sel"
   }
  ],
- "hookTitle": "HYPERTENSION : REGARDE LE SODIUM DE TON EAU",
+ "hookTitle": "TON EAU ET TA TENSION : REGARDE ÇA !",
+ "aisleClip": "rayons/r7465.mp4",
  "revealPill": "EAU WATTWILLER"
 }

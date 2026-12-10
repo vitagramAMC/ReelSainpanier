@@ -78,6 +78,7 @@ def main(out_path=None):
         tags = "#sainpanier #mangersain #étiquettes #nutrition" + ("" if c == "nutrition" else f" #{c}")
         src = f" ({d['sources'][0]})" if len(d["sources"]) == 1 else ""
         if n in HEALTH_SRC: src += f". Santé : {HEALTH_SRC[n]}"
+        datal = "Données et photo : Open Food Facts (CC BY-SA)" if n in WEEKEND else "Données : étiquette et Open Food Facts"
         named = any(w.lower() in first.lower() for w in re.findall(r"[\w'’-]{4,}", prod))
         head = first if named else f"{prod} : {first}"
         if len(head) > 110: head = prod if prod.lower().startswith("le pire") else f"{prod} : {hook}"
@@ -87,15 +88,15 @@ def main(out_path=None):
             if n == 48: head = sentence(HOOK2[n]['hook2'])
         ig = (f"{head}\n\nQuiz : {q} Réponds en commentaire 👇\n\n{altlab} : {alt}.\n\n"
               f"💬 Écris-moi un commentaire et je t'envoie en DM mon guide gratuit pour décrypter n'importe quelle étiquette.\n\n"
-              f"Données : étiquette et Open Food Facts{src}.\n\n{tags}")
+              f"{datal}{src}.\n\n{tags}")
         tt = (f"{head}{'' if head[-1] in '.?!…' else '.'} Quiz : {q} 👇 {altlab} : {alt}. Mon guide gratuit pour décrypter les étiquettes : lien en bio. "
-              f"Données : Open Food Facts. {tags}")
+              f"{'Données et photo : Open Food Facts (CC BY-SA)' + src if n in WEEKEND else 'Données : Open Food Facts'}. {tags}")
         title = head.rstrip(".") if len(head) <= 88 else (prod if prod.lower().startswith("le pire") else f"{prod} : {hook}")
         if len(title) > 88: title = title[:85].rstrip() + "…"
         yt_title = title + " #shorts"
         yt = (f"{head}\n\nQuiz : {q}\n\n{altlab} : {alt}.\n\n"
               f"Mon guide gratuit pour décrypter n'importe quelle étiquette : {GUIDE}\n\n"
-              f"Données : étiquette et Open Food Facts{src}.\n#shorts #sainpanier #mangersain #étiquettes")
+              f"{datal}{src}.\n#shorts #sainpanier #mangersain #étiquettes")
         due = "2026-12-01T17:30:00+01:00" if n == 1 else WEEKEND.get(n) or sl[n - 2]
         N = f"{n:02d}"
         vid = {"instagram": f"{RAW}/sp{N}_instagram.mp4", "tiktok": f"{RAW}/sp{N}_tiktok.mp4", "youtube": f"{RAW}/sp{N}_youtube.mp4"}

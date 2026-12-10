@@ -266,6 +266,9 @@ def build(n):
         props["revealAt"] = round(max(1.2, min(props["revealAt"], segs[1]["t"] - 0.4 if len(segs) > 1 else 6)), 2)
         props["stickers"] = stickers(text, tm, start_after=max(props["revealAt"] + 1.0, segs[1]["t"] if len(segs) > 1 else 0))
         if plan.get("hook2"): props["hookTitle"] = plan["hook2"]
+        hookEnd = segs[1]["t"] if len(segs) > 1 else 4
+        clips = ["rayons/r7465.mp4", "rayons/r7464.mp4"] if hookEnd > 11 else ["rayons/r7464.mp4", "rayons/r7465.mp4", "rayons/r7467.mp4"] if hookEnd < 5.5 else ["rayons/r7464.mp4", "rayons/r7465.mp4"]
+        props["aisleClip"] = clips[n % len(clips)]
         props["revealPill"] = plan.get("pill2") or (segs[0].get("pill") if segs[0]["type"] == "hook" else re.sub(r"\s*\(.*?\)", "", d["produit"]).upper())
     out = os.path.join(ROOT, "data", "reels", f"v{n:02d}.json")
     json.dump(props, open(out, "w"), ensure_ascii=False, indent=1)

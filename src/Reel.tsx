@@ -1,5 +1,5 @@
 import React from "react";
-import { Mascot, Aisle, Sticker, Mood } from "./Extras";
+import { Mascot, Aisle, RealAisle, Sticker, Mood } from "./Extras";
 import { AbsoluteFill, Audio, Sequence, Img, staticFile, interpolate, spring, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 
 // ---------- types ----------
@@ -27,7 +27,7 @@ export type ReelProps = {
   source: string; showSafe?: boolean;
   photo?: string; altPhoto?: string;
   v2?: boolean; env?: number[]; ctaEnv?: Partial<Record<Platform, number[]>>;
-  stickers?: { t: number; icon: string }[]; hookTitle?: string; revealAt?: number; revealPill?: string;
+  stickers?: { t: number; icon: string }[]; hookTitle?: string; revealAt?: number; revealPill?: string; aisleClip?: string;
 };
 
 export const FPS = 30;
@@ -402,7 +402,7 @@ const Cta: React.FC<L> = ({ lf, fps, platform }) => {
   );
 };
 
-const Caption: React.FC<{ caps: [number, string][]; bubble?: boolean }> = ({ caps, bubble }) => {
+const Caption: React.FC<{ caps: [number, string][]; bubble?: boolean; plain?: boolean }> = ({ caps, bubble, plain }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   let idx = 0;
@@ -413,10 +413,11 @@ const Caption: React.FC<{ caps: [number, string][]; bubble?: boolean }> = ({ cap
   const pop = spring({ frame: frame - start, fps, config: { stiffness: 320, damping: 16 } });
   return (
     <div style={{ position: "absolute", left: bubble ? 320 : 90, right: 130, top: 1290, height: 250, display: "flex", alignItems: "center", justifyContent: bubble ? "flex-start" : "center" }}>
+      {plain ? <div style={{ fontFamily: BOLD, fontSize: 58, lineHeight: 1.15, color: "#fff", textAlign: "center", textShadow: "0 0 3px #000, 0 3px 10px rgba(0,0,0,.9), 0 0 18px rgba(0,0,0,.6)", transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})` }}>{txt}</div> :
       <div style={{ position: "relative", fontFamily: BOLD, fontSize: bubble ? (txt.length > 50 ? 38 : 44) : txt.length > 60 ? 44 : 52, lineHeight: 1.18, color: bubble ? C.ink : C.white, textAlign: bubble ? "left" : "center", background: bubble ? "#ffffff" : "rgba(16,24,40,.88)", padding: "14px 24px", borderRadius: bubble ? 26 : 18, boxShadow: bubble ? "0 10px 24px rgba(16,24,40,.22)" : "none", transform: `scale(${interpolate(pop, [0, 1], [0.92, 1])})`, transformOrigin: "left center" }}>
         {bubble && <div style={{ position: "absolute", left: -22, top: "50%", marginTop: -14, width: 0, height: 0, borderTop: "14px solid transparent", borderBottom: "14px solid transparent", borderRight: "24px solid #ffffff" }} />}
         {txt}
-      </div>
+      </div>}
     </div>
   );
 };
@@ -467,17 +468,18 @@ export const Reel: React.FC<ReelProps> = (p) => {
       <style>{SYM_CSS}</style>
       <AbsoluteFill style={{ background: `radial-gradient(circle at 50% ${glowY}%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%)` }} />
       {aisle ? (
+        p.aisleClip ? <RealAisle lf={lf} fps={fps} clip={p.aisleClip} photo={p.photo} revealAt={p.revealAt ?? 1.5} title={p.hookTitle ?? (s.type === "hook" ? s.title : "")} pill={p.revealPill} /> :
         <Aisle lf={lf} fps={fps} photo={p.photo} revealAt={p.revealAt ?? 1.5} title={p.hookTitle ?? (s.type === "hook" ? s.title : "")} pill={p.revealPill} />
       ) : (
         <AbsoluteFill style={{ transform: `scale(${interpolate(punch, [0, 1], [1.07, 1])})` }}>{scene}{!p.v2 && i === 0 && p.photo && s.type !== "cta" && <PhotoCard src={p.photo} lf={lf} fps={fps} top={s.type === "hook" ? 790 : 720} h={s.type === "hook" ? 460 : 520} />}</AbsoluteFill>
       )}
       <div style={{ position: "absolute", top: 150, left: 90 }}><Wordmark scale={0.9} /></div>
       {p.v2 && sticker && <div style={{ position: "absolute", left: 0, right: 0, top: 900, display: "flex", justifyContent: "center", transform: "scale(1.45)" }}><Sticker name={sticker.icon} lf={frame - sec(sticker.t, fps)} fps={fps} dur={sec(2.0, fps)} /></div>}
-      {p.v2 && <div style={{ position: "absolute", left: 40, top: 1270 }}><Mascot frame={frame} fps={fps} talk={talk} mood={mood} size={270} moodStart={segStart} /></div>}
-      <Caption caps={caps} bubble={p.v2} />
+      {p.v2 && !aisle && <div style={{ position: "absolute", left: 40, top: 1270 }}><Mascot frame={frame} fps={fps} talk={talk} mood={mood} size={270} moodStart={segStart} /></div>}
+      <Caption caps={caps} bubble={p.v2 && !aisle} plain={!!p.aisleClip && aisle} />
       <Audio src={staticFile(p.voice)} />
       <Sequence from={sec(ctaT, fps)}><Audio src={staticFile(cta.file)} /></Sequence>
-      <div style={{ position: "absolute", top: 1552, left: 90, right: 130, textAlign: "center", fontFamily: BODY, fontSize: 26, color: C.grey }}>{p.source}</div>
+      {!p.v2 && <div style={{ position: "absolute", top: 1552, left: 90, right: 130, textAlign: "center", fontFamily: BODY, fontSize: 26, color: C.grey }}>{p.source}</div>}
       {frame < sec(ctaT, fps) && <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${Math.min(1, frame / sec(ctaT, fps)) * 100}%`, background: C.ink }} />}
       <AbsoluteFill style={{ background: "#fff", opacity: i === 0 ? 0 : flash }} />
       {p.showSafe && (
